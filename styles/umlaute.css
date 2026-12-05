@@ -1,0 +1,33 @@
+/* Drei Zierschriften des Horror Companion (Clarisse-Peg, TrashCinema, You Murder) enthalten weder
+   Umlaute noch ß. Je Familie liefert eine zweite @font-face-Regel mit demselben Namen und denselben
+   Deskriptoren nur die fehlenden Zeichen aus einer OFL-Schrift (fonts/, Lizenztexte daneben);
+   unicode-range begrenzt sie darauf, alle übrigen Zeichen bleiben beim Original. Die Reihenfolge der
+   Regeln ist unerheblich: Chromium sucht je Zeichen die Regel, deren Bereich es enthält und die das
+   Zeichen tatsächlich hat. size-adjust gleicht die Versalhöhe an das Original an. */
+
+@font-face {
+  font-family: Clarisse-Peg;
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/ArgaHorrorUmlauteTitel.ttf") format("truetype");
+  unicode-range: U+00C4, U+00D6, U+00DC, U+00E4, U+00F6, U+00FC, U+00DF, U+201E, U+201A, U+2013, U+00D7, U+00E9;
+  size-adjust: 108.5%;
+}
+
+@font-face {
+  font-family: TrashCinema;
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/ArgaHorrorUmlauteTabellen.ttf") format("truetype");
+  unicode-range: U+00C4, U+00D6, U+00DC, U+00E4, U+00F6, U+00FC, U+00DF, U+201E, U+201A, U+00E9;
+  size-adjust: 101.9%;
+}
+
+@font-face {
+  font-family: You Murder;
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/ArgaHorrorUmlauteZitate.ttf") format("truetype");
+  unicode-range: U+00C4, U+00D6, U+00DC, U+00E4, U+00F6, U+00FC, U+00DF, U+201E, U+201A, U+2013, U+2014, U+00D7, U+00E9;
+  size-adjust: 94.3%;
+}

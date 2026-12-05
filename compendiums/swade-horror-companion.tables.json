@@ -1,0 +1,431 @@
+{
+  "label": "Tabellen",
+  "entries": {
+    "8jbYXoUIRHfzSoFC": {
+      "name": "Gewöhnliche Ritualkomponenten",
+      "results": {
+        "8jbYXoUIRHfz0000": {
+          "description": "<em>1:</em> <p> <strong>Teil eines Tieres:</strong> Normalerweise von einer kleineren Kreatur, die als Nahrung oder Haustier verwendet wird. <strong><em>Beispiele: Hühnerfuß, Schildkrötenfleisch, Rattenschwanz.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0001": {
+          "description": "<em>2:</em> <p> <strong>Tierfetisch:</strong> Erfordert nicht den Tod des Tieres, aber das Tier selbst ist normalerweise groß, selten oder aggressiv. <strong><em>Beispiele: Stierschwanz, Straußenfedern, Schlangenhaut.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0002": {
+          "description": "<em>3:</em> <p> <strong>Gefährliches Totem:</strong> Normalerweise der gefährlichste Teil eines aggressiven Tieres. <strong><em>Beispiele: Klapperschlangenrassel, Bärenklaue, Stinktierschwanz.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0003": {
+          "description": "<em>4:</em> <p> <strong>Unglückliches Omen:</strong> Leicht zu beschaffen, gilt aber als Unglücksbringer. <strong><em>Beispiele: eine Scherbe eines zerbrochenen Spiegels, verschüttetes Salz, eine geschenkte Uhr.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0004": {
+          "description": "<em>5:</em> <p> <strong>Menschlicher Abfall:</strong> Unangenehme von Menschen produzierte Rückstände. <strong><em>Beispiele: Erbrochenes, menschliches Blut, abgeschnittene Fingernägel.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0005": {
+          "description": "<em>6:</em> <p> <strong>Giftige Extremität:</strong> Ein Teil einer giftigen Kreatur, oder das Gift selbst. <strong><em>Beispiele: Skorpionschwanz, Schlangengift.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0006": {
+          "description": "<em>7:</em> <p> <strong>Pulvermischung:</strong> Eine pulverisierte Mischung aus mehreren Chemikalien. <strong><em>Beispiele: Schießpulver, Salpeter.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0007": {
+          "description": "<em>8:</em> <p> <strong>Bedeutungsvolles Objekt:</strong> Etwas, das eine emotionale oder spirituelle Bedeutung hat. <strong><em>Beispiele: das Spielzeug eines Kindes, das Kreuz eines Gläubigen.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0008": {
+          "description": "<em>9:</em> <p> <strong>Spezialflüssigkeit:</strong> Eine Flasche mit etwas speziell Gebrautem oder Gesegnetem. <strong><em>Beispiele: eine Flasche mit speziellem Alkohol, Weihwasser, frische Milch (unbehandelt).</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0009": {
+          "description": "<em>10:</em> <p> <strong>Invasives Souvenir:</strong> Ein Objekt, dessen Sammeln eine Verletzung der Privatsphäre oder eines Tabus erfordert. <strong><em>Beispiele: Luft aus einer versiegelten Krypta, ein Ziegelstein aus einem bewohnten Haus.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0010": {
+          "description": "<em>11:</em> <p> <strong>Giftige Substanz:</strong> Potenziell schädliche Chemikalien oder Verbindungen. <strong><em>Beispiele: Arsen, Asbest, Lachgas.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0011": {
+          "description": "<em>12:</em> <p> <strong>Regionaler Gegenstand:</strong> Ein Gegenstand, der für eine bestimmte Art von Land oder Klima steht. <strong><em>Beispiele: Strandsand, ein Kiefernzapfen.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0012": {
+          "description": "<em>13:</em> <p> <strong>Zeremonielle Lebensmittel:</strong> Lebensmittel, die die Geister erfreuen oder nähren. <strong><em>Beispiele: speziell gebackenes Brot, eine Tüte Zucker.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0013": {
+          "description": "<em>14:</em> <p> <strong>Reptilien-Teil:</strong> Komponenten verschiedener Reptilien. <strong><em>Beispiele: das Auge einer Eidechse, die Haut eines Chamäleons, Schlangenschuppen.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0014": {
+          "description": "<em>15:</em> <p> <strong>Ungeziefer-Teil:</strong> Bestandteile von einem oder mehreren Insekten. <strong><em>Beispiele: Beine einer Grille, ein Spinnennetz, vier Fliegen-Flügel.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0015": {
+          "description": "<em>16:</em> <p> <strong>Tierzähne:</strong> Ein oder mehrere Zähne einer bestimmten Lebewesenart. <strong><em>Beispiele: der Zahn eines Kätzchens, der Zahn eines Hais.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0016": {
+          "description": "<em>17:</em> <p> <strong>Tierische Innereien:</strong> Innere Organe oder Blut von einer einzelnen Kreatur oder mehreren kleineren Kreaturen. <strong><em>Beispiele: ein Eimer mit Fischmägen, das Herz einer Kuh.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0017": {
+          "description": "<em>18:</em> <p> <strong>Spezielles Glas:</strong> Scherben oder Pulver, die aus einer bestimmten Glassorte gemahlen wurden. <strong><em>Beispiele: zerquetschtes rotes Glas, eine Glasscherbe von einem zerbrochenen Kirchenfenster.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0018": {
+          "description": "<em>19:</em> <p> <strong>Symbol des Todes:</strong> Ein Gegenstand, der den Tod oder das Grab darstellt. <strong><em>Beispiele: Friedhofserde, ein Splitter von einem 100 Jahre alten Grabstein.</em></strong> </p>"
+        },
+        "8jbYXoUIRHfz0019": {
+          "description": "<em>20:</em> <p> <strong>Symbol der Entropie:</strong> Ein Gegenstand, der Alterung oder Verfall darstellt. <strong><em>Beispiele: ein verrostetes Scharnier, Balken eines eingestürzten Hauses.</em></strong> </p>"
+        }
+      }
+    },
+    "8stlITLVDKCReeCW": {
+      "name": "Vorteil",
+      "results": {
+        "8stlITLVDKCR0000": {
+          "description": "<p><strong>Exotischer Ort:</strong> Die Loge befindet sich an einem für die Kampagne ungewöhnlichen Ort, z.B. auf einer uneinnehmbaren Landzunge, in einem verlassenen U-Bahn-System oder in einer Höhle.</p> <p>Die Gruppe kann beschließen, den Standort der Loge geheim zu halten. Dadurch wird es für Feinde schwieriger, die Loge aufzuspüren und anzugreifen, während ein bekannter Standort es für mögliche Klienten einfacher werden lässt, die Monsterjäger zu kontaktieren, oder für Verbündete, Zuflucht zu finden.</p>"
+        },
+        "8stlITLVDKCR0001": {
+          "description": "<p><strong>Angesehen:</strong> Das Gebäude oder sein Gelände werden zutiefst verehrt und respektiert. Es kann der Schauplatz einer großen Schlacht oder eines heroischen Opfers sein, die Überreste einer legendären Person beherbergen oder der ehemalige Sitz eines angesehenen Ordensmeisters oder Monsterjägers. Die meisten Bürger haben eine freundliche Einstellung gegenüber Gruppenmitgliedern, die dafür bekannt sind, aus diesen heiligen Hallen heraus zu operieren, und alle Gruppenmitglieder beginnen jede Spielsitzung mit einem zusätzlichen Benny.</p>"
+        },
+        "8stlITLVDKCR0002": {
+          "description": "<p><strong>Inspirierend:</strong> Wer durch die Korridore dieser Festung schreitet, fühlt sich zu großen Taten der Selbstlosigkeit und des Heldentums inspiriert. Die Inspiration könnte durch Gemälde der Vorgänger herrühren, Büsten gefallener Helden, Trophäen vergangener Triumphe oder sogar von der unglaublichen Kunst oder Architektur, die die Seele beflügelt. Die <em>Willenskraft</em> aller Gruppenmitglieder steigt um einen Würfeltyp. Der Bonus verfällt, wenn ein Charakter die Gruppe verlässt.</p>"
+        },
+        "8stlITLVDKCR0003": {
+          "description": "<p><strong>Mentor:</strong> Die Loge wird von einer außergewöhnlichen Person verwaltet. Er oder sie kann ein Ermittler im Ruhestand, ein geliebter Verwandter eines oder mehrerer Gruppenmitglieder, ein Monsterjagdveteran, ein ganzer Mitarbeiterstab oder eine mysteriöse Erscheinung sein. Die SL sollte einen passenden Wildcard-Charakter erschaffen und ihn oder sie verwenden, um die Gruppe bei ihren Abenteuern zu unterstützen.</p> <p>Bestimme zu Beginn einer Sitzung zufällig einen Spielercharakter. Wiederhole dies, bis jeder Spieler einmal an der Reihe war, und beginnt dann von vorne. Der Charakter kann eine kurze Geschichte über die Weisung oder Inspiration durch den Mentor erzählen, um <em>Entschlossenheit</em> zu erhalten, die bei einer Aktion verwendet werden muss, die für die Anekdote relevant ist. Wenn die <em>Entschlossenheit</em> am Ende des Abenteuers nicht verwendet wurde, verliert der Spieler sie.</p>"
+        },
+        "8stlITLVDKCR0004": {
+          "description": "<p><strong>Produktiv:</strong> Die Loge produziert außergewöhnlichen Wohlstand irgendeiner Art. Die Mitglieder werden an den Erträgen beteiligt und erhalten einen monatlichen Bonus in Höhe ihres Startkapitals mal ihrem Rang (2× bei <em>Fortgeschritten</em>, 3× bei <em>Veteran</em> usw.). Natürlich begehren Rivalen den Reichtum der Loge und können versuchen, ihn zu stehlen oder zu zerstören.</p>"
+        },
+        "8stlITLVDKCR0005": {
+          "description": "<p><strong>Bekannt:</strong> Die Loge ist für irgendetwas berühmt. Vielleicht beherbergt sie eine wundersame Bibliothek mit okkulten Texten, ist das letzte verbliebene Bauwerk einer vergangenen Zivilisation oder ist eine der bedeutendsten Trainingsakademien.</p>"
+        }
+      }
+    },
+    "FXkFTcINac3fj0XR": {
+      "name": "Zufällige Psychosen (schwer)",
+      "results": {
+        "NBdx29VImjNa0000": {
+          "name": "Blutrünstig"
+        },
+        "NBdx29VImjNa0001": {
+          "name": "Verflucht"
+        },
+        "NBdx29VImjNa0002": {
+          "name": "Wahnvorstellungen"
+        },
+        "NBdx29VImjNa0003": {
+          "name": "Verdammt"
+        },
+        "NBdx29VImjNa0004": {
+          "name": "Angewohnheit"
+        },
+        "NBdx29VImjNa0005": {
+          "name": "Stumm"
+        },
+        "NBdx29VImjNa0006": {
+          "name": "Nachtängste"
+        },
+        "NBdx29VImjNa0007": {
+          "name": "Phobie"
+        },
+        "NBdx29VImjNa0008": {
+          "name": "Skrupellos",
+          "horrorResultUuid": "Compendium.swade-core-rules.swade-hindrances.Item.O7dLbvOPW9W4QtrQ"
+        },
+        "NBdx29VImjNa0009": {
+          "name": "Schreihals"
+        },
+        "NBdx29VImjNa0010": {
+          "name": "Misstrauisch"
+        },
+        "NBdx29VImjNa0011": {
+          "name": "Feige"
+        }
+      }
+    },
+    "KqmX9UKDi9a6I5gD": {
+      "name": "Zufällige Dämonen",
+      "results": {
+        "KqmX9UKDi9a60000": {
+          "description": "<em>1:</em> Sammlerdämon"
+        },
+        "KqmX9UKDi9a60001": {
+          "description": "<em>2:</em> Dämonisches Ross"
+        },
+        "KqmX9UKDi9a60002": {
+          "description": "<em>3:</em> Dämonenwurm"
+        },
+        "KqmX9UKDi9a60003": {
+          "description": "<em>4:</em> W4 [[/r d4]]{Gladiatorendämonen}"
+        },
+        "KqmX9UKDi9a60004": {
+          "description": "<em>5:</em> Völlereidämon"
+        },
+        "KqmX9UKDi9a60005": {
+          "description": "<em>6:</em> Dämonenbibliothekar"
+        },
+        "KqmX9UKDi9a60006": {
+          "description": "<em>7:</em> Pazuzu"
+        },
+        "KqmX9UKDi9a60007": {
+          "description": "<em>8:</em> Seuchendämon"
+        },
+        "KqmX9UKDi9a60008": {
+          "description": "<em>9:</em> Besetzerdämon"
+        },
+        "KqmX9UKDi9a60009": {
+          "description": "<em>10:</em> Verführer"
+        },
+        "KqmX9UKDi9a60010": {
+          "description": "<em>11:</em> W4+1 [[/r d4+1]]{Stacheldämonen}"
+        },
+        "KqmX9UKDi9a60011": {
+          "description": "<em>12:</em> W4+1 [[/r d4+1]]{Qualdämonen}"
+        }
+      }
+    },
+    "NBdx29VImjNaG98N": {
+      "name": "Zufällige Psychosen (leicht)",
+      "results": {
+        "NBdx29VImjNa0000": {
+          "name": "Vorsichtig"
+        },
+        "NBdx29VImjNa0001": {
+          "name": "Wahnvorstellungen"
+        },
+        "NBdx29VImjNa0002": {
+          "name": "Grauen"
+        },
+        "NBdx29VImjNa0003": {
+          "name": "Angewohnheit"
+        },
+        "NBdx29VImjNa0004": {
+          "name": "Zögerlich"
+        },
+        "NBdx29VImjNa0005": {
+          "name": "Phobie"
+        },
+        "NBdx29VImjNa0006": {
+          "name": "Tick"
+        },
+        "NBdx29VImjNa0007": {
+          "name": "Schreihals"
+        },
+        "NBdx29VImjNa0008": {
+          "name": "Stur"
+        },
+        "NBdx29VImjNa0009": {
+          "name": "Aberglaube"
+        },
+        "NBdx29VImjNa0010": {
+          "name": "Misstrauisch"
+        },
+        "NBdx29VImjNa0011": {
+          "name": "Dünnhäutig"
+        }
+      }
+    },
+    "RxXEmrCHDoaSb0jt": {
+      "name": "Furchteffekte",
+      "results": {
+        "RxXEmrCHDoaS0000": {
+          "description": "<p><strong>Adrenalinschub:</strong> Der Kampf-oder-Flucht-Reflex des Helden übernimmt die Kontrolle. Er handelt in dieser Runde, als hätte er einen Joker gezogen! Außerhalb des Kampfes erlebt der Held stattdessen einen Moment der Klarheit. Er akzeptiert eine schreckliche Wahrheit und kann entweder eine beliebige Psychose entfernen oder einen Punkt <em>Entschlossenheit</em> gewinnen.</p>"
+        },
+        "RxXEmrCHDoaS0001": {
+          "description": "<p><strong>Abgelenkt:</strong> Der Held ist bis zum Ende seines nächsten Zugs <em>Abgelenkt</em>. Außerhalb des Kampfes erhält er außerdem für den Rest der Szene eine Stufe <em>Erschöpfung</em>.</p>"
+        },
+        "RxXEmrCHDoaS0002": {
+          "description": "<p><strong>Verwundbar:</strong> Der Held ist bis zum Ende seines nächsten Zugs <em>Verwundbar</em>. Außerhalb des Kampfes erhält er außerdem für den Rest der Szene eine Stufe <em>Erschöpfung</em>.</p>"
+        },
+        "RxXEmrCHDoaS0003": {
+          "description": "<p><strong>Angeschlagen:</strong> Der Charakter ist <em>Angeschlagen</em>. Außerhalb des Kampfes erhält er außerdem für den Rest der Sitzung eine Stufe <em>Erschöpfung</em>.</p>"
+        },
+        "RxXEmrCHDoaS0004": {
+          "description": "<p><strong>Gezeichnet von Angst:</strong> Der Held ist <em>Betäubt</em> und erleidet eine kosmetische körperliche Veränderung – eine weiße Strähne bildet sich in seinem Haar, seine Augen zucken die ganze Zeit, oder es manifestiert sich eine andere kleinere, körperliche Veränderung.</p>"
+        },
+        "RxXEmrCHDoaS0005": {
+          "description": "<p><strong>Verängstigt:</strong> Der Charakter erhält für den Rest der Begegnung (oder der Sitzung, wenn er sich nicht im Kampf befindet) das Handicap <em>Zögerlich</em>. Wenn er dieses bereits hat, ist er stattdessen Panisch.</p>"
+        },
+        "RxXEmrCHDoaS0006": {
+          "description": "<p><strong>Panisch:</strong> Der Charakter bewegt sich sofort seine volle Bewegungsweite plus Sprintwürfel weg von der Gefahr und ist <em>Angeschlagen</em>. Außerhalb des Kampfes erleidet der Ermittler außerdem für den Rest der Sitzung eine leichte Psychose (siehe unten).</p>"
+        },
+        "RxXEmrCHDoaS0007": {
+          "description": "<p><strong>Leichte Psychose:</strong> Das Opfer erhält ein leichtes Handicap. Wähle oder würfle auf der Tabelle <strong>Zufällige Psychosen</strong> unten, um eine leichte Psychose zu bestimmen.</p>"
+        },
+        "RxXEmrCHDoaS0008": {
+          "description": "<p><strong>Schwere Psychose:</strong> Wie leichte Psychose, aber wähle oder würfle auf der Tabelle <strong>Zufällige Psychosen</strong> unten, um eine schwere Psychose zu bestimmen.</p>"
+        },
+        "RxXEmrCHDoaS0009": {
+          "description": "<p>Der Held wird von dem Schrecken so überwältigt, dass ihr oder ihm das Herz stehen bleibt oder der Verstand aussetzt. Die Spielleiterin kann eines der folgenden Ergebnisse zufällig wählen oder entscheiden, was aufgrund der Art der Bedrohung, des Settings und des Charakters mehr Sinn ergibt.</p> <p><strong>Herzinfarkt:</strong> Der Held muss sofort eine Konstitutionsprobe mit -2 ablegen. Bei einem Erfolg ist er <em>Betäubt</em>. Bei einem Fehlschlag ist er <em>Ausgeschaltet</em> und stirbt innerhalb von 2W6 Runden. In letzterem Fall kann eine Heilenprobe mit -4 ihn retten, aber er bleibt <em>Ausgeschaltet</em>. Er kann danach normal behandelt werden (siehe Ausgeschaltet unter <strong>Heilung</strong> in <em>Savage Worlds</em>).</p> <p><strong>Psychotischer Zusammenbruch:</strong> Wenn der Held weniger als drei Psychosen hat, erleidet er sofort ein schweres Handicap nach Wahl oder würfelt auf der Tabelle @UUID[Compendium.swade-horror-companion.tables.RollTable.FXkFTcINac3fj0XR]{Zufällige Psychosen (schwer)}. Die unglückliche Seele wird zu einem NSC unter der Kontrolle der SL, bis er gefangen und rehabilitiert werden kann. Während dieser Zeit kann er katatonisch, gewalttätig, mörderisch etc. sein, abhängig vom Auslöser, seinem Wesen, dem Setting und den Umständen des Wahnsinns.</p>"
+        }
+      }
+    },
+    "UMvHNprsHA4tqSYj": {
+      "name": "Begegnungen",
+      "results": {
+        "UMvHNprsHA4t0000": {
+          "description": "<p><strong>Doppelter Ärger:</strong> Würfle zweimal und verwende beide Ergebnisse!</p>"
+        },
+        "UMvHNprsHA4t0001": {
+          "description": "<p><strong>Frieden:</strong> Es ist ruhig. Zu ruhig. Aber seltsamerweise passiert tatsächlich nichts.</p>"
+        },
+        "UMvHNprsHA4t0002": {
+          "description": "<p><strong>Einsturz:</strong> Ein Teil der Loge stürzt ein. Eine beliebige Aufwertung nach Wahl der SL geht bei einer Katastrophe, einem Feuer oder einer mysteriösen Fäulnis verloren.</p>"
+        },
+        "UMvHNprsHA4t0003": {
+          "description": "<p><strong>Verteidigung:</strong> Etwas bedroht die Loge direkt. Eine Kabale böser Wesen übt Vergeltung dafür, dass sie gejagt werden, oder ein Rivale lockt Monster an oder beschwört sie, um sie anzugreifen.</p>"
+        },
+        "UMvHNprsHA4t0004": {
+          "description": "<p><strong>Fackeln und Mistgabeln:</strong> Die Nachbarn sind über etwas verärgert. Vielleicht haben sie von den Monsterjägern erfahren und denken, dass sie tödliche Kreaturen in ihrem Hinterhof aufstacheln. Oder ein lokaler Beamter macht Ärger, ist aber offensichtlich ein böser Doppelgänger, der es auf die Loge und ihre Bewohner abgesehen hat. Die Weigerung, Maßnahmen zu ergreifen, hat schwerwiegende Folgen.</p>"
+        },
+        "UMvHNprsHA4t0005": {
+          "description": "<p><strong>Defizit:</strong> Die Loge benötigt Geld für Erhalt, Erweiterungen oder ein unerwartetes Dilemma. Die Helden müssen einen Weg finden, ein beträchtliches Einkommen zu erzielen. Vielleicht müssen sie einen ungeliebten Job als Geisterjäger annehmen, sich mit einem Verschwörungstheoretiker einlassen oder auf die Jagd nach wertvollen Schätzen gehen, um ihr Defizit auszugleichen.</p>"
+        },
+        "UMvHNprsHA4t0006": {
+          "description": "<p><strong>Diebe:</strong> Jemand will etwas von der Loge. Vielleicht hören Diebe von den darin gelagerten Schätzen (real oder eingebildet) und planen einen Raubüberfall. Die örtlichen Behörden entscheiden, etwas zu konfiszieren, das sie für gefährlich (oder wertvoll!) halten. Oder der „Fanclub“ schleicht sich ein, um ein Souvenir mitzunehmen.</p>"
+        },
+        "UMvHNprsHA4t0007": {
+          "description": "<p><strong>Krankheit:</strong> Irgendwas geht in der Loge um. Das Personal ist Ausgeschaltet und die Spielercharaktere sind <em>Erschöpft</em> und bleiben in diesem Zustand, bis sie die mysteriöse Quelle entdecken.</p>"
+        },
+        "UMvHNprsHA4t0008": {
+          "description": "<p><strong>Naturkatastrophe:</strong> Ein Feuer, eine Überschwemmung, ein Erdrutsch oder eine andere Naturkatastrophe bedroht die Loge. Vielleicht ist es vermeidbar, oder vielleicht müssen die Helden zur Rettung eilen und möglicherweise gegen einen Unhold kämpfen, der für die Tragödie verantwortlich ist.</p>"
+        },
+        "UMvHNprsHA4t0009": {
+          "description": "<p><strong>Wirtschaftliche Probleme:</strong> Die umliegenden Bürger, die Welt, ein Mäzen oder andere, die die lokale Wirtschaft beeinflussen, erleben eine massive Rezession. Dies könnte zu lokalen Kriminalitätswellen führen, Reisen behindern oder verhindern, die Verfügbarkeit von Vorräten wie Munition oder Ausrüstung zur Geisterjagd beeinträchtigen oder dazu führen, dass Mitarbeiter und andere Leute wegziehen. Die Auswirkungen hängen möglicherweise mit etwas zusammen, das die Helden beheben können, oder sie müssen vielleicht einfach warten, bis es zu einer Veränderung auf lokaler, nationaler oder globaler Ebene kommt.</p>"
+        },
+        "UMvHNprsHA4t0010": {
+          "description": "<p><strong>Die Gejagten:</strong> Irgendetwas jagt die Einheimischen in der Nähe der Loge oder ihrer Umgebung. Einheimische werden vermisst oder wurden getötet und die Bevölkerung bittet die Loge um Hilfe.</p>"
+        },
+        "UMvHNprsHA4t0011": {
+          "description": "<p><strong>Ausbruch:</strong> In den Straßen in der Nähe der Loge tauchen Monster auf. Es könnte sich um einen ausgewachsenen Zombieausbruch handeln, um ein Rudel Werwölfe, das an die Öffentlichkeit geht, oder um Vampire, die die Stadt als ihre persönliche Speisekammer übernehmen. Das Ereignis kann öffentlich oder eher subversiv sein.</p>"
+        },
+        "UMvHNprsHA4t0012": {
+          "description": "<p><strong>Heimsuchung:</strong> Ein Dämon, Geist oder anderes Wesen schlüpft in die physische Welt und lässt sich in der Loge der Helden nieder, angezogen von einem magischen Artefakt oder Ritual.</p>"
+        },
+        "UMvHNprsHA4t0013": {
+          "description": "<p><strong>Umbruch:</strong> Etwas Wichtiges ändert sich, vielleicht für immer. Der Schutzpatron der Loge könnte sterben, die Regierung könnte durch einen Putsch einer feindlichen Macht zum Scheitern verurteilt werden, befreundete Behörden könnten durch feindliche Mächte ersetzt werden, es könnte ein Gesetz erlassen werden, das die Aktionen der Helden ächtet, oder es könnte zu anderen grundlegenden Veränderungen kommen, die für das Szenario von entscheidender Bedeutung sind.</p>"
+        }
+      }
+    },
+    "UwCZ3jRKtoVRlley": {
+      "name": "Komplikation",
+      "results": {
+        "UwCZ3jRKtoVR0000": {
+          "description": "<p><strong>Umkämpft:</strong> Ein mächtiger Rivale will die Loge für sich. Er versucht die ganze Zeit, sie durch List, Gewalt, Erpressung, Lügen oder sogar heilige Schriften in seinen Besitz zu bekommen! Das ist normalerweise ein Schurke, kann aber auch eine rivalisierende Abenteurergruppe oder ein unfreundlicher Aristokrat, Herrscher oder Geschäftsmann sein, der einen kleinen Groll hegt.</p> <p>Die Gruppe erhält das Handicap <em>Feind (leicht)</em>. Der Feind könnte mächtig sein, aber nur gelegentlich auftauchen, oder er ist weniger stark, tritt aber häufiger in Erscheinung.</p>"
+        },
+        "UwCZ3jRKtoVR0001": {
+          "description": "<p><strong>Verfallen:</strong> Die Loge fällt auseinander. Vielleicht ist sie alt, wurde schlecht gebaut, liegt an einer erodierenden Seeklippe oder wurde einmal zu oft von Zombiehorden angegriffen. Türen klemmen, Ratten krabbeln in den Wänden, Bücher sind durch Schimmel ruiniert, Böden neigen sich leicht schräg oder Mauerstücke fallen wahllos herunter. Beim Auswürfeln von Begegnungen führt ein Ergebnis von 5–9 zum Einsturz.</p>"
+        },
+        "UwCZ3jRKtoVR0002": {
+          "description": "<p><strong>Verflucht:</strong> Der Ort stinkt nach uralter und verdorbener Macht. Jeder Charakter mit einem <em>Arkanen Hintergrund</em> erhält immer +1 zu seinen Proben, aber ein <em>Kritischer Fehlschlag</em> hat besonders verheerende Folgen. Eine permanente Verletzung, dämonische Besessenheit, das Öffnen von Portalen für eine Flut übernatürlicher Feinde oder ähnliche Katastrophen sind alle möglich.</p>"
+        },
+        "UwCZ3jRKtoVR0003": {
+          "description": "<p><strong>Gedämpft:</strong> Wirker erhöhen die Kosten für alle Mächte, die innerhalb des Gebäudes (oder eines von der SL festgelegten Bereichs des Geländes) aktiviert werden, um 1.</p>"
+        },
+        "UwCZ3jRKtoVR0004": {
+          "description": "<p><strong>Trostlos:</strong> Die Gegend ist arm, verfügt über wenige Ressourcen und/oder ist extrem abgelegen. Die Leute der Gegend sind in der Regel verarmt und die Besitzer müssen ständig 25% ihrer Einnahmen in die Loge oder die lokale Wirtschaft stecken, um sie über Wasser zu halten.</p>"
+        },
+        "UwCZ3jRKtoVR0005": {
+          "description": "<p><strong>Unheilverkündend:</strong> Das Gebäude ist labyrinthisch, furchterregend, erinnert an eine schreckliche Tragödie oder einen Verrat, ist hässlich oder befindet sich vielleicht an einem seltsamen oder unnatürlichen Ort. Besucher fühlen sich dort unwohl, Aushilfen sind schwer zu finden (und zu behalten), und die Welt nimmt die Bewohner unweigerlich als verdorben wahr.</p> <p>Gruppenmitglieder erhalten das Handicap <em>Pech</em> (das verschlimmert kein möglicherweise bereits bestehendes Handicap <em>Pech</em> eines Charakters). Würfle erneut, bis du ein anderes Ergebnis erhältst, falls der Vorteil des Logenhauses <em>Angesehen</em> ist.</p>"
+        },
+        "UwCZ3jRKtoVR0006": {
+          "description": "<p><strong>Heimgesucht:</strong> Das Gebäude wird von einem oder mehreren feindseligen Geistern heimgesucht. Vielleicht sind sie hinterhältig und verursachen schreckliche Unfälle, die ihre Anwesenheit verbergen, oder sie sind kreischende Schrecken, die jede Nacht durch die Gänge streifen und auf der Suche nach Ärger und Unheil sind. Es dürfte beträchtliche Forschungsarbeit und Mühen erfordern, das Gelände von diesen Phantomen zu befreien.</p>"
+        },
+        "UwCZ3jRKtoVR0007": {
+          "description": "<p><strong>Eindringlinge:</strong> Die Loge wird häufig von irgendwelchen Feinden angegriffen. Das Gebäude könnte über einer alten Begräbnisstätte liegen, über nicht kartografierten Tunneln oder Portalen in eine andere Welt.</p> <p>Die Feinde tauchen manchmal auf, um Ärger zu verursachen, Beweise zu vernichten oder sogar um anzugreifen. Sie könnten Geister, Dämonen, ein unterirdisches Volk, Ghule, Untote oder sogar Wesen aus unheimlichen Dimensionen sein.</p>"
+        },
+        "UwCZ3jRKtoVR0008": {
+          "description": "<p><strong>Entweiht:</strong> Die Struktur wurde auf einer Art verdorbenem Boden errichtet. Solange sie sich auf dem Gelände befinden, erhalten übernatürlich böse Wesen +1 auf alle Eigenschaftsproben.</p>"
+        },
+        "UwCZ3jRKtoVR0009": {
+          "description": "<p><strong>Seltsames Personal:</strong> Das Personal, das den täglichen Betrieb der Loge ermöglicht, ist ein wenig seltsam. Sie haben möglicherweise unangenehme Gewohnheiten oder ein abstoßendes Verhalten, sind Mitglieder einer mitunter problematischen Sekte oder eines Ordens oder sind einfach allgemein nicht vertrauenswürdig.</p>"
+        }
+      }
+    },
+    "dHRbjRpU3uRDwmz8": {
+      "name": "Exotische Ritualkomponenten",
+      "results": {
+        "dHRbjRpU3uRD0000": {
+          "description": "<em>1:</em> <p> <strong>Seltenes Haar:</strong> Eine kleine Anzahl von Haarfollikeln von einem bestimmten Spendertyp. <strong><em>Beispiele: Haarsträhnen von einer 100 Jahre alten Frau, Haare aus der Mähne eines Löwen.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0001": {
+          "description": "<em>2:</em> <p> <strong>Giftiges Tier:</strong> Ein lebendes und potenziell gefährliches Exemplar, das als Teil der Vorbereitungen geopfert wird. <strong><em>Beispiele: eine Kobra, eine lebende Klapperschlange.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0002": {
+          "description": "<em>3:</em> <p> <strong>Radioaktives Material:</strong> Natürlich vorkommende oder Abfallprodukte, die ohne Abschirmung gefährlich radioaktiv sind. <strong><em>Beispiele: 12 Unzen Radium, 2 Unzen Uran.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0003": {
+          "description": "<em>4:</em> <p> <strong>Atypische Teile:</strong> Organische Bestandteile, die von einem kranken oder ungewöhnlichen Subjekt geerntet wurden. <strong><em>Beispiele: das Gehirn eines tollwütigen Tieres, das Fell einer Albinokatze.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0004": {
+          "description": "<em>5:</em> <p> <strong>Seltenes Pulver:</strong> Die zerquetschten Überreste von etwas Teurem oder Ungewöhnlichem. <strong><em>Beispiele: Asche aus einem Waldbrand, Nashorn-Stoßzahnpulver.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0005": {
+          "description": "<em>6:</em> <p> <strong>Verfluchtes Totem:</strong> Ein Gegenstand, der von dunkler Magie berührt wurde. <strong><em>Beispiele: ein gebundener böser Geist, ein verfluchter Gegenstand.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0006": {
+          "description": "<em>7:</em> <p> <strong>Menschliche Überreste:</strong> Teile eines verstorbenen menschlichen Körpers. <strong><em>Beispiele: gemahlene menschliche Knochen, 5 Liter Blut von einer Person, ein Auge oder ein abgetrennter Finger.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0007": {
+          "description": "<em>8:</em> <p> <strong>Natürliche Konstrukte:</strong> Etwas, das in der Natur geschaffen wurde, muss gefunden und geborgen werden. <strong><em>Beispiele: ein Falken-Nest, eine Tritonmuschel.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0008": {
+          "description": "<em>9:</em> <p> <strong>Edelmetall:</strong> Eine teure Menge reinen Edelmetalls. <strong><em>Beispiele: 12 Unzen reines Silber, 2 Unzen massives Gold.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0009": {
+          "description": "<em>10:</em> <p> <strong>Großes Tier:</strong> Als Teil der Vorbereitungen muss ein lebendes Exemplar geopfert werden. <strong><em>Beispiele: eine Kuh, ein Hirsch.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0010": {
+          "description": "<em>11:</em> <p> <strong>Große Trophäen:</strong> Die Knochen, Hauer oder das Horn eines sehr großen Tieres. <strong><em>Beispiele: ein Elefanten-Stoßzahn, ein Walknochen.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0011": {
+          "description": "<em>12:</em> <p> <strong>Okkulte Gegenstände:</strong> Überreste eines makabren Wesens. <strong><em>Beispiele: Dämonenblut, Staub von verwesenden Untoten.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0012": {
+          "description": "<em>13:</em> <p> <strong>Symbol der Emotion:</strong> Ein Gegenstand, der eine extreme Emotion repräsentiert. <strong><em>Beispiele: die Träne eines Kindes, ein zurückgegebener Verlobungsring.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0013": {
+          "description": "<em>14:</em> <p> <strong>Mordreliquie:</strong> Ein Gegenstand, der an einem brutalen Mord beteiligt war. <strong><em>Beispiele: der Ehering einer ermordeten Braut, die Mordwaffe eines Serienmörders.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0014": {
+          "description": "<em>15:</em> <p> <strong>Seltene Steine:</strong> Natürlich vorkommende Steine in unbearbeitetem Zustand. <strong><em>Beispiele: ungeschliffene Jade, ein glatter Stein aus einem tiefen Fluss.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0015": {
+          "description": "<em>16:</em> <p> <strong>Alte Flüssigkeiten:</strong> Alle abgefüllten Substanzen, die älter als 100 Jahre sind. <strong><em>Beispiele</em></strong>: <em>Alter Wein, mehr als ein Jahrhundert gelagertes Wasser.</em> </p>"
+        },
+        "dHRbjRpU3uRD0016": {
+          "description": "<em>17:</em> <p> <strong>Seltene Pflanzen:</strong> Schwer zu findende oder spezialisierte Pflanzen. <strong><em>Beispiele: Nachtblühende Blumen, fleischfressende Pflanzen.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0017": {
+          "description": "<em>18:</em> <p> <strong>Kristallisierte Objekte:</strong> Jeder sich natürlich bildende Kristall oder eine ähnliche Substanz. <strong><em>Beispiele: versteinertes Baumharz (Bernstein), ein Rubin.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0018": {
+          "description": "<em>19:</em> <p> <strong>Gruselige Taxidermie:</strong> Grausig konservierte Körperteile von Tieren oder Menschen. <strong><em>Beispiele: eine Gorillapfote, ein Schrumpfkopf.</em></strong> </p>"
+        },
+        "dHRbjRpU3uRD0019": {
+          "description": "<em>20:</em> <p> <strong>Heilige oder unheilige Relikte:</strong> Gegenstände, die von wahren Gläubigen verehrt werden. <strong><em>Beispiele: das Leichentuch eines Heiligen, die Klinge eines berühmten Sünders.</em></strong> </p>"
+        }
+      }
+    },
+    "fWf0DTarOUrnOSqM": {
+      "name": "Veteran der Dunklen Welt",
+      "results": {
+        "fWf0DTarOUrn0000": {
+          "description": "<em>1–6:</em> <p><strong>Schweres Handicap:</strong> Das Wesen erhält ein zusätzliches schweres Handicap seiner Wahl.</p>"
+        },
+        "fWf0DTarOUrn0001": {
+          "description": "<em>7–8:</em> <p> <strong>Verhext:</strong> Der Veteran ist verflucht oder in etwas hineingelaufen, das ihn für immer verhext hat. Er erhält das Handicap <em>Pech</em>. </p>"
+        },
+        "fWf0DTarOUrn0002": {
+          "description": "<em>9–10:</em> <p> <strong>Nachtängste:</strong> Die Träume des Charakters werden von den vielen schrecklichen Dingen heimgesucht, die er gesehen hat. Er hat das Handicap <em>@UUID[Compendium.swade-horror-companion.hindrances.Item.GGgfB9yEDMJy9S1x]{Nachtängste}</em>. Wenn er es bereits hat, zieht er von Willenskraftproben 2 statt 1 ab. </p>"
+        },
+        "fWf0DTarOUrn0003": {
+          "description": "<em>11–12:</em> <p> <strong>Flashbacks:</strong> Die Gedanken des Überlebenden drehen sich oft um längst vergangene Zeiten und längst verstorbene Freunde. Immer wenn seine Aktionskarte im Kampf ein Kreuz ist, wird er <em>Abgelenkt</em>. </p>"
+        },
+        "fWf0DTarOUrn0004": {
+          "description": "<em>13:</em> <p> <strong>Verzweifelt:</strong> Der Veteran beginnt zu glauben, dass er seinen langen und schrecklichen Kampf nicht gewinnen wird. Er zieht 2 von allen Willenskraftproben ab. </p>"
+        },
+        "fWf0DTarOUrn0005": {
+          "description": "<em>14–15:</em> <p> <strong>Verstümmelt:</strong> Eine Begegnung mit einer übernatürlichen Kreatur hat dazu geführt, dass eines der Gliedmaßen des Charakters verstümmelt wurde oder ganz fehlt. Wirf 1W6: Bei 1–3 ist er Langsam (leicht); bei 4–6 verlor er seine Nebenhand und hat das Handicap <em>Einarmig</em>. </p>"
+        },
+        "fWf0DTarOUrn0006": {
+          "description": "<em>16–17:</em> <p> <strong>Gejagt:</strong> Das Wesen hat mächtige oder zahlreiche Feinde, die seinen Tod wollen. Höchstwahrscheinlich sind sie im Recht; er hat ihnen, ihrer Familie oder ihrer Art vor langer Zeit Unrecht getan und sie wollen Vergeltung. Er hat das Handicap <em>Feind (schwer)</em>. </p>"
+        },
+        "fWf0DTarOUrn0007": {
+          "description": "<em>18–19:</em> <p> <strong>Leichtsinnig:</strong> Der Charakter ist allem überdrüssig und erhält das Handicap <em>Impulsiv</em>. </p>"
+        },
+        "fWf0DTarOUrn0008": {
+          "description": "<em>20:</em> <p> <strong>Dem Tod geweiht:</strong> Der Veteran ist in der fernen Vergangenheit einer mächtigen übernatürlichen Macht in die Quere gekommen, die seinen Tod will. Er erhält das Handicap <em>Verdammt</em>. </p>"
+        }
+      }
+    }
+  }
+}

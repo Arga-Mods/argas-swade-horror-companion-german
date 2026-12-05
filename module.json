@@ -1,0 +1,82 @@
+{
+    "id": "argas-swade-horror-companion-german",
+    "title": "Arga's SWADE Horror Companion (German)",
+    "description": "German fan translation of the Savage Worlds Horror Companion module (swade-horror-companion) via Babele, published with permission of Ulisses Spiele. – Deutsche Fan-Übersetzung des Moduls „Savage Worlds Horror Companion“ (swade-horror-companion) mittels Babele, mit Genehmigung von Ulisses Spiele.",
+    "version": "14.0.1",
+    "authors": [
+        {
+            "name": "Arga",
+            "url": "https://github.com/Arga-Mods"
+        }
+    ],
+    "url": "https://github.com/Arga-Mods/argas-swade-horror-companion-german",
+    "manifest": "https://github.com/Arga-Mods/argas-swade-horror-companion-german/releases/latest/download/module.json",
+    "download": "https://github.com/Arga-Mods/argas-swade-horror-companion-german/releases/download/14.0.1/argas-swade-horror-companion-german.zip",
+    "readme": "https://github.com/Arga-Mods/argas-swade-horror-companion-german/blob/main/README.md",
+    "bugs": "https://github.com/Arga-Mods/argas-swade-horror-companion-german/issues",
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14"
+    },
+    "esmodules": [
+        "register.js"
+    ],
+    "styles": [
+        "styles/umlaute.css",
+        "styles/grafiken.css",
+        "styles/welcome.css"
+    ],
+    "languages": [
+        {
+            "lang": "de",
+            "name": "Deutsch",
+            "path": "lang/de.json"
+        }
+    ],
+    "relationships": {
+        "requires": [
+            {
+                "id": "babele",
+                "type": "module",
+                "compatibility": {}
+            },
+            {
+                "id": "swade-horror-companion",
+                "type": "module",
+                "compatibility": {
+                    "minimum": "14.0.1"
+                }
+            },
+            {
+                "id": "argas-swade-translation-german",
+                "type": "module",
+                "reason": "Deutsche Übersetzung des SWADE-Grundregelwerks (SWADE Core Rules).",
+                "compatibility": {
+                    "minimum": "14.0.5"
+                }
+            },
+            {
+                "id": "lib-wrapper",
+                "type": "module",
+                "reason": "Nötig, damit die Inhaltsübersicht des Bestiariums und der Archetypen die deutschen Token-Bilder zeigt (libWrapper)."
+            }
+        ],
+        "recommends": [
+            {
+                "id": "lang-de",
+                "type": "module",
+                "reason": "Deutsche Übersetzung derjenigen Bereiche der Foundry-Oberfläche, die durch die „normale“ Umstellung auf Deutsch nicht erfasst werden (German [Core])."
+            }
+        ],
+        "systems": [
+            {
+                "id": "swade",
+                "type": "system",
+                "compatibility": {
+                    "minimum": "6",
+                    "verified": "6.0.4"
+                }
+            }
+        ]
+    }
+}

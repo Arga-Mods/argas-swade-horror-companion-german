@@ -1,0 +1,269 @@
+/* Begrüßungsfenster im Erscheinungsbild des Horror Companion: Seitenhintergrund, Überschriften-
+   schrift und Pinselstrich werden aus dem Originalmodul verlinkt und nicht mitgeliefert. */
+
+.application.dialog.arga-horror-welcome {
+  --arga-hc-rot: #d2232a;
+  --arga-hc-dunkelrot: #7b1419;
+  --arga-hc-braun: #602f24;
+  --arga-hc-tinte: #1c1410;
+  --arga-hc-papier: #f2efe5;
+  border: 1px solid var(--arga-hc-dunkelrot);
+  border-radius: 4px;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.85), 0 0 10px rgba(123, 20, 25, 0.55);
+}
+
+/* Zentrierung ohne Messung: Foundry misst die Höhe beim Öffnen, bevor Inhalt und Bild geladen
+   sind, und setzt das Fenster dadurch zu tief. `!important`, weil Foundry `left`/`top` direkt am
+   Element setzt; register.js entfernt die Klasse, sobald am Fenstertitel gezogen wird. */
+.application.dialog.arga-horror-welcome.arga-hc-zentriert {
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%);
+}
+
+.application.dialog.arga-horror-welcome .window-header {
+  background: linear-gradient(180deg, #2a1512 0%, #0b0706 100%);
+  border-bottom: 2px solid var(--arga-hc-rot);
+}
+
+.application.dialog.arga-horror-welcome .window-title,
+.application.dialog.arga-horror-welcome .window-header button {
+  color: var(--arga-hc-papier);
+}
+
+/* Das Seitenbild ist hochformatig und wird auf das Fenster gestaucht, damit der verwitterte Rand
+   sichtbar bleibt (bei `cover` bliebe nur die helle Blattmitte). Die Höhe von 107 % schneidet oben
+   die äußere Hälfte des breiten Randstreifens ab; er ist dann so breit wie die Seitenränder. */
+.application.dialog.arga-horror-welcome .window-content {
+  position: relative;
+  padding: 2.5rem 2rem 2.2rem;
+  background: var(--arga-hc-papier) url("../../swade-horror-companion/assets/layout/HC-Page-Background.webp") center / 100% 107% no-repeat;
+  color: var(--arga-hc-tinte);
+}
+
+/* Das Seitenbild hat unten keinen verwitterten Rand. Dieselbe Seite liegt deshalb gespiegelt
+   darüber; die Maske lässt davon nur den untersten Streifen stehen (den oberen Rand des Bildes). */
+.application.dialog.arga-horror-welcome .window-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("../../swade-horror-companion/assets/layout/HC-Page-Background.webp") center / 100% 107% no-repeat;
+  transform: scaleY(-1);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 4%, transparent 9%);
+  mask-image: linear-gradient(to bottom, #000 0, #000 4%, transparent 9%);
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-panel,
+.application.dialog.arga-horror-welcome .form-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+  font-size: 1.02em;
+  color: var(--arga-hc-tinte);
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-panel img {
+  display: block;
+  margin: 0 auto;
+  border: none;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-title {
+  text-align: center;
+  font-family: Clarisse-Peg, "Palatino Linotype", serif;
+  font-size: 1.7em;
+  line-height: 1.15;
+  color: var(--arga-hc-braun);
+}
+
+/* Clarisse-Peg hat kein Unterschneidungspaar für „WA“; die Lücke wird hier von Hand geschlossen. */
+.application.dialog.arga-horror-welcome .arga-hc-title .arga-hc-eng {
+  letter-spacing: -0.14em;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-strich {
+  height: 0.8rem;
+  margin: -0.2rem auto 0.1rem;
+  width: 78%;
+  background: url("../../swade-horror-companion/assets/layout/smear.png") center / 100% 100% no-repeat;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-center {
+  text-align: center;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-original {
+  text-align: center;
+  font-weight: bold;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-ok {
+  color: #2f6b34;
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-fehlt {
+  color: #a3151b;
+}
+
+.application.dialog.arga-horror-welcome hr {
+  width: 100%;
+  margin: 0.15rem 0;
+  border: none;
+  border-top: 1px solid rgba(96, 47, 36, 0.45);
+}
+
+.application.dialog.arga-horror-welcome .arga-hc-dismiss {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  /* Abstand zur Linie darüber gleich dem zur Knopfleiste darunter. */
+  margin-top: 0.4rem;
+  color: var(--arga-hc-tinte);
+}
+
+/* `pre-line` lässt das "\n" in der Beschriftung zum Zeilenumbruch werden, sodass die beiden
+   langen Knöpfe zweizeilig stehen. */
+.application.dialog.arga-horror-welcome .form-footer {
+  margin-top: 0;
+}
+
+.application.dialog.arga-horror-welcome .form-footer button {
+  white-space: pre-line;
+  line-height: 1.25;
+  font-size: 0.95em;
+  padding: 0.35rem 0.5rem;
+  background: rgba(28, 20, 16, 0.92);
+  border: 1px solid var(--arga-hc-dunkelrot);
+  color: var(--arga-hc-papier);
+}
+
+.application.dialog.arga-horror-welcome .form-footer button[data-action="close"]:not(:only-child) {
+  flex: 0 0 auto;
+  padding-inline: 1.4rem;
+}
+
+.application.dialog.arga-horror-welcome .form-footer button:hover {
+  background: var(--arga-hc-dunkelrot);
+  box-shadow: 0 0 8px rgba(210, 35, 42, 0.6);
+}
+
+/* Schließen: Foundry setzt dabei die Klasse `minimizing` und `max-height: 0`, blendet den Inhalt
+   aus und wartet auf das Ende eines CSS-Übergangs (höchstens eine Sekunde). Hier bleibt das
+   Fenster stattdessen in voller Größe stehen, färbt sich dunkel blutrot und verlischt (Animation). Die
+   Farbe kommt von einer roten Fläche, die multiplizierend über dem Fenster liegt: Helles Papier
+   nimmt genau ihren Ton an, dunkle Schrift bleibt dunkel. Der Übergang auf `outline-offset` ist
+   unsichtbar und dient nur als Endsignal für Foundry; die Übergänge der Kindelemente sind
+   abgeschaltet, weil ihr Ende das Signal vorzeitig auslösen würde. */
+.application.dialog.arga-horror-welcome.minimizing {
+  max-height: 100vh !important;
+  outline-offset: 1px;
+  transition: outline-offset 0.97s linear;
+  animation: arga-hc-verlöschen 0.97s ease-in forwards;
+}
+
+.application.dialog.arga-horror-welcome.minimizing::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  border-radius: inherit;
+  background: #6a0606;
+  mix-blend-mode: multiply;
+  animation: arga-hc-blut 0.97s ease-in forwards;
+}
+
+/* Schattenbild über der roten Fläche: der Umriss einer Kreatur. Das freigestellte Bild aus dem
+   Originalmodul dient nur als Maske einer dunklen Fläche; es wird verlinkt und nicht mitgeliefert.
+   Der Umriss erscheint erst, wenn das Rot steht, und geht mit dem Verlöschen des Fensters unter.
+   Welche Kreatur gezeigt wird, bestimmt die Klasse `arga-hc-monster-…`, die register.js setzt. */
+.application.dialog.arga-horror-welcome[class*="arga-hc-monster-"].minimizing::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 11;
+  pointer-events: none;
+  background: #0a0000;
+  -webkit-mask: var(--arga-hc-monster) center 60% / auto 86% no-repeat;
+  mask: var(--arga-hc-monster) center 60% / auto 86% no-repeat;
+  filter: blur(5px);
+  opacity: 0;
+  animation: arga-hc-schatten 0.97s ease-out forwards;
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-ichthynit {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWHC_35_Icthynite_Falk_Haensel.webp");
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-werwolf {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWBL_Werewolf_Irina_Kuzmina.webp");
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-werjaguar {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWHC_46_Werejaguar_Allen_Geneta.webp");
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-teufelsartige {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWHC_20_Devilkin_Allen_Geneta.webp");
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-stacheldaemon {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWHC_19_Spined_Demon_Allen_Geneta.webp");
+}
+
+.application.dialog.arga-horror-welcome.arga-hc-monster-kutscher {
+  --arga-hc-monster: url("../../swade-horror-companion/assets/pawns/SWHC_8_The_Black_Coachman_Vincenzo_Sirianni.webp");
+}
+
+.application.dialog.arga-horror-welcome.minimizing * {
+  transition: none !important;
+}
+
+.application.dialog.arga-horror-welcome.minimizing .window-content {
+  display: flex;
+}
+
+@keyframes arga-hc-blut {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes arga-hc-schatten {
+  0% { opacity: 0; transform: scale(0.94); }
+  20% { opacity: 0; transform: scale(0.94); }
+  40% { opacity: 0.5; transform: scale(1); }
+  100% { opacity: 0.55; transform: scale(1.07); }
+}
+
+@keyframes arga-hc-verlöschen {
+  0% {
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.85), 0 0 10px rgba(123, 20, 25, 0.55);
+  }
+  25% {
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 50px 14px rgba(90, 4, 4, 0.9), 0 0 120px 34px rgba(90, 4, 4, 0.45);
+  }
+  52% {
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 50px 14px rgba(90, 4, 4, 0.9), 0 0 120px 34px rgba(90, 4, 4, 0.45);
+  }
+  100% {
+    opacity: 0;
+    filter: brightness(0);
+    box-shadow: 0 0 0 0 rgba(90, 4, 4, 0);
+  }
+}

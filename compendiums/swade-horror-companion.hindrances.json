@@ -1,0 +1,95 @@
+{
+	"label": "Handicaps",
+	"mapping": {
+		"description": "system.description"
+	},
+	"entries": {
+		"4TTjJ2BbG9gWqoxM": {
+			"name": "Materialkomponenten",
+			"description": "<section class=\"description\">\n<p class=\"requirement\">\n<strong class=\"red-cap\">Anmerkung:</strong> Dieses Handicap kann nur von einem Charakter mit einem <em>Arkanen Hintergrund</em> genommen werden.\n    </p>\n<p>\n      Die Mächte des Zauberkundigen verbrauchen materielle Gegenstände. Vielleicht muss ein Medium Salbei verbrennen,\n      um <em>Verbannen</em> zu wirken, oder ein Kleriker benötigt sakramentales Brot, um seinen Verbündeten\n      <em>Waffe verbessern</em> zu verleihen.\n    </p>\n<p>\n      Es wird davon ausgegangen, dass solche Gegenstände griffbereit sind, normalerweise in einer Tasche, einem Beutel\n      oder einem praktischen Behältnis. Wenn der Wirker jemals seines Besitzes beraubt wird und nicht an die\n      benötigten Materialien herankommt, reduziert er alle Proben für arkane Fertigkeiten um 4, bis diese\n      wiedererlangt wurden ($50 × Rang des Wirkers in einem Laden oder einen Tag lang in einer geeigneten Umgebung mit\n      einer Überlebensprobe pro Rang neue sammeln).\n    </p>\n<p>Einem Wirker gehen auch die materiellen Komponenten aus, wenn er einen <em>Kritischen Fehlschlag</em> würfelt, und er kann sie wie oben beschrieben wieder auffüllen.</p>\n</section>"
+		},
+		"6M9t6H0QlKsbdYNI": {
+			"name": "Verflucht",
+			"description": "<section class=\"description\">\n<p class=\"requirement\">\n<strong class=\"red-cap\">Anmerkung:</strong> Dieses Handicap kann nur genommen werden, wenn das Setting den <em>Arkanen\n      Hintergrund (Wunder)</em> erlaubt.\n    </p>\n<p>\n      Dein Held ist mit einer dunklen Macht in Kontakt gekommen und seitdem von deren Berührung gezeichnet. Nützliche\n      magische Mächte und Effekte, die ihm helfen sollen, einschließlich derer, die von Verbündeten oder ihm selbst\n      gewirkt werden, erleiden einen Abzug von -2 auf den arkanen Fertigkeitswurf. Schlimmer noch, wenn der Wurf ein\n      <em>Kritischer Fehlschlag</em> ist, wird der Wirker <em>Betäubt</em>! Der Abzug gilt auch, wenn sich der verfluchte Charakter\n      innerhalb einer Macht mit Flächeneffekt befindet oder durch den Modifikator <em>Zusätzliche Empfänger</em> anvisiert wird.\n    </p>\n<p>Die Verfluchung hat keine Wirkung auf schädliche Mächte.</p>\n</section>"
+		},
+		"6xoCqqTK4kktzh5U": {
+			"name": "Aberglaube",
+			"description": "<section class=\"description\">\n<p>\n      Manche Opfer finden etwas, das ihnen hilft, mit den Schrecken umzugehen, denen sie ausgesetzt sind. Wähle eine\n      einfache Angewohnheit oder einen Gegenstand. Solange der Charakter dieser Angewohnheit nachgehen kann oder den\n      Gegenstand griffbereit hat, ist alles in Ordnung. Ist dies nicht der Fall, erleidet er -1 auf alle\n      Eigenschaftsproben.\n    </p>\n</section>"
+		},
+		"BhQa8HHbbNH1oi6v": {
+			"name": "Grauen",
+			"description": "<section class=\"description\">\n<p>\n      Der Ermittler ist ein eher pessimistischer Typ, der glaubt, dass das Licht am Ende des Tunnels ein Güterzug mit\n      seinem Namen drauf ist. Er addiert +2 zu den Ergebnissen misslungener @UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc003settin.JournalEntryPage.03expandedfear00#furchtproben]{Furchtproben}.\n    </p>\n</section>"
+		},
+		"GGgfB9yEDMJy9S1x": {
+			"name": "Nachtängste",
+			"description": "<section class=\"description\">\n<p>\n      Das Land Nod ist für den Ermittler ein ständiger Albtraum. Er wälzt sich hin und her wie ein Opfer auf einer\n      heißen Streckbank und hält wahrscheinlich jeden in Hörweite mit seinen nächtlichen Qualen wach. Die wiederholte\n      Belastung seiner Psyche führt zu einer insgesamt geschwächten Entschlossenheit, so dass er 1 von allen\n      Willenskraftproben abziehen muss.\n    </p>\n<p>\n      Jeder, der in der Nähe schläft, hat wahrscheinlich ebenfalls eine lange Nacht vor sich (siehe Schlaf in\n      <em>Savage Worlds</em> für mögliche Konsequenzen).\n    </p>\n</section>",
+			"effects": {
+				"I6yYdIsyUtLmhaMz": {
+					"name": "Nachtängste"
+				}
+			}
+		},
+		"Lwnaq3rrHTG3XBo4": {
+			"name": "Unnatürlicher Appetit",
+			"description": "<section class=\"description\">\n<p>\n      Dein Ermittler isst etwas, was die meisten anderen ekelhaft finden, beispielsweise Papier, Essensreste aus\n      Mülltonnen, Insekten oder sogar verdorbene Lebensmittel.\n    </p>\n<p>Dies verringert seine Überredenproben um -2, wenn er mit Leuten zu tun hat, die seine seltsamen Essgewohnheiten sehen oder kennen.</p>\n</section>",
+			"effects": {
+				"I5tYdIsyUtLmhaMz": {
+					"name": "Unnatürlicher Appetit"
+				}
+			}
+		},
+		"QJIvyphECkzxakiy": {
+			"name": "Bluter",
+			"description": "<section class=\"description\">\n<p>\n      Einige Personen bluten mehr als andere. Vielleicht ist das eine genetische Veranlagung oder das Opfer hat einfach\n      nur Pech und seine Angreifer stechen jedes Mal eine Vene oder Arterie an, wenn es von einem Verrückten mit einem\n      Messer verletzt wird.\n    </p>\n<p>\n      Jedes Mal, wenn das Opfer eine <em>Wunde</em> erleidet, die es nicht <em>Ausschaltet</em>, beginnt es zu bluten. Jede Runde,\n      nachdem es die <em>Wunde</em> erlitten hat, muss das Opfer eine Konstitutionsprobe als freie Aktion ablegen oder erleidet\n      eine Stufe <em>Erschöpfung</em>, die zum Tod führen kann. Die Blutung kann durch eine Steigerung bei der\n      Konstitutionsprobe oder eine erfolgreiche Probe auf <em>Heilen</em> gestoppt werden.\n    </p>\n</section>"
+		},
+		"VRe666RquiwuDOS9": {
+			"name": "Verdammt",
+			"description": "<section class=\"description\">\n<p>\n      Der Tod wartet sehnsüchtig auf deinen Helden. Vielleicht hat dein Held ihn irgendwann auf seinem Weg betrogen oder wurde\n      von den Toten zurückgebracht und hat beim Fährmann noch eine Rechnung offen. Was auch immer der Grund ist, der\n      Held zieht 2 von Proben ab, um <em>Schaden wegzustecken</em>.\n    </p>\n</section>",
+			"effects": {
+				"I9oYdIsyUtLmhaMz": {
+					"name": "Verdammt"
+				}
+			}
+		},
+		"aJbKdMvzj8RzSxdL": {
+			"name": "Tiefer Schlaf",
+			"description": "<section class=\"description\">\n<p>\n      Selbst ein Gewitter aus der Hölle kann diesen dösenden Dulli nicht wecken. Sobald er einschläft, muss er eine\n      Wahrnehmungsprobe (-4) ablegen, um aufzuwachen. Außerdem erleidet er einen Abzug von -4 auf Konstitutionsproben,\n      um wach zu bleiben.\n    </p>\n</section>",
+			"effects": {
+				"I7pYdIsyUtLmhaMz": {
+					"name": "Tiefer Schlaf (Wach bleiben)"
+				},
+				"I8iYdIsyUtLmhaMz": {
+					"name": "Tiefer Schlaf (Aufwachen)"
+				}
+			}
+		},
+		"dovkhoSQzYVPbfCL": {
+			"name": "Amourös",
+			"description": "<section class=\"description\">\n<p>\n      Der Charakter verliebt sich leicht in ein hübsches Gesicht. Vielleicht ist es Wollust oder Lüsternheit, vielleicht\n      hat er aber auch einfach nur einen scharfen Blick für natürliche Schönheit. Amouröse Charaktere erleiden einen\n      Abzug von -2, wenn sie Herausforderungen durch einen Charakter mit dem Talent <em>Attraktiv</em> oder <em>Sehr Attraktiv</em>\n      widerstehen.\n    </p>\n</section>"
+		},
+		"e4rjwGshzwhwoChy": {
+			"name": "Rüpel",
+			"description": "<section class=\"description\">\n<p>\n      Diesem Übeltäter macht nichts mehr Spaß, als anderen das Leben zur Hölle zu machen, vor allem wenn diese „anders“\n      sind. Als leichtes Handicap macht der Rüpel häufig jeden runter, den er nicht mag, der ihn bedroht oder von dem\n      er glaubt, dass er nicht dazugehört. Als schweres Handicap ist der Rüpel bereit und in der Lage, Konfrontationen\n      zu körperlichen Auseinandersetzungen eskalieren zu lassen.\n    </p>\n</section>"
+		},
+		"eT1kL4LfX9vD924z": {
+			"name": "Schreckhaft",
+			"description": "<section class=\"description\">\n<p>\n      Jede Kleinigkeit lässt diese Person nervös und ängstlich zurück. Jedes Mal, wenn es ein plötzliches Geräusch,\n      einen Schock oder eine Überraschung gibt (Entscheidung der SL), muss der schreckhafte Charakter eine Furchtprobe\n      ablegen.\n    </p>\n</section>"
+		},
+		"eT23QufwrJDIkW1d": {
+			"name": "Kugelmagnet",
+			"description": "<section class=\"description\">\n<p>\n      Manche Menschen sind immer zur falschen Zeit am falschen Ort. Diese unglückliche Seele wird durch versehentliche\n      Schüsse (siehe Treffer auf Unbeteiligte) mit einer 1–2 für einschüssige Waffen und einer 1–3 für Schrotflinten\n      oder vollautomatisches Feuer getroffen.\n    </p>\n</section>"
+		},
+		"oQma1rxLNW747HlY": {
+			"name": "Opfer",
+			"description": "<section class=\"description\">\n<p>\n      Wir haben alle die Filme gesehen. Einem einsamen Helden oder einer einsamen Heldin obliegt das Überleben, während\n      ihre Freunde langsam einer nach dem anderen ausgelöscht werden. Dein Held ist selten der letzte Typ oder das\n      letzte Mädel der Geschichte.\n    </p>\n<p>\n      Wenn die Spielleiterin sich entscheidet, ein Ziel zufällig auszuwählen, sollte sie normalerweise stattdessen das\n      Opfer wählen. Alle zusätzlichen Gegner, die beim Einsatz gegen die Gruppe „übrig“ bleiben, sollten ebenfalls das\n      Opfer attackieren.\n    </p>\n</section>"
+		},
+		"vQg9DXnyQCUQUZyv": {
+			"name": "Schreihals",
+			"description": "<section class=\"description\">\n<p>\n      Egal wie sehr dein Ermittler dagegen ankämpft, Furcht und Schrecken entlocken ihm einen ohrenbetäubenden Schrei.\n      Jedes Mal, wenn der Charakter eine Furchtprobe nicht besteht, schreit er automatisch aus voller Kehle.\n    </p>\n<p>\n      Als schweres Handicap schreit er weiter und ist so lange <em>Abgelenkt</em>, bis ihm eine Verstandsprobe als begrenzte\n      freie Aktion gelingt. Verbündete (die ihn hören können), die sich innerhalb einer GFS um den Schreienden\n      befinden, sind ebenfalls <em>Abgelenkt</em>, bis das Schreien endet oder sie sich aus der Flächenschablone entfernen.\n    </p>\n</section>"
+		},
+		"yYujuyMwqvag7pX3": {
+			"name": "Verderbnis",
+			"description": "<section class=\"description\">\n<p class=\"requirement\">\n<strong class=\"red-cap\">Anmerkung:</strong> Dieses Handicap kann nur von einem Charakter mit einem <em>Arkanen Hintergrund</em> genommen werden.\n    </p>\n<p>\n      Die Magie des Wirkers stammt aus einer üblen, bösen oder verdorbenen Quelle. Immer wenn er einen <em>Kritischen\n      Fehlschlag</em> bei seiner Probe auf eine arkane Fertigkeit würfelt, erhält er ein neues leichtes Handicap oder\n      tauscht ein durch Verderbnis erlangtes leichtes Handicap gegen ein schweres Handicap ein, das seinen abbauenden\n      Geist und Körper darstellt. Ein Zauberer könnte zum Beispiel <em>Eifersüchtig</em> (leicht) werden, wenn er erkennt, wie\n      schwierig es ist, seine Macht zu erlangen. Dann <em>Blutrünstig</em> (schwer), wenn sein Zorn sich zu gewalttätigen\n      Gedanken wandelt.\n    </p>\n<p>\n      Diese Handicaps halten bis zum nächsten Aufstieg des Zaubernden an. Zu diesem Zeitpunkt kann er ein durch\n      Verderbnis erlangtes leichtes Handicap entfernen oder ein durch Verderbnis erlangtes schweres Handicap gegen ein\n      leichtes tauschen. Dies geschieht zusätzlich zu seinem regulären Aufstieg.\n    </p>\n</section>"
+		}
+	}
+}

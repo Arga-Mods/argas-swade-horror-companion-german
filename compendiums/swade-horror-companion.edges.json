@@ -1,0 +1,591 @@
+{
+	"label": "Talente",
+	"mapping": {
+		"description": "system.description",
+		"category": {
+			"path": "system.category",
+			"converter": "horrorCategory"
+		},
+		"grants": {
+			"path": "system.grants",
+			"converter": "horrorGrants"
+		},
+		"requirements": {
+			"path": "system.requirements",
+			"converter": "horrorRequirements"
+		}
+	},
+	"entries": {
+		"0k0eOucfowWdVYnS": {
+			"name": "Stand am Scheideweg",
+			"description": "<p class=\"requirement\"> Anfänger, Willenskraft W8+, Arkaner Hintergrund (Voodoopraktiker), Glaube W8+\n </p>\n<section class=\"description\">\n<p>\n Der Voodoopraktiker wäre irgendwann fast gestorben, kam aber zurück. Er hat den Scheideweg zwischen den Welten\n gesehen und die Geister hören seinen Ruf besser als die meisten anderen. Dieses Talent darf erst nach der\n Charaktererstellung gewählt werden. Der Charakter muss durch eine Nahtoderfahrung <em>Ausgeschaltet</em> worden sein\n (SL-Entscheidung). Vorausgesetzt, der Voodoopraktiker überlebt irgendwie, darf er Glaubensproben als freie\n Wiederholungen neu würfeln.\n </p>\n</section>"
+		},
+		"0lVdoengWImskaI2": {
+			"name": "Höllenfeuer",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon kann ein kleines Feuer (1W6 Schaden) in einer KFS in einem Umkreis von 12″ (24 Meter) erzeugen und es\n als begrenzte freie Aktion jede Runde bewegen.\n </p>\n<p>\n Als begrenzte Aktion kann der Dämon außerdem seine infernalische Flamme in einer lodernden Kegelschablone\n fokussieren. Der Angriff nutzt <em>Athletik</em> und verursacht 2W4 Schaden, den man durch <em>Wegspringen</em> vermeiden kann\n (-2 bei einer Steigerung des Angriffswurfs). Ein <em>Kritischer Fehlschlag</em> beim Angriffswurf führt zu einer Stufe\n <em>Erschöpfung</em> beim Dämon.\n </p>\n</section>"
+		},
+		"1bqz1rltoJaGd9PI": {
+			"name": "Seher",
+			"description": "<section class=\"description\">\n<p>\n Die Gedanken dieses Charakters sind erfüllt von düsteren Träumen oder aufblitzenden Bildern von Untergang und\n Schrecken. Während die Visionen oft beunruhigend sind, sind sie auch nützlich.\n </p>\n<p>\n Einmal pro Spielsitzung wird dem Charakter eine Vision gewährt. Dabei kann es sich um einen plötzlichen Anfall\n handeln, der jederzeit auftreten kann, um einen Albtraum, der nur im Schlaf auftritt, oder um einen aktiven\n Vorgang wie das Lesen von Teeblättern oder Tarotkarten.\n </p>\n<p>Wenn dies geschieht, verwende das System für Vorzeichen.</p>\n</section>"
+		},
+		"1u4UTYbPbU2ZG93M": {
+			"name": "Wildling",
+			"description": "<section class=\"description\">\n<p>\n Das Monster kann seine bestialische Wildheit, seine gezackten Klauen oder seinen ungezügelten Zorn in\n verzweifelten Zeiten heraufbeschwören. Eine Kreatur mit diesem Talent verursacht bei einem <em>Rücksichtslosen\n Angriff</em> +4 Schaden, statt +2.\n </p>",
+			"effects": {
+				"TYsrjt80CpNHb8pd": {
+					"name": "Wildling"
+				}
+			}
+		},
+		"2jys5QHOQeXSsFVJ": {
+			"name": "Schnelle Mumien-Regeneration",
+			"description": "<section class=\"description\">\n<p>\n Mumien mit diesem Talent können jede Runde eine Konstitutionsprobe ablegen, um <em>Wunden</em> zu regenerieren, die\n nicht durch Feuer oder heiliges Wasser verursacht wurden (diese müssen normal heilen).\n </p>\n</section>"
+		},
+		"2lSpzUiYnIwqJ6d3": {
+			"name": "Tiergestalt",
+			"description": "<section class=\"description\">\n<p>\n Als begrenzte Aktion kann sich der Vampir mit einer um -2 erschwerten Verstandsprobe in einen Wolf oder eine\n Fledermaus verwandeln oder in seine Vampirform zurückkehren. In der Wolfs- oder Fledermausform kann der Vampir\n nicht sprechen.\n </p>\n</section>",
+			"effects": {
+				"I6yYdIsyUtLmhaNa": {
+					"name": "Tiergestalt"
+				}
+			}
+		},
+		"2lcU635Gz1H9hrVD": {
+			"name": "Medium",
+			"description": "<p>\n    Die Geisterwelt zu sehen und mit ihr zu kommunizieren ist gleichermaßen Fluch und Segen. Feen können launisch,\n    eifersüchtig und grausam sein. Dämonen sind ruchlose Lügner und Betrüger. Und die Toten sind unerbittlich in ihrem\n    Streben nach Frieden oder ihrem Hass auf die Lebenden.\n  </p>\n<p>\n    Medien überbrücken die Kluft zwischen der Geisterwelt und der Welt der Sterblichen und fungieren als Vermittler\n    für diejenigen, die ätherische Kreaturen um einen schrecklichen Gefallen bitten müssen. Dies mag zwar ein lukrativer\n    und altruistischer Beruf sein, er birgt jedoch immer auch Gefahren, denn selbst die ruhigsten Geister können schnell\n    bösartig werden, wenn sie verärgert werden.\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Willenskraft W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Zaubern (Verstand)</li>\n<li>\n<strong>Startmächte:</strong> <em>Arkanes entdecken/verbergen, Verbannen</em> und eine beliebige andere Macht aus der\n      folgenden Liste. Sie können <em>Verbannen</em> im Rang <em>Anfänger</em> nutzen.\n    </li>\n<li><strong>Machtpunkte:</strong> 15</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Arkaner Schutz, Arkanes entdecken/verbergen, Aufheben, Aufspüren, Ausspähung, Boden weihen, Dunkelsicht,\n        Empathie, Exorzismus, Grabtuch, Kadaversinn, Objekt auslesen, Séance, Sprachen sprechen, Tierfreund, Verbannen,\n        Zuflucht, Zwiesprache.</em>\n</li>\n<li><strong>Magie:</strong> Medien können Talente wählen, die <em>Arkaner Hintergrund (Magie)</em> voraussetzen.</li>\n<li>\n<strong>Ich sehe tote Menschen:</strong> Medien können körperlose und unsichtbare Kreaturen spüren. Sie verhalten\n      sich immer so, als stünden sie unter der Wirkung von <em>Arkanes entdecken,</em> und würfeln ihre arkane\n      Fertigkeit nur, wenn sie versuchen, Arkanes verbergen oder ähnliche Verdunkelungen zu durchschauen.\n    </li>\n</ul>"
+		},
+		"3Di47AkeaxNz4eo9": {
+			"name": "Hexer/Hexe",
+			"description": "<p>\n    Im Horrorgenre lernen Hexer und Hexen ihr Handwerk aus alten Büchern oder von mysteriösen Mentoren und wenden sich\n    nur in den verzweifeltsten Situationen dunklen Kräften zu. Der Großteil ihrer Magie konzentriert sich auf Heim und\n    Herd, doch wer ihnen in die Quere kommt, merkt schnell, dass sie auch weitaus zornigere Zauber beherrschen.\n  </p>\n<p>\n    Hexer und Hexen in historischen Settings sind eher zurückhaltend, da die Einheimischen ihre magischen Kräfte\n    fürchten. In modernen Kampagnen oder in Welten, in denen Magie weit verbreitet ist, können sie offener agieren.\n  </p>\n<p>\n<strong>Anmerkung:</strong> Dieser <em>Arkane Hintergrund</em> unterscheidet sich von der Version, die im\n    <em>Savage Worlds Fantasy Companion</em> zu finden ist.\n</p>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/SWBL_Cat_Irina_Kuzmina.webp\"/>\n</div>\n<ul>\n<li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Zaubern (Verstand)</li>\n<li><strong>Startmächte:</strong> Drei beliebige aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 10</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Albträume, Arkaner Schutz, Arkanes entdecken/verbergen, Aufheben, Aufspüren, Ausspähung, Barriere,\n        Betäuben, Blenden, Chaos, Dämon beschwören, Dunkelsicht, Eigenschaft erhöhen/senken, Elementarmanipulation,\n        Empathie, Exorzismus, Fernsicht, Flächenschlag, Fliegen, Fluch, Furcht, Gedankenleere, Gedankenlesen,\n        Geräusch/Stille, Geschoss, Gestaltwandeln, Graben, Grabtuch, Heilung, Illusion, Illusionäre Schrecken,\n        Kadaversinn, Kriegersegen, Licht/Dunkelheit, Linderung, Machtpunkte entziehen, Marionette, Objekt auslesen,\n        Schlummer, Schutz, Schutz vor Naturgewalten, Séance, Sprachen sprechen, Strahl, Telekinese, Tierfreund,\n        Trägheit/Beschleunigung, Tücke, Unsichtbarkeit, Verbannen, Verbündeten beschwören, Verkleiden,\n        Verriegeln/Entriegeln, Verstricken, Verwandlung unterdrücken, Verwirrung, Wachstum/Schrumpfen, Waffe\n        verbessern, Wandkrabbler, Zwiesprache</em>.\n    </li>\n<li><strong>Magie:</strong> Hexen und Hexer können Talente wählen, die <em>Arkaner Hintergrund (Magie)</em> voraussetzen.</li>\n<li>\n<strong>Komponenten:</strong> Hexen und Hexer benötigen für ihre Zauber Komponenten, vom Molchauge bis zum Haar\n      eines Gehängten, die sie in ihren „Hexenbeuteln“ aufbewahren, was ihnen das Handicap <em>@UUID[Compendium.swade-horror-companion.hindrances.Item.4TTjJ2BbG9gWqoxM]{Materialkomponenten}</em> verleiht.\n    </li>\n<li>\n<strong>Korrumpierung:</strong> Hexer und Hexen sammeln Macht und Wissen aus einer Vielzahl von Quellen, von denen\n      einige ihren Geist und Körper ruinieren. Sie haben das Handicap <em>@UUID[Compendium.swade-horror-companion.hindrances.Item.yYujuyMwqvag7pX3]{Verderbnis}</em>.\n    </li>\n<li>\n<strong>Vertraute:</strong> Hexen und Hexer halten ihre Verbindung zur natürlichen Welt über kleine magische\n      Haustiere aufrecht. Sie beginnen mit einem Vertrauten.\n    </li>\n</ul>"
+		},
+		"3W10EedmA6jA1wH1": {
+			"name": "Unheimliche Inspiration",
+			"description": "<section class=\"description\">\n<p>\n Okkultisten sind von Natur aus neugierig und sammeln Informationen aus allen möglichen Quellen: aus alten Büchern,\n dem Internet oder sogar aus dem Geflüster übernatürlicher Wesen. Sie bewahren dieses Wissen in „Zauberbüchern“ auf,\n auch wenn diese in der heutigen Zeit eher elektronisch sind. Solange der Okkultist Zugang zu seinen Zauberbüchern\n hat, kann er einen Benny ausgeben, um eine beliebige Macht seines Ranges oder niedriger zu wirken. Die Macht kann\n normal aufrechterhalten werden, wird aber danach vergessen (der Okkultist fügt sie nicht zu seiner Liste der Mächte\n hinzu).\n </p>\n<p>Ein Okkultist kann diese Fähigkeit nicht nutzen, wenn ihm sein Zauberbuch weggenommen wird.</p>\n</section>"
+		},
+		"3dB2KCpgAnfEehsu": {
+			"name": "Regeneration (Schnell)",
+			"description": "<section class=\"description\">\n<p>\n Der Vampir regeneriert, indem er als begrenzte freie Aktion eine Konstitutionsprobe ablegt. Ein Erfolg heilt\n eine <em>Wunde</em> oder der Vampir gilt nicht mehr als <em>Ausgeschaltet</em>, eine Steigerung heilt zwei <em>Wunden</em>. Der Vampir\n kann keine <em>Wunden</em> regenerieren, die durch Enthauptung, Weihwasser, geweihte Waffen, Sonnenlicht oder einen\n Pflock durch das Herz verursacht wurden.\n </p>\n</section>"
+		},
+		"4I6UDW3XiNKp73NI": {
+			"name": "Schwer heilbarer Schaden",
+			"description": "<section class=\"description\">\n<p>\n Angriffe, die mit den eigenen Klauen, Bissen oder innewohnenden Kräften wie heiligem Licht oder Höllenfeuer\n ausgeführt werden, können jede andere übernatürliche Kreatur verletzen, unabhängig von ihren\n Unverwundbarkeiten oder Schwächen. Feinde mit <em>Regeneration (Langsam</em> oder Schnell) müssen für das Regenerieren\n dieser <em>Wunden</em> -4 hinnehmen.\n </p>\n</section>"
+		},
+		"4bUXF2rSmTQaZBAi": {
+			"name": "Übergang",
+			"description": "<section class=\"description\">\n<p>\n Phantome sind eine besondere Art von Geist, der in der physischen Welt existiert. Bei entsprechender\n Konzentration können sie jedoch aus unserer Realität verschwinden und für kurze Zeit in die Geisterwelt\n zurückkehren, um mit anderen Wesenheiten zu sprechen.\n </p>\n<p>\n Das funktioniert wie die Informationsbeschaffung (siehe <em>Savage Worlds</em>) mit Geistern, verlorenen\n Seelen, Gespenstern und anderen Wesen der Leere. Der Geist kann <em>Überreden</em> oder <em>Einschüchtern</em> nutzen, nicht\n aber „Geld regiert die Welt“ oder „Schädel einschlagen“, es sei denn, das Setting erlaubt so etwas.\n </p>\n</section>"
+		},
+		"5JIdI2nvsF5mwR1C": {
+			"name": "Begünstigt",
+			"description": "<p class=\"requirement\"> Fortgeschritten, Willenskraft W8+, Arkaner Hintergrund (Voodoopraktiker), Glaube W8+\n </p>\n<section class=\"description\">\n<p>\n Dieses Talent kann nur einmal gewählt werden und steht für eine besondere Beziehung zwischen einem Mambo oder\n Houngan und einem bestimmten Loa. Es kommt nur denjenigen zugute, die über die Mächte <em>Aspekt der Rada Loa </em>oder<em>\n Zorn der Petro Loa</em>\n verfügen.\n </p>\n<p>\n Der Held muss seine Treue zum auserwählten Loa auf irgendeine Weise klar und deutlich zum Ausdruck bringen, zum\n Beispiel indem er eine Schlange als Haustier mit sich trägt, um die „Hochzeit“ einer Mambo mit Damballa zu\n symbolisieren, oder indem er schwarze „Trauerkleidung“ trägt, um Baron Samedi zu ehren, und so weiter.\n </p>\n<p>Solange diese Huldigung vorhanden ist, kosten ihn beide Mächte 3 Machtpunkte statt 5.</p>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/6G_RPG_voodoo dolls.webp\"/>\n</div>\n<h4 class=\"toe-tag\">Einige bekannte Loas</h4>\n<p>\n Nachfolgend findest du einige der Loas, denen man in einer Horror-Kampagne am ehesten begegnet. Da die einzelnen\n Loas viel differenzierter sind, als wir hier beschreiben können, empfehlen wir, die Informationen aus diesem Band\n als Startpunkt für eigene Recherchen zu nutzen.\n </p>\n<p>\n<strong>Agwé:</strong> Ein Rada Loa, der über die großen Wasser und alles, was in ihnen lebt, herrscht. Er ist ein\n trauriger Loa, der salzige Tränen weint, insbesondere um die Sklaven, die während des transatlantischen\n Sklavenhandels über den Ozean transportiert wurden.\n </p>\n<p>\n Baron Samedi: Dieser derbe Rada Loa erscheint als großer Mann mit schwarzem Zylinder, dunkler Brille, Stock und\n Abendgarderobe und herrscht über das Land der Toten.\n </p>\n<p>Damballa: Uralter Rada Loa und Schöpfer der Welt. Er beeinflusst Schicksal und Vermögen.</p>\n<p>\n Erzulie Fréda: Die aufbrausende „schwarze Madonna“ der Liebe und Weiblichkeit. Ihr Petro-Loa-Aspekt ist Erzulie\n Dantor, der Zorn der haitianischen Revolution.\n </p>\n<p>Marinette Bwa Chech: „Marinette mit den trockenen Armen“ ist eine furchteinflößende Petro Loa voller bösartiger Wut.</p>\n<p>\n Papa Legba: Ein großartiger Kommunikator, der als freundlicher alter Mann auftritt. Sein Petro-Aspekt, Met Kalfu,\n erscheint an der Kreuzung von Leben und Tod und lügt buchstäblich mit gespaltener Zunge.\n </p>\n</section>"
+		},
+		"5MWsjgAzab9ACHry": {
+			"name": "Knecht",
+			"description": "<section class=\"description\">\n<p>\n Einige Arten von Sterblichen schwelgen im Miasma der Untoten, entweder angezogen von ihrer starken\n Anziehungskraft oder in der Hoffnung, eines Tages selbst zu solchen Untoten zu werden.\n </p>\n<p>\n Ein Vampir mit diesem Talent gewinnt einen sterblichen Knecht, der seinem „Meister“ gegenüber vollkommen loyal\n ist. Der Knecht ist ein Statist einen Rang niedriger als sein Erschaffer und steigt immer dann auf, wenn sein\n Erschaffer aufsteigt.\n </p>\n<p>\n Der Knecht behält seinen freien Willen, will aber dem Vampir aus irgendeinem Grund dienen und wird eher\n sterben, als ihn zu betrügen.\n </p>\n<p>\n Ein Vampir kann dieses Talent bis zu fünf Mal nehmen. Wenn er getötet wird, kann der Meister einen Nachfolger\n bestimmen, wenn es die Situation erlaubt.\n </p>\n</section>"
+		},
+		"6Uet9Kk0VI4KpSu1": {
+			"name": "Sprachen sprechen",
+			"description": "<section class=\"description\">\n<p>\n Der Engel kann alle Sprachen lesen, schreiben und sprechen, die der Menschheit bekannt sind. Er würde jedoch\n keine darüber hinaus fremden Sprachen oder in Code geschriebenen Botschaften verstehen.\n </p>\n</section>"
+		},
+		"7p98OGUrogCgpWaB": {
+			"name": "Gedankenfresser",
+			"description": "<section class=\"description\">\n<p>\n Wenn der Wiedergänger mit diesem Talent ein relativ frisches oder konserviertes Gehirn eines\n empfindungsfähigen Wesens isst, erhält er verstreute Teile von dessen Erinnerungen. Was genau der Wiedergänger\n lernt, liegt im Ermessen der Spielleiterin, aber in der Regel gehören dazu traumatische Ereignisse, vor allem\n solche, die mit seinem Tod zu tun haben.\n </p>\n</section>"
+		},
+		"8X5YU3ktyk5Zpczq": {
+			"name": "Scannen",
+			"description": "<p class=\"requirement\"> Anfänger, Arkaner Hintergrund (Übersinnlicher Ermittler), Psionik W8+\n </p>\n<section class=\"description\">\n<p>\n Der Ermittler kann alle empfindungsfähigen Geschöpfe im Umkreis von 10″ (20 Meter) erspüren, egal ob er sie sehen\n kann oder nicht. Er kann ihre Gedanken nicht lesen, aber er erkennt die Richtung und die Entfernung zu ihnen sowie\n besonders starke Emotionen wie Wut, Furcht, Freude usw.\n </p>\n<p>\n Dies kann ein praktisches Hilfsmittel sein, wenn er einen versteckten Feind identifizieren, den Standort eines\n gefesselten oder hilflosen Opfers ermitteln, den Anführer eines Mobs ausfindig machen oder einfach schnell den\n besten Weg durch eine Menschenmenge finden möchte.\n </p>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/SWHC_A6_The_Psychic_Bien_Flores_Unique_Soparie.webp\"/>\n</div>\n<p>Das Scannen erfordert Konzentration, daher ist es eine begrenzte Aktion und der Übersinnliche Ermittler ist <em>Abgelenkt</em>, während es aktiv ist.</p>\n</section>",
+			"effects": {
+				"UsfbM91uUUWeojrD": {
+					"name": "Scannen"
+				}
+			}
+		},
+		"ADmEjNR8bPZPrXmO": {
+			"name": "Monsterjäger",
+			"description": "<section class=\"description\">\n<p>\n Der Charakter ist vollständig immun gegen Furchtproben einer allgemeinen Art von Kreaturen, wie z.B. Geistern,\n Werwölfen, Vampiren, Zombies oder Konstrukten (SL-Entscheidung). Dies negiert keine Furchtproben der Macht\n <em>Furcht</em>.\n </p>\n<p>Das Talent kann mehrmals genommen werden, jedes Mal für einen anderen Kreaturentyp.</p>\n</section>"
+		},
+		"AlcjVGgwSFYmHGk9": {
+			"name": "Zähigkeit",
+			"description": "<section class=\"description\">\n<p>Das dicke Fell, die zähe Haut oder die rohen Muskeln des Werwolfs verleihen ihm +2 Robustheit.</p>\n</section>",
+			"effects": {
+				"1diMswJvR1YjFxuD": {
+					"name": "Zähigkeit (Werwolf)"
+				}
+			}
+		},
+		"AsBnwkU4MJE9p99I": {
+			"name": "Übersinnlicher Ermittler",
+			"description": "<p>\n    Die Gedanken der Schuldigen sind offene Bücher für diejenigen, die über die Fähigkeit verfügen, Gedanken zu lesen.\n    Sie sind die ultimativen Detektive, die in der Lage sind, mit Konzentration Wahrheit von Lüge zu unterscheiden. Ob\n    ihnen jemand glaubt, hängt von der Natur des Settings ab, in dem sie leben, aber das ist der Preis, den man für eine\n    solch aufdringliche Macht zahlt.\n  </p>\n<ul> <li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Psionik (Verstand)</li>\n<li><strong>Startmächte:</strong> Drei beliebige aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 10</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Aufspüren, Ausspähung, Blenden, Eigenschaft erhöhen/senken, Empathie, Fluch, Furcht, Gedankenleere,\n        Gedankenlesen, Gedankenverbindung, Geräusch/Stille, Illusionäre Schrecken, Marionette, Objekt auslesen,\n        Schlummer, Tierfreund, Verwandlung unterdrücken, Verwirrung, Zwiesprache.</em>\n</li>\n<li><strong>Psionik:</strong> Übersinnliche Ermittler können Talente wählen, die <em>Arkaner Hintergrund (Psionik)</em> voraussetzen.</li>\n</ul>"
+		},
+		"BSGZkmZelQsnwoOn": {
+			"name": "Scream Queen/King",
+			"description": "<section class=\"description\">\n<p>\n Dein Held hat sich allem gestellt, was die Dunkelheit ihm entgegengeworfen hat, und hat überlebt. Er hat Monster,\n Wahnsinn, Chaos und vielleicht am wichtigsten, die Furcht selbst überwunden.\n </p>\n<p>\n Wann immer der Scream King auf der Tabelle <strong>Furchteffekte</strong> würfeln muss, kann er erneut würfeln,\n muss aber das zweite Ergebnis akzeptieren!\n </p>"
+		},
+		"BVpqUl1mCQ7jmbvU": {
+			"name": "Versengendes Höllenfeuer",
+			"description": "<section class=\"description\">\n<p>\n Der Schaden, den der Dämon durch Höllenfeuer verursacht, erhöht sich auf 2W6. Außerdem kann er nach Belieben\n die Kegel- (oder Strahl-)schablone nutzen.\n </p>\n</section>"
+		},
+		"BxuO2IpVm6wnvQSO": {
+			"name": "Gebrüll",
+			"description": "<section class=\"description\">\n<p>\n Der Werwolf heult aus voller Kehle und versetzt jeden, der ihn hört, in Angst und Schrecken. Als begrenzte\n Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen. Alle Ziele innerhalb sind betroffen\n und müssen separat Widerstand leisten.\n </p>\n</section>"
+		},
+		"D9QlZvr5247Qo8N1": {
+			"name": "Göttliche Klinge",
+			"description": "<section class=\"description\">\n<p>\n Der Engel hat eine magische Waffe, die andere Unsterbliche töten kann. Er ignoriert das Talent Unsterblichkeit und\n fügt dem Schaden der Waffe +W6 hinzu. Ein göttliches Langschwert verursacht so beispielsweise Stä+W8+W6\n Schaden.\n </p>\n</section>"
+		},
+		"DR1N7mOSQT5eFcb1": {
+			"name": "Gefährte",
+			"description": "<section class=\"description\">\n<p>\n Okkultisten durchsuchen Zauberbücher, um Zauber außerhalb ihres üblichen Fachgebiets zu wirken (über das Talent\n Unheimliche Inspiration). Hexen verkehren für solches Wissen mit ursprünglichen oder dunklen Mächten.\n </p>\n<p>\n Eine Hexe kann einen Benny ausgeben, um jeden in der Kampagne verfügbaren (und von der SL genehmigten) Zauber zu\n wirken und dabei alle Voraussetzungen, einschließlich des Rangs, zu ignorieren! Der Zauber muss als @UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc004magick.JournalEntryPage.04ritualmagic000]{Ritual} gewirkt werden und kann, nachdem er gewirkt wurde,\n ganz normal von ihren eigenen Machtpunkten aufrechterhalten werden.\n </p>\n<p>\n Es gibt einen weiteren Haken. Wenn das Ritual fehlschlägt, hat das Wesen, das der Hexe den Zauber verliehen hat,\n sie belogen! Der Fehlschlag gilt als <em>Kritischer Fehlschlag</em> und löst ihre <em>Verderbnis</em> aus. In diesem Fall kann es\n angebracht sein, ein Handicap wie Feind zu nehmen, das die Machenschaften des Wesens widerspiegelt, vielleicht\n sogar sein Erscheinen in der physischen Welt.\n </p>\n</section>"
+		},
+		"ESB2hFMRM84f6988": {
+			"name": "Unsterblichkeit der Engel",
+			"description": "<section class=\"description\">\n<p>\n Der Engel hat eine ewige Seele, die nicht zerstört wird, auch wenn sein Körper „getötet“ wird. Wenn er getötet\n wird, kehrt er für W4 Tage in den „Himmel“ zurück, aus dem er kam, und erscheint dann wieder in einem neuen\n Körper mit denselben Werten. Er kann nur mit einer in der Hölle geschmiedeten Waffe oder anderen von der SL\n entworfenen Methoden dauerhaft getötet werden.\n </p>\n</section>"
+		},
+		"FE3NaWbWrqsGbtaj": {
+			"name": "Final Girl/Guy",
+			"description": "<p class=\"requirement\"> Anfänger, eine allgemein „tugendhafte“ Person für das Setting\n </p>\n<section class=\"description\">\n<p>\n Dein Charakter gibt sich selten Lastern hin. Er glaubt an die Macht des Guten und der wahren Liebe. Auch wenn\n andere ihn als „Tugendbold“ verspotten, bewundern sie insgeheim seinen inneren Frieden und seine Charakterstärke.\n </p>\n<p>\n Einmal während einer beliebigen Begegnung im Kampf (SL-Entscheidung) kann ein Final Guy einen Benny als\n begrenzte freie Aktion ausgeben, um fünf Inspirationsmarker zu erhalten. Für den Rest der Begegnung kann der\n Held diese Marker an jede Person innerhalb von <em>Verstand</em> Reichweite weitergeben, aber nicht an sich selbst. Dies\n kann jederzeit geschehen, solange der Held bei Bewusstsein ist, aber der Empfänger muss den Marker sofort\n benutzen; er kann nicht aufgespart werden.\n </p>\n<p>\n Jeder Inspirationsmarker erlaubt es einem Charakter, eine Eigenschaftsprobe oder einen Schadenswurf zu\n wiederholen. Der Wurf darf nur von einem einzigen Inspirationsmarker profitieren, auch wenn mehrere „Final\n Girls/Guys“ anwesend sind. Für weitere Wiederholungen muss ein regulärer Benny oder eine Spezialfähigkeit\n genutzt werden.\n </p>\n<p>\n Inspirationsmarker sind keine Bennys, lösen keine Talente aus, die Bennys verwenden (wie <em>Elan</em>), und können auch\n nicht auf andere Weise als solche verwendet werden, z.B. um neue Aktionskarten zu ziehen oder <em>Schaden\n wegzustecken</em>.\n </p>\n</section>"
+		},
+		"FlZrJhlUITg7oJfY": {
+			"name": "Hexenzeit",
+			"description": "<p class=\"requirement\"> Fortgeschritten, Arkaner Hintergrund (Hexer/Hexe)\n </p>\n<section class=\"description\">\n<p>\n Hexen und Hexer sind zwischen Mitternacht und 1 Uhr morgens (oder einer anderen passenden Zeit in deiner\n Kampagnenwelt) mächtiger. Während dieser Stunde kann eine Hexe oder ein Hexer keinen <em>Kritischen Fehlschlag</em> erleiden\n (es ist nur ein normaler Fehlschlag) und kann einmal <em>Schaden wegstecken</em>, wenn er eine <em>Wunde</em> erleidet, ohne dafür\n einen Benny ausgeben zu müssen.\n </p>\n</section>"
+		},
+		"H4iYYQ1eySrBj3R9": {
+			"name": "Herr der Zombies",
+			"description": "<section class=\"description\">\n<p>\n Der Wiedergänger kann versuchen, jeden geistlosen Zombie oder jedes Skelett mit einer erfolgreichen\n Einschüchternprobe gegen die <em>Willenskraft</em> der Kreatur zu kontrollieren. Dies ist eine Aktion, und die Kontrolle\n hält für den Rest der Begegnung an.\n </p>\n<p>Das Talent hat in der Regel keine Wirkung auf andere Arten von Untoten (SL-Entscheidung).</p>\n</section>"
+		},
+		"Hrp9DPrRjtmy98gR": {
+			"name": "Zäh",
+			"description": "<section class=\"description\">\n<p>Wenn das Flickwerk <em>Angeschlagen</em> ist, verursacht ein zweites <em>Angeschlagen</em>-Ergebnis keine <em>Wunde</em>.</p>\n</section>"
+		},
+		"IZRdfra6jC1Ugfem": {
+			"name": "Panzerhaut",
+			"description": "<section class=\"description\">\n<p>Die Haut des Dämons ist dick und schuppig und verleiht ihm +4 Panzerung über seinen gesamten Körper.</p>\n</section>",
+			"effects": {
+				"55trT7h8B9AZ2Sje": {
+					"name": "Panzerhaut (Dämon)"
+				}
+			}
+		},
+		"IuMs5PWaRwhhUn0f": {
+			"name": "Veteran der Dunklen Welt",
+			"description": "<section class=\"description\">\n<p>\n Dein Held ist schon etwas länger dabei als der Rest der Gruppe. Vielleicht ist er älter, vielleicht hat er aber\n auch schon mehr als genug Abscheulichkeiten bekämpft.\n </p>\n<p>\n <em>Veteranen der Dunklen Welt</em> beginnen das Spiel auf dem Rang <em>Fortgeschritten</em> (oder einen Rang höher als die anderen\n Jäger in deiner Kampagne), was ihnen bei der Charaktererschaffung vier sofortige Aufstiege beschert. Der Preis für\n diese Erfahrung ist ein Wurf auf der Tabelle <strong>Veteran der Dunklen Welt</strong>, um herauszufinden, welche\n Unglücke in der Vergangenheit deines Helden liegen.\n </p>\n<section class=\"table-wrapper roll-table-wrapper\">\n<p class=\"title\">Veteran der Dunklen Welt</p>\n<table data-formula=\"1d20\" data-id=\"fWf0DTarOUrnOSqM\" data-title=\"Veteran of the Dark World\">\n<colgroup>\n<col/>\n<col/>\n</colgroup>\n<tbody>\n<tr class=\"column-headers\">\n<th class=\"sub-heading\">W20</th>\n<th class=\"sub-heading\">Effekt</th>\n</tr>\n<tr>\n<td class=\"centered\">1–6</td>\n<td>\n<p><strong>Schweres Handicap:</strong> Das Wesen erhält ein zusätzliches schweres Handicap seiner Wahl.</p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">7–8</td>\n<td>\n<p>\n<strong>Verhext:</strong> Der Veteran ist verflucht oder in etwas hineingelaufen, das ihn für immer verhext\n hat. Er erhält das Handicap <em>Pech</em>.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">9–10</td>\n<td>\n<p>\n<strong>Nachtängste:</strong> Die Träume des Charakters werden von den vielen schrecklichen Dingen\n heimgesucht, die er gesehen hat. Er hat das Handicap <em>Nachtängste</em>. Wenn er es bereits hat, zieht er von\n Willenskraftproben 2 statt 1 ab.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">11–12</td>\n<td>\n<p>\n<strong>Flashbacks:</strong> Die Gedanken des Überlebenden drehen sich oft um längst vergangene Zeiten und\n längst verstorbene Freunde. Immer wenn seine Aktionskarte im Kampf ein Kreuz ist, wird er <em>Abgelenkt</em>.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">13</td>\n<td>\n<p>\n<strong>Verzweifelt:</strong> Der Veteran beginnt zu glauben, dass er seinen langen und schrecklichen Kampf\n nicht gewinnen wird. Er zieht 2 von allen Willenskraftproben ab.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">14–15</td>\n<td>\n<p>\n<strong>Verstümmelt:</strong> Eine Begegnung mit einer mächtigen übernatürlichen Kreatur hat dazu geführt,\n dass eines der Gliedmaßen des Charakters verstümmelt wurde oder ganz fehlt. Wirf 1W6: Bei 1–3 ist er\n Langsam (leicht); bei 4–6 verlor er seine Nebenhand und hat das Handicap <em>Einarmig</em>.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">16–17</td>\n<td>\n<p>\n<strong>Gejagt:</strong> Das Wesen hat mächtige oder zahlreiche Feinde, die seinen Tod wollen.\n Höchstwahrscheinlich sind sie im Recht; er hat ihnen, ihrer Familie oder ihrer Art vor langer Zeit Unrecht\n getan und sie wollen Vergeltung. Er hat das Handicap <em>Feind (schwer)</em>.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">18–19</td>\n<td>\n<p>\n<strong>Leichtsinnig:</strong> Der Charakter ist allem überdrüssig und erhält das Handicap <em>Impulsiv</em>.\n </p>\n</td>\n</tr>\n<tr>\n<td class=\"centered\">20</td>\n<td>\n<p>\n<strong>Dem Tod geweiht:</strong> Der Veteran ist in der fernen Vergangenheit einer mächtigen übernatürlichen\n Macht in die Quere gekommen, die seinen Tod will. Er erhält das Handicap <em>Verdammt</em>.\n </p>\n</td>\n</tr>\n</tbody>\n</table>\n</section>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/PageHeader_Blood.webp\"/>\n</div>\n</section>"
+		},
+		"KeX5lWmp8qXSK0qD": {
+			"name": "Infernale Rüstung",
+			"description": "<section class=\"description\">\n<p>\n Als Aktion kann ein Dämonologe seine Kleidung (oder Rüstung, falls er eine trägt) mit einem höllischen Leuchten\n versehen, das ihm +2 Panzerung verleiht. Das hält so lange an, wie der Dämonologe es wünscht, und stapelt sich mit\n seiner höchsten getragenen Rüstung, kennzeichnet ihn aber als Kanalisierer dunkler Magie und lässt Heimlichkeit\n praktisch unmöglich werden.\n </p>\n</section>",
+			"effects": {
+				"77trT7h8B9AZ2Sje": {
+					"name": "Infernale Rüstung"
+				}
+			}
+		},
+		"KgnB6HvjEznEJCwG": {
+			"name": "Kinder der Nacht",
+			"description": "<section class=\"description\">\n<p>Der Vampir hat die Fähigkeit, Fledermäuse, Ratten oder Wölfe zu rufen und zu kontrollieren. Einmal pro Nacht kann der Vampir automatisch einen einzelnen Schreckenswolf, [[/r 1d4+1]] Wölfe oder einen mittelgroßen Schwarm von Fledermäusen oder Ratten rufen, wenn er sich in einer passenden Umgebung aufhält (SL-Entscheidung). Die Schwärme teilen sich in zwei kleine Schwärme, wenn sie sich zerstreuen.\n </p>\n</section>"
+		},
+		"NUrFzDddIuOH2rJT": {
+			"name": "Sprechen",
+			"description": "<section class=\"description\">\n<p>\n Das Monster lernt, in stoßweisen Sätzen zu sprechen, während es die Gestalt eines Werwolfs hat. Er zieht 2 von\n jeder Eigenschaftsprobe ab, die deutliches Sprechen erfordert, wie z.B. Proben auf die arkane Fertigkeit, sowie\n die meisten Überreden- und Provozierenproben.\n </p>\n</section>",
+			"effects": {
+				"0I2KG44lmRkA2Cwm": {
+					"name": "Sprechen (Werwolf)"
+				}
+			}
+		},
+		"OOadJPHT6AllE41v": {
+			"name": "Turm des Willens",
+			"description": "<p class=\"requirement\"> Fortgeschritten, Arkaner Hintergrund (Übersinnlicher Ermittler), Verstand\n W8+\n </p>\n<section class=\"description\">\n<p>\n Der Ermittler hat seinen Geist darauf trainiert, sich gegen mentale Eindringlinge zu wehren. Er addiert +4 zu jeder\n Probe, um sich geistigen Eingriffen wie <em>Gedankenlesen, Gedankenleere, Marionette</em> oder ähnlichen monströsen\n Fähigkeiten zu widersetzen oder sich davon zu erholen.\n </p>\n<p>Dies ist mit allen anderen Boni und Abzügen für den Widerstand gegen solche Effekte kombinierbar.</p>\n<blockquote>\n<p>\n „Ja, John. Das ist Ihre... Ihre ‚tote Zone‘. Die Möglichkeit, den Ausgang Ihrer Vorahnungen zu verändern.\n Faszinierend.“\n </p>\n<p>-Dr. Weizak,</p>\n<cite>The Dead Zone</cite>\n</blockquote>\n</section>"
+		},
+		"PsTp3n8Z009SN0yo": {
+			"name": "Dämonische Unsterblichkeit",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon hat eine ewige Seele, die nicht zerstört wird, auch wenn sein Körper „getötet“ wird. Wenn er getötet\n wird, kehrt er für W4 Tage in die „Hölle“ zurück, aus der er kam, und erscheint dann wieder in einem neuen\n Körper mit denselben Werten. Er kann nur mit einer in der Hölle oder im Himmel geschmiedeten Waffe oder anderen\n von der SL entworfenen Methoden dauerhaft getötet werden.\n </p>\n</section>"
+		},
+		"QOcsfYCS5NuZSjqo": {
+			"name": "Schwarmrufer",
+			"description": "<section class=\"description\">\n<p>\n Einmal am Tag kann eine Mumie mit diesem Talent einen Schwarm von Insekten, Ungeziefer oder anderen Schädlingen\n rufen. Das ist ein mittelgroßer Schwarm, der sich nicht teilt und dem man allgemeine mentale Anweisungen geben\n kann, wie „Schütze diese Tür“ oder „Töte diese Eindringlinge“.\n </p>\n</section>"
+		},
+		"S39DPXxDjasuKZYe": {
+			"name": "Wandkrabbler",
+			"description": "<section class=\"description\">\n<p>Der Werwolf kann mit halber Bewegungsweite an vertikalen Oberflächen oder der Decke entlang kriechen und rennen.</p>\n</section>"
+		},
+		"S90VhdItXGsGFVbt": {
+			"name": "Abnehmbare Teile",
+			"description": "<section class=\"description\">\n<p>\n Das Monster kann verschiedene Teile seines Körpers abtrennen und sie aus der Ferne kontrollieren! Die\n maximale Distanz, über die das Teil agieren kann, beträgt 1,6 km. Wenn das Teil zerstört wird, kann das\n Flickwerk es nachwachsen lassen, indem es sich an einem identischen Körperteil gütlich tut. Das Nachwachsen\n dauert dann etwa eine Stunde. Es kann so viele der unten stehenden Teile abtrennen, wie es möchte, und mit\n einer Aktion zwischen ihnen wechseln:\n </p>\n<ul>\n<li><strong>Ohr:</strong> Das Ohr kann sich nicht bewegen, hört aber wie ein normales Ohr. Monster können es dort liegen lassen, wo sie Gespräche belauschen möchten!</li>\n<li><strong>Auge:</strong> Das Auge kann mit einer Bewegungsweite von 3 herumrollen und sieht wie ein normales Auge.</li>\n<li>\n<strong>Hand:</strong> Die Hand bewegt sich mit einer Bewegungsweite von 5 und hat eine um zwei Würfeltypen\n niedrigere <em>Stärke</em> als ihr Besitzer. Die Hand ist <em>Winzig</em>. Ob sie Ziele von menschlicher Größe angreifen kann,\n hängt also von der SL und den Umgebungsbedingungen ab.\n </li>\n</ul>\n</section>"
+		},
+		"SSKDT3izTBcuMPZW": {
+			"name": "Wandkrabbler",
+			"description": "<section class=\"description\">\n  <p>Der Vampir kann mit halber Bewegungsweite an vertikalen Oberflächen oder der Decke entlang kriechen und rennen.</p>\n  <blockquote>\n    <p>\n      „Wie wirken wir auf dich? Findest du uns schön und zauberhaft? Unsere weiße Haut, unsere wilden Augen? ‚Trink‘, fragst du mich. Hast du eine Vorstellung von dem, was aus dir werden wird?“\n    </p>\n    <p>-Louis,</p>\n    <cite>Interview mit einem Vampir</cite>\n  </blockquote>\n</section>"
+		},
+		"TgvweKbmcYYMTFvc": {
+			"name": "Überfressen",
+			"description": "<section class=\"description\">\n<p>\n Nicht mehr als einmal pro Tag erhöht ein Vampir, der einen durchschnittlich großen Menschen zu Tode aussaugt,\n seine <em>Stärke</em> und <em>Konstitution</em> um einen Würfeltyp für die nächste Stunde.\n </p>\n</section>",
+			"effects": {
+				"I6yYdIsyUtLmhaNa": {
+					"name": "Überfressen (Vampir)"
+				}
+			}
+		},
+		"TyYlXi1v1y7DFJJr": {
+			"name": "Klauen",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon hat einziehbare Klauen, die Stä+W4 Schaden verursachen und +2 auf <em>Athletik</em> (Klettern) addieren. Das\n Talent kann ein zweites Mal genommen werden, um den Schaden auf Stä+W6, PB 2 zu erhöhen.\n </p>\n</section>"
+		},
+		"U7SEWYoC8bEI9uYz": {
+			"name": "Gnade",
+			"description": "<section class=\"description\">\n<p>\n Priester sind oft das Rückgrat ihrer Gruppe. Ein aufmunterndes Wort, ein ernstes Nicken oder das Summen einiger\n Takte einer inspirierenden Hymne kann die Nerven derer stählen, die hinter ihnen stehen.\n </p>\n<p>\n Als Aktion kann der Priester 1 Machtpunkt ausgeben und einem beliebigen Charakter in der Reichweite seiner\n <em>Willenskraft</em> „Gnade“ gewähren, wodurch automatisch einer der folgenden Zustände aufgehoben wird: <em>Abgelenkt</em>,\n <em>Angeschlagen</em> oder <em>Verwundbar</em>.\n </p>\n<blockquote>\n<p>„Ich bin gekommen, um euch ans andere Ufer zu führen; in ewige Dunkelheit; ins Feuer.“</p>\n<p>-Dante Alighieri,</p>\n<cite>Inferno</cite>\n</blockquote>\n</section>"
+		},
+		"UOqEHW3xLIfqHflp": {
+			"name": "Mächtiger Schwarmrufer",
+			"description": "<section class=\"description\">\n<p>Der gerufene Schwarm der Mumie ist nun groß und spaltet sich, sofern er <em>Ausgeschaltet</em> wird, in zwei mittelgroße Schwärme.</p>\n</section>"
+		},
+		"UhGuWtU5glKta4Bk": {
+			"name": "Mystische Kräfte (Dämon—Besetzer)",
+			"description": "<section class=\"description\">\n<p>\n Dämonen sind magische Wesen und verstärken manchmal ihre natürlichen Fähigkeiten mit verschiedenen Kräften.\n Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Besetzer:</strong> Albträume, Eigenschaft erhöhen/senken, Fluch, Marionette.</li>\n<li><strong>Beschwörer:</strong> Dämon beschwören, Schutz, Verbündeten beschwören, Zombie.</li>\n<li><strong>Versucher:</strong> Eigenschaft erhöhen/senken, Empathie, Gedankenlesen, Verkleiden.</li>\n<li>\n<strong>Trickster:</strong> Abwehren (nur selbst), Furcht, Illusionäre Schrecken, Verkleiden.\n</li>\n</ul>\n</section>"
+		},
+		"UhsummonglKta4Bk": {
+			"name": "Mystische Kräfte (Dämon—Beschwörer)",
+			"description": "<section class=\"description\">\n<p>\n Dämonen sind magische Wesen und verstärken manchmal ihre natürlichen Fähigkeiten mit verschiedenen Kräften.\n Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Besetzer:</strong> Albträume, Eigenschaft erhöhen/senken, Fluch, Marionette.</li>\n<li><strong>Beschwörer:</strong> Dämon beschwören, Schutz, Verbündeten beschwören, Zombie.</li>\n<li><strong>Versucher:</strong> Eigenschaft erhöhen/senken, Empathie, Gedankenlesen, Verkleiden.</li>\n<li>\n<strong>Trickster:</strong> Abwehren (nur selbst), Furcht, Illusionäre Schrecken, Verkleiden.\n</li>\n</ul>\n</section>"
+		},
+		"UtempterglKta4Bk": {
+			"name": "Mystische Kräfte (Dämon—Versucher)",
+			"description": "<section class=\"description\">\n<p>\n Dämonen sind magische Wesen und verstärken manchmal ihre natürlichen Fähigkeiten mit verschiedenen Kräften.\n Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Besetzer:</strong> Albträume, Eigenschaft erhöhen/senken, Fluch, Marionette.</li>\n<li><strong>Beschwörer:</strong> Dämon beschwören, Schutz, Verbündeten beschwören, Zombie.</li>\n<li><strong>Versucher:</strong> Eigenschaft erhöhen/senken, Empathie, Gedankenlesen, Verkleiden.</li>\n<li>\n<strong>Trickster:</strong> Abwehren (nur selbst), Furcht, Illusionäre Schrecken, Verkleiden.\n</li>\n</ul>\n</section>"
+		},
+		"UtricksterKta4Bk": {
+			"name": "Mystische Kräfte (Dämon—Trickster)",
+			"description": "<section class=\"description\">\n<p>\n Dämonen sind magische Wesen und verstärken manchmal ihre natürlichen Fähigkeiten mit verschiedenen Kräften.\n Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Besetzer:</strong> Albträume, Eigenschaft erhöhen/senken, Fluch, Marionette.</li>\n<li><strong>Beschwörer:</strong> Dämon beschwören, Schutz, Verbündeten beschwören, Zombie.</li>\n<li><strong>Versucher:</strong> Eigenschaft erhöhen/senken, Empathie, Gedankenlesen, Verkleiden.</li>\n<li>\n<strong>Trickster:</strong> Abwehren (nur selbst), Furcht, Illusionäre Schrecken, Verkleiden.\n</li>\n</ul>\n</section>"
+		},
+		"VF3R3HorUctI1aPb": {
+			"name": "Gestank",
+			"description": "<section class=\"description\">\n<p>\n Das Fleisch des Wiedergängers verrottet und stinkt und stößt alle Lebewesen ab, die ihm zu nahe kommen. Jeder,\n der an den Charakter angrenzt und über einen Geruchssinn verfügt, wird <em>Abgelenkt</em>. Das dauert so lange, bis sie\n sich wegbewegen und ihr Zug endet.\n </p>\n</section>"
+		},
+		"VMX97Wa3vlbzMUTg": {
+			"name": "Schneller Flug",
+			"description": "<section class=\"description\">\n<p>Die fliegende Bewegungsweite des Engels erhöht sich auf 24. Das Talent kann ein zweites Mal genommen werden, um die fliegende Bewegungsweite auf 48 zu erhöhen.</p>\n</section>",
+			"effects": {
+				"iSajpbXGh9rfU68k": {
+					"name": "Schneller Flug (48″)"
+				},
+				"vaZZxAYplprwuaXv": {
+					"name": "Schneller Flug (24″)"
+				}
+			}
+		},
+		"VQSxUvNMUaX4obUu": {
+			"name": "Heiliges Licht",
+			"description": "<section class=\"description\">\n<p>\n Der Engel kann helles Licht oder <em>Düstere Beleuchtung</em> in einer GFS innerhalb von 12″ (24 Meter) erzeugen und es\n als begrenzte freie Aktion jede Runde bewegen.\n </p>\n<p>\n Als begrenzte Aktion kann der Engel das heilige Licht auch in einer Kegel- (oder Strahl-)Schablone fokussieren.\n Der Angriff nutzt <em>Glauben</em> und verursacht 2W4 Schaden, den man durch <em>Wegspringen</em> vermeiden kann (-2 bei einer\n Steigerung des Angriffswurfs). Ein <em>Kritischer Fehlschlag</em> beim Angriffswurf führt zu einer Stufe <em>Erschöpfung</em> beim\n Engel.\n </p>\n</section>"
+		},
+		"VbwErQpV635FH5Rd": {
+			"name": "Dämonische Flügel",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon hat einziehbare Flügel, die ihm <em>Fliegen</em> mit Bewegungsweite 12 verleihen. Das Talent kann ein zweites\n Mal genommen werden, um die fliegende Bewegungsweite auf 24, und ein drittes Mal, um sie auf 48 zu erhöhen.\n </p>\n</section>",
+			"effects": {
+				"5AlUvWCUfpfPJ589": {
+					"name": "Einziehbare Flügel"
+				},
+				"CzqHBX7BPr9hflIe": {
+					"name": "Einziehbare Flügel 2"
+				},
+				"Vx0TRDVRPm54P68p": {
+					"name": "Einziehbare Flügel 3"
+				}
+			}
+		},
+		"VzMmeFpoAS56VZG4": {
+			"name": "Dieses Haus ist sauber",
+			"description": "<section class=\"description\">\n<p>\n Die Erfahrung eines Mediums im Bannen von Geistern verleiht ihm einen Bonus von +2 auf seine arkane\n Fertigkeitsprobe beim Wirken von <em>Verbannen.</em>\n</p>\n<blockquote>\n<p>„Ich sehe tote Menschen.“</p>\n<cite>–Cole Sear, The Sixth Sense</cite>\n</blockquote>\n<div class=\"graphics\">\n<wrap class=\"text-wrap\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/702-Tamires_Pedroso.webp\"/>\n</wrap>\n</div>\n</section>",
+			"effects": {
+				"X05NBv6yvYF1pelP": {
+					"name": "Dieses Haus ist sauber"
+				}
+			}
+		},
+		"WSfoj3kscFZIsgZi": {
+			"name": "Gebrüll",
+			"description": "<section class=\"description\">\n<p>\n Das Monster lässt ein unheimliches Stöhnen ertönen, das diejenigen, die es hören, in Angst und Schrecken\n versetzt. Als begrenzte Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen. Alle Ziele\n innerhalb sind betroffen und müssen separat Widerstand leisten.\n </p>\n</section>"
+		},
+		"Y2vr5iL5EtK3KsCm": {
+			"name": "Sechster Sinn (Wahrsager)",
+			"description": "<p class=\"requirement\"> Veteran, Arkaner Hintergrund (Wahrsager)\n </p>\n<section class=\"description\">\n<p>\n Der Wahrsager sieht die Angriffe seiner Feinde voraus. Er kann bis zu 4 Machtpunkte ausgeben, um <em>Wegspringen</em> nach\n dem Würfeln je 1 pro ausgegebenem Machtpunkt zu erhöhen oder den Schaden eines Angriffs gegen ihn für je 1 pro\n ausgegebenem Machtpunkt zu verringern.\n </p>\n<p>[Hinweis: Dieses Talent unterscheidet sich von dem gleichnamigen Talent aus dem Grundregelwerk.]</p>\n</section>"
+		},
+		"Y8qW7baPIywmkIhP": {
+			"name": "Alpha",
+			"description": "<section class=\"description\">\n<p>\n Der Werwolf kann versuchen, jedes hundeartige Tier zu kontrollieren, wenn ihm eine erfolgreiche\n Einschüchternprobe gegen die <em>Willenskraft</em> der Kreatur gelingt. Dies ist eine Aktion, und wenn sie erfolgreich\n ist, hält die Kontrolle für den Rest der Begegnung an. Wenn die Zielkreatur der Anführer ist, folgt das\n restliche Rudel seinem Beispiel.\n </p>\n<p>\n Die Bestien befolgen grundlegende Befehle, die ihrer Intelligenz entsprechen. Alpha funktioniert nur bei\n natürlichen Kreaturen, nicht bei Höllenhunden, dämonischen Hunden oder anderen übernatürlichen Bestien.\n </p>\n</section>"
+		},
+		"Z15pj1k9A06qSwAk": {
+			"name": "Bevorzugte Macht",
+			"description": "<p class=\"requirement\"> Fortgeschritten, Arkaner Hintergrund (Verdorbener, Okkultist, Hexer/Hexe),\n arkane Fertigkeit W8+\n </p>\n<section class=\"description\">\n<p>Der Wirker hat seine Zeit der Beherrschung eines bestimmten Zauberspruchs, Wunders oder seltsamen wissenschaftlichen Geräts gewidmet.</p>\n<p>\n Wähle eine der Mächte deines Charakters. Er kann bis zu zwei Punkte beliebiger Abzüge (Mehrfachaktionen,\n <em>Wunden</em>, <em>Erschöpfung</em>, etc.) ignorieren, wenn er diese Macht aktiviert.\n </p>\n</section>"
+		},
+		"Z3Iof7XjOhXpIMTn": {
+			"name": "Priester",
+			"description": "<p>\n    Priester sind Prediger, Imame, Rabbiner oder andere heilige Männer und Frauen, die von ihrer Religion geweiht\n    wurden. Sie sind Beschützer der Menschheit und der von ihrem Schöpfer geschaffenen Welt. Die meisten folgen\n    zumindest den Grundprinzipien ihrer Kirche, aber einige meiden die organisierte Religion, um ihre eigene Art des\n    Dienstes zu praktizieren.\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Willenskraft W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Glaube (Willenskraft)</li>\n<li><strong>Startmächte:</strong> <em>Heilung, Zuflucht</em> und drei weitere Mächte aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 10</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Arkaner Schutz, Arkanes entdecken/verbergen, Aufheben, Ausspähung, Barriere, Betäuben, Boden weihen,\n        Chaos, Dunkelsicht, Eigenschaft erhöhen/senken, Empathie, Exorzismus, Fernsicht, Geräusch/Stille, Heilung,\n        Kriegersegen, Licht/Dunkelheit, Linderung, Schlummer, Schutz vor Naturgewalten, Schutz, Sprachen sprechen,\n        Tierfreund, Trägheit/Beschleunigung, Verbannen, Verstricken, Verwirrung, Waffe verbessern, Wiederauferstehung,\n        Zuflucht, Zwiesprache.</em>\n</li>\n<li><strong>Wunder:</strong> Priester können Talente wählen, die <em>Arkaner Hintergrund (Wunder)</em> voraussetzen.</li>\n<li>\n<strong>Heiliges Symbol:</strong> Priester, die das Symbol ihrer Religion gut sichtbar tragen, erhalten eine freie\n      Wiederholung auf alle Glaubensproben.\n    </li>\n<li>\n<strong>Schwur:</strong> Priester müssen einen <em>Schwur (schwer)</em> auf ihre Religion und deren Anhänger ablegen. Wenn\n      sie die Werte ihrer Religion nicht wahren, müssen sie eine Woche lang 2 von ihren Glaubensproben abziehen.\n      Wirklich frevelhafte Handlungen können sie ihrer Mächte berauben, bis sie auf irgendeine Weise sühnen.\n    </li>\n</ul>"
+		},
+		"Z3qirRNQUTpJEbMF": {
+			"name": "Erschaffer",
+			"description": "<section class=\"description\">\n<p>\n Der Vampir kann einen anderen Vampir „erschaffen“, indem er einen Sterblichen von seinem Blut trinken lässt.\n Die Verwandlung dauert W4 Stunden. In dieser Zeit kann die Person mit <em>Krankheit neutralisieren</em>, dem\n Machtmodifikator von <em>Heilung</em> von dem Fluch befreit werden.\n </p>\n<p>\n Das neue „Kind“ ist nicht unbedingt dankbar für die Veränderung. Sie haben ihren eigenen freien Willen und\n können Rache üben, wenn sie den Fluch ablehnen!\n </p>\n</section>"
+		},
+		"acXt8vS4crXvRJn3": {
+			"name": "Anspruchsvoll",
+			"description": "<p class=\"requirement\"> Veteran, Arkaner Hintergrund (Alchemist), Alchemie W10+\n </p>\n<section class=\"description\">\n<p>\n Ein anspruchsvoller Alchemist kennt die besten Zutaten für seine Mixturen und verzichtet auf minderwertige oder\n weniger reine Reagenzien zugunsten der hochwertigsten.\n </p>\n<p>\n Solche Sorgfalt erhöht die Langlebigkeit der Wirkung eines Gebräues. Jede Macht mit einer Wirkungsdauer von 5 hat\n nun eine Wirkungsdauer von 8, wenn er sie in seine Gebräue einbringt.\n </p>\n</section>"
+		},
+		"architectl1wJ7or": {
+			"name": "Mystische Kräfte (Mumie—Architekt)",
+			"description": "<section class=\"description\">\n<p>\n Manche Mumien können mystische oder göttliche Quellen anrufen, um magische Kräfte zu erlangen. Wähle eines der\n folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Architekt:</strong> Arkanes entdecken/verbergen, Barriere, Telekinese, Verriegeln/Entriegeln.</li>\n<li><strong>König:</strong> Flächenschlag, Strahl, Tücke.</li>\n</ul>\n</section>"
+		},
+		"bJQJMdv7FNl2B3Ko": {
+			"name": "Wahrer Dämon",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon erlangt den Segen der Hölle zurück. Er nimmt nur halben Schaden (aufgerundet) durch nichtmagische\n Angriffe, außer sie erfolgen durch kaltes Eisen.\n </p>\n</section>"
+		},
+		"bMTNp2HWo3NXCGST": {
+			"name": "Universeller Schutzzauber",
+			"description": "<section class=\"description\">\n<p>\n Okkultisten blicken in die dunkelsten Dimensionen, lesen die gottlosesten Geheimnisse und erforschen die\n schwärzesten Künste. Wer dieses Talent besitzt, hat sein eigenes persönliches Schutzsymbol geschaffen, das gegen\n alle übernatürlichen Kreaturen wirkt, ob gut oder böse! Siehe @UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc003settin.JournalEntryPage.03wardsandbind00]{Schutzzauber und Bindungen}.\n </p>\n<p>\n Der Schutzzauber wird normalerweise als Halskette, Ring oder Armband getragen, etwas, das man leicht präsentieren\n kann, um sich vor den Kreaturen der Nacht zu schützen.\n </p>\n</section>"
+		},
+		"bSFCiAWiM9HtLcJN": {
+			"name": "Nebelform",
+			"description": "<section class=\"description\">\n<p>\n Einmal pro Nacht kann sich der Vampir in seine Nebelform verwandeln. Dies erfordert eine Aktion und eine um -2\n erschwerte Verstandsprobe. Wenn der Wurf misslingt, erleidet der Vampir eine Stufe <em>Erschöpfung</em>, kann es aber\n erneut versuchen. Ein <em>Kritischer Fehlschlag</em> bedeutet, dass er auch <em>Erschöpfung</em> erleidet und es in dieser Nacht\n nicht noch einmal versuchen darf.\n </p>\n<p>\n Vampire in Nebelgestalt sind sichtbar, fliegen mit Bewegungsweite 6 und können jedes Hindernis durchqueren, das\n nicht luftdicht ist. Sie können die physische Welt nicht beeinflussen oder andere Mächte benutzen, während sie\n Nebel sind. Sie können als begrenzte Aktion in ihre normale Form zurückkehren (ein Wurf ist nicht\n erforderlich).\n </p>\n</section>"
+		},
+		"bX3bbtdz3Uj9uSpy": {
+			"name": "Gebrüll",
+			"description": "<section class=\"description\">\n<p>\n Der Geist stößt ein unheimliches Heulen oder den Schrei einer Todesfee aus, der alle, die ihn hören, bis ins\n Mark erschüttert. Als begrenzte Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen.\n Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten.\n </p>\n</section>"
+		},
+		"bdTAkDW2Zx85IoL8": {
+			"name": "Courage",
+			"description": "<section class=\"description\">\n<p>\n Ein ruhiger, unerschütterlicher Held inspiriert die Menschen um ihn herum, selbst im Angesicht von\n überwältigendem Horror. Jeder Verbündete innerhalb des Befehlsradius erhält eine freie Wiederholung\n einer misslungenen Furchtprobe.\n </p>\n</section>"
+		},
+		"bjzO4sVgcBn4Ak9V": {
+			"name": "Schaurige Berührung",
+			"description": "<section class=\"description\">\n<p>\n Die Berührung eines Phantoms lässt die Knochen eines lebenden Ziels bis ins Mark erfrieren. Ein erfolgreicher\n Berührungsangriff (in körperlicher Form) gegen ein Lebewesen verursacht Stä+W4 Schaden, der alle\n nichtmagischen Rüstungen ignoriert.\n </p>\n</section>"
+		},
+		"buVCwCRX9l5aFXoA": {
+			"name": "Klauen",
+			"description": "<section class=\"description\">\n<p>\n Der Vampir hat einziehbare Klauen, die Stä+W4 Schaden verursachen und +2 auf <em>Athletik</em> (Klettern)\n addieren. Das Talent kann ein zweites Mal genommen werden, um den Schaden auf Stä+W6, PB 2 zu erhöhen.\n </p>\n</section>"
+		},
+		"dI1KVg3fee3I4de1": {
+			"name": "Langsame Mumien-Regeneration",
+			"description": "<section class=\"description\">\n<p>\n Mumien mit diesem Talent können jeden Tag eine Konstitutionsprobe ablegen, um <em>Wunden</em> zu regenerieren, die nicht\n durch Feuer verursacht wurden (diese müssen normal heilen).\n </p>\n</section>"
+		},
+		"e0YdOQh4a5xl9P6P": {
+			"name": "Biss/Klauen",
+			"description": "<section class=\"description\">\n<p>Die Biss- und Klauenangriffe des Werwolfs verbessern sich zu Stä+W8, PB 4.</p>\n</section>",
+			"effects": {
+				"AgcSsncpPMNYhXVA": {
+					"name": "Biss/Klauen (Werwolf)"
+				}
+			}
+		},
+		"e3ezZ30795ZoyWdN": {
+			"name": "Regeneration (Schnell)",
+			"description": "<section class=\"description\">\n<p>\n Der Lykanthrop regeneriert sich, indem er als begrenzte freie Aktion eine Konstitutionsprobe ablegt. Ein Erfolg\n heilt eine <em>Wunde</em> oder der Werwolf gilt nicht mehr als <em>Ausgeschaltet</em>, eine Steigerung heilt zwei <em>Wunden</em>. Dadurch\n können keine <em>Wunden</em> regeneriert werden, die durch Silber verursacht wurden.\n </p>\n</section>"
+		},
+		"eNY7ozJFTbGEfrnj": {
+			"name": "Sturmrufer",
+			"description": "<section class=\"description\">\n<p>\n Diese Fähigkeit wird typischerweise mit ägyptischen Mumien in Verbindung gebracht, aber Mumien aus anderen\n Regionen können ähnliche Fähigkeiten mit anderen Ausprägungen nutzen. Einmal pro Woche im Spiel kann die Mumie\n einen gewaltigen Sandsturm beschwören, der einen Durchmesser von mehreren Kilometern hat. Der Sturm fegt über\n alles hinweg und verursacht <em>Dunkle Beleuchtung</em> und jede Minute Konstitutionsproben für alle, die ihm ohne\n Schutz ausgesetzt sind. Wem die Probe misslingt, erleidet eine Stufe <em>Erschöpfung</em>, was zum Tod durch Ersticken\n führen kann.\n </p>\n</section>"
+		},
+		"eUEl3FNbjpf9uL3s": {
+			"name": "Vorwarnung",
+			"description": "<p class=\"requirement\"> Fortgeschritten, Arkaner Hintergrund (Wahrsager)\n </p>\n<section class=\"description\">\n<p>\n Der Wahrsager verändert die Fäden des Schicksals, um seine Feinde zu behindern. Sobald ein Feind (oder eine\n Gruppe von Feinden auf derselben Aktionskarte) seine Aktionskarte gewählt und alle Talente, Handicaps und\n Fähigkeiten, die sich auf Aktionskarten auswirken, berücksichtigt hat, kann er einen Benny ausgeben, um diesen\n Feind zu zwingen, seine Aktionskarte abzulegen und neu zu ziehen. Der Feind kann Bennys ausgeben, um danach neue Aktionskarten\n zu ziehen, wenn er dies wünscht.\n </p>\n<p>Der Wahrsager darf einen Gegner jedoch niemals zwingen, einen Joker abzulegen.</p>\n</section>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/RIPP_Esmeralda_I_Kovalova_Final.webp\"/>\n</div>"
+		},
+		"eaE5SkKcV9RYbdJi": {
+			"name": "Entladen",
+			"description": "<section class=\"description\">\n<p>\n Blitze und Elektrizität haben dieser Kreatur LEBEN eingehaucht ... und sie können genutzt werden, um es zu\n nehmen! Die Kreatur speichert Energie in ihrem Körper, die sie als begrenzte Aktion abgeben kann. Dabei\n erleidet sie eine Stufe <em>Erschöpfung</em>, um einen sengenden Strahl der Elektrizität in einer auf sich selbst\n zentrierten GFS auszustoßen. Jedes Wesen in diesem Bereich erleidet 4W6 elektrischen Schaden. Ein\n <em>Ausgeschaltetes</em> Monster verliert das Bewusstsein, stirbt aber nicht.\n </p>\n</section>"
+		},
+		"fQNx8OCTfdk41ip5": {
+			"name": "Gottgleiche Zähigkeit",
+			"description": "<section class=\"description\">\n<p>\n Der Robustheitsbonus von <em>Engelsgleiche Zähigkeit</em> erhöht sich auf +4.\n </p>\n</section>",
+			"effects": {
+				"sw7KvhjjIcPPEWbT": {
+					"name": "Gottgleiche Zähigkeit (Engel)"
+				}
+			}
+		},
+		"fdCSSCe4OyZTcr3A": {
+			"name": "Furchterregend (-2)",
+			"description": "<section class=\"description\">\n<p>\n Alle in diesem Kapitel aufgelisteten Monster lösen bei Sterblichen Furcht aus, wenn sie zum ersten Mal gesehen\n werden. Es sei denn, solche Kreaturen sind in deinem Setting üblich. Wenn du dieses Talent nimmst, werden diese\n Furchtproben mit einem Abzug von -2 durchgeführt.\n </p>\n</section>"
+		},
+		"ge0h4Yknt95Xsa3b": {
+			"name": "Zorn der Hölle",
+			"description": "<section class=\"description\">\n<p>\n Dämonologen kanalisieren feurige, höllische Macht, die Fleisch zum Kochen bringen und Knochen schmelzen kann.\n Sobald dieses Talent gewählt wurde, verursachen die Mächte <em>Flächenschlag, Geschoss </em>und<em> Strahl</em> des Dämonologen +2 Schaden.\n </p>\n</section>",
+			"effects": {
+				"rInzv5s1JX3oz5j7": {
+					"name": "Zorn der Hölle"
+				}
+			}
+		},
+		"i6dlti4zYFL8Au3B": {
+			"name": "Okkultist",
+			"description": "<p>\n    Wissen ist Macht und gelegentlich der Weg zum Wahnsinn. Okkultisten beschäftigen sich mit allen Arten arkaner\n    Überlieferungen: von der Numerologie über die Beschwörung von Dämonen bis hin zu uralten Anrufungen. Sie studieren\n    Berichte über Monster, Geister, Gespenster und Schrecken aus allen Kulturen der Erde ... und einigen darüber hinaus!\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Zaubern (Verstand)</li>\n<li>\n<strong>Startmächte:</strong> <em>Arkanes entdecken/verbergen, Aufheben</em>, <em>Verriegeln/Entriegeln</em> und zwei weitere\n      Mächte aus der folgenden Liste.\n    </li>\n<li><strong>Machtpunkte:</strong> 10</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Albträume, Arkaner Schutz, Arkanes entdecken/verbergen, Aufheben, Aufspüren, Ausspähung, Barriere,\n        Betäuben, Blenden, Chaos, Dämon beschwören, Dunkelsicht, Eigenschaft erhöhen/senken, Elementarmanipulation,\n        Empathie, Exorzismus, Fernsicht, Flächenschlag, Fluch, Furcht, Geräusch/Stille, Geschoss, Grabtuch, Illusion,\n        Kadaversinn, Kriegersegen, Licht/Dunkelheit, Machtpunkte entziehen, Marionette, Objekt auslesen, Schadensfeld,\n        Schlummer, Schutz vor Naturgewalten, Schutz, Séance, Sprachen sprechen, Strahl, Telekinese, Teleportation,\n        Tierfreund, Trägheit/Beschleunigung, Tücke, Unberührbarkeit, Unsichtbarkeit, Verbannen, Verbündeten beschwören,\n        Verkleiden, Verriegeln/Entriegeln, Verstricken, Verwandlung unterdrücken, Verwirrung, Waffe verbessern,\n        Wandkrabbler, Zombie, Zuflucht, Zwiesprache.</em>\n</li>\n<li><strong>Magie:</strong> Okkultisten können Talente wählen, die <em>Arkaner Hintergrund (Magie)</em> voraussetzen.</li>\n<li>\n<strong>Korrumpierung:</strong> Okkultisten befassen sich mit dunklen Mächten. Sie haben das Handicap <em>Verderbnis</em>.\n    </li>\n</ul>"
+		},
+		"iLWKd9PhANZPBH4c": {
+			"name": "Mystische Kräfte (Engel—Herold)",
+			"description": "<section class=\"description\">\n<p>\n Einige Engel haben einen <em>Arkanen Hintergrund</em>, andere sind mit einer begrenzten, aber sichereren Reihe von\n Fähigkeiten gesegnet, die von ihrem Schöpfer gewährt werden. Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Herold:</strong> Ausspähung, Eigenschaft erhöhen/senken, Heilung, Zwiesprache.</li>\n<li>\n<strong>Tod:</strong> Abwehren, Eigenschaft erhöhen (nur selbst), Schutz (nur selbst), Waffe verbessern.\n</li>\n</ul>\n</section>"
+		},
+		"iLWKdeathNZPQR4c": {
+			"name": "Mystische Kräfte (Engel—Tod)",
+			"description": "<section class=\"description\">\n<p>\n Einige Engel haben einen <em>Arkanen Hintergrund</em>, andere sind mit einer begrenzten, aber sichereren Reihe von\n Fähigkeiten gesegnet, die von ihrem Schöpfer gewährt werden. Wähle eines der folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Herold:</strong> Ausspähung, Eigenschaft erhöhen/senken, Heilung, Zwiesprache.</li>\n<li>\n<strong>Tod:</strong> Abwehren, Eigenschaft erhöhen (nur selbst), Schutz (nur selbst), Waffe verbessern.\n</li>\n</ul>\n</section>"
+		},
+		"j6SHtj1IYXjdInQI": {
+			"name": "Mumienfäule",
+			"description": "<section class=\"description\">\n<p>\n Jeder, der von der Mumie berührt wird, egal ob er Schaden nimmt oder nicht, muss eine Konstitutionsprobe\n ablegen. Bei einem Fehlschlag leidet der Charakter nun an „Mumienfäule“ und erleidet sofort eine <em>Wunde</em>. Opfer,\n die an der „Mumienfäule“ sterben, können durch die Macht <em>Zombie</em> als Mumien erhoben werden.\n </p>\n</section>"
+		},
+		"jJ83o2rVMzh5jw0I": {
+			"name": "Geisterfreund",
+			"description": "<section class=\"description\">\n<p>\n Irgendwann traf das Medium auf einen netten Geist und freundete sich mit ihm an. Das Wesen verhält sich genau wie\n ein Hexenvertrauter, ist aber von voller menschlicher Intelligenz und hat die Spezialfähigkeit <em>Ätherisch</em>.\n </p>\n</section>"
+		},
+		"kitPhIuapyPqs5xv": {
+			"name": "Abnehmbare Teile",
+			"description": "<section class=\"description\">\n<p>\n Das Monster kann verschiedene Teile seines Körpers abtrennen und sie aus der Ferne kontrollieren! Die\n maximale Distanz, über die das Teil agieren kann, beträgt 1,6 km. Wenn das Teil zerstört wird, kann der\n Wiedergänger es nachwachsen lassen, indem er sich an einem identischen Körperteil gütlich tut. Das Nachwachsen\n dauert dann etwa eine Stunde. Er kann so viele der unten stehenden Teile abtrennen, wie er möchte, und mit\n einer Aktion zwischen ihnen wechseln:\n </p>\n<ul>\n<li><strong>Ohr:</strong> Das Ohr kann sich nicht bewegen, hört aber wie ein normales Ohr.</li>\n<li><strong>Auge:</strong> Das Auge kann sich mit einer Bewegungsweite von 3 herumrollen und sieht wie ein normales Auge.</li>\n<li>\n<strong>Hand:</strong> Die Hand bewegt sich mit einer Bewegungsweite von 5 und hat eine um zwei Würfeltypen\n niedrigere <em>Stärke</em> als die ihres Besitzers. Die Hand ist <em>Winzig</em>. Ob sie Ziele von menschlicher Größe angreifen\n kann, hängt also von der SL und den Umgebungsbedingungen ab.\n </li>\n</ul>\n</section>"
+		},
+		"l42gRgIS5bZkcM6O": {
+			"name": "Galgenhumor",
+			"description": "<section class=\"description\">\n<p>\n Manche Menschen begegnen schrecklichen Umständen mit Humor oder sind vielleicht einfach so hart im Nehmen, dass\n sie dem Sensenmann ins Gesicht lachen können.\n </p>\n<p>\n Ein Charakter mit Galgenhumor kann bei einer Furchtprobe <em>Provozieren</em> statt <em>Willenskraft</em> einsetzen, aber alle\n üblichen Modifikatoren gelten wie gewohnt. Wenn er eine Steigerung erhält, verspottet er die Bedrohung so\n effektiv, dass er allen Verbündeten, die dieselbe Furchtprobe ablegen, +1 als <em>Unterstützung</em> gewährt.\n </p>\n</section>"
+		},
+		"lTjxa4mkTDMGaAUd": {
+			"name": "Körperlos",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon ist ein Geist dunkler Energie und Bosheit, der keine materielle Form hat. Er kann Barrieren\n durchdringen und wird von physischen Waffen oder nichtmagischen Energien wie Feuer, Kälte oder Elektrizität\n nicht beeinflusst. Magische oder gesegnete Waffen oder Energie wirken normal auf ihn.\n </p>\n<p>\n Der Dämon kann sich für eine Runde körperlich manifestieren, indem ihm eine Willenskraftprobe als begrenzte\n freie Aktion gelingt. Solange er körperlich ist, kann er die physische Welt beeinflussen, kann aber auch von\n normalen Waffen und Energien verletzt werden.\n </p>\n</section>"
+		},
+		"m4C9YWEBXGJ2XEoq": {
+			"name": "Engelsgleiche Zähigkeit",
+			"description": "<section class=\"description\">\n<p>Der Engel wird von einer unsichtbaren Aura göttlicher Gunst geschützt, die ihm +2 Robustheit verleiht.</p>\n</section>",
+			"effects": {
+				"QcM4PW6pZrr9T3xS": {
+					"name": "Engelsgleiche Zähigkeit"
+				}
+			}
+		},
+		"nNokfcq32ggMwgKR": {
+			"name": "Übernatürliches Spüren",
+			"description": "<section class=\"description\">\n<p>\n Der Engel kann übernatürliche Wesen und magische Effekte im Umkreis von 10″ (20 Meter) spüren. Die Fähigkeit\n lokalisiert oder verfolgt solche Wesen nicht, sie verrät nur, dass sie anwesend sind und deren ungefähre Anzahl\n (wenige oder viele).\n </p>\n</section>",
+			"effects": {
+				"yn8kNzHN5ZtTdnvc": {
+					"name": "Übernatürliches Spüren"
+				}
+			}
+		},
+		"o8qpKGrDLnu5jwtF": {
+			"name": "Todesberührung",
+			"description": "<section class=\"description\">\n<p>\n Die am meisten gefürchtete Fähigkeit des Wiedergängers ist seine tödliche Berührung, die Stä+W4 Schaden gegen\n Lebende verursacht (Panzerung schützt normal). Gegen diejenigen, denen er Rache geschworen hat (das Ziel seines\n Schwurs), verursacht er stattdessen Stä+2W6 Schaden.\n </p>\n</section>"
+		},
+		"p2TYCoTk6HGXSsBJ": {
+			"name": "Flügelschlag",
+			"description": "<section class=\"description\">\n<p>\n Die Flügel des Engels werden zu Waffen. Er kann mit ihnen Stä+W8 Schaden auf Reichweite 2 verursachen und sie\n mit dem Talent <em>Rundumschlag</em> verwenden.\n </p>\n<p>\n Wenn der Engel mindestens 5″ (10 Meter) in einer relativ geraden Linie fliegt, verursacht der erste Schlag mit\n seinen Flügeln in einem Zug +4 Schaden.\n </p>\n<p>\n Die Flügel werden außerdem härter, so dass der Engel sich darin einhüllen kann. Während die Flügel ausgebreitet\n sind, erhält er +2 Robustheit, was mit einem Angriff auf ein <em>Angesagtes Ziel</em> -2 umgangen werden kann.\n </p>\n</section>",
+			"effects": {
+				"WyEPQdaDCYKJhKR2": {
+					"name": "Ausgebreitete Flügel (Engel)"
+				}
+			}
+		},
+		"pObhCSslM2GAohIW": {
+			"name": "Mystische Kräfte (Phantom—Poltergeist)",
+			"description": "<section class=\"description\">\n<p>\n Das Phantom kann spirituelle Energie manipulieren, um Zauber zu wirken. Wähle eines der folgenden Pakete und\n sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Poltergeist:</strong> Chaos, Geräusch/Stille, Illusionäre Schrecken, Telekinese.</li>\n<li><strong>Schatten:</strong> Elementarmanipulation, Furcht, Marionette, Verwirrung.</li>\n<li><strong>Todesalb:</strong> Betäuben, Blenden, Licht/Dunkelheit, Trägheit.</li>\n</ul>\n</section>"
+		},
+		"qWsz93H7x9fbkb4X": {
+			"name": "Arkaner Hintergrund (Dämonologe)",
+			"description": "<p>Diejenigen, die Dämonen erforschen, jagen, beschwören und mit ihnen verkehren, sind mächtige Helden, spielen aber mit gefährlichen Mächten.</p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Zaubern (Verstand)</li>\n<li>\n<strong>Startmächte:</strong> <em>Chaos, Verbannen, Verbündeten beschwören</em> und zwei weitere Mächte aus der\n      folgenden Liste. Sie können Verbannen im <em>Anfänger</em>-Rang wählen und nutzen.\n    </li>\n<li><strong>Machtpunkte:</strong> 10</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Albträume, Arkaner Schutz, Arkanes entdecken/verbergen, Aufheben, Barriere, Boden weihen, Chaos, Dämon beschwören,\n        Dunkelsicht, Exorzismus, Flächenschlag, Fluch, Furcht, Geschoss, Illusion, Illusionäre Schrecken, Licht/Dunkelheit,\n        Machtpunkte entziehen, Marionette, Schadensfeld, Schutz vor Naturgewalten, Séance, Sprachen sprechen, Strahl,\n        Tücke, Verbannen, Verbündeten beschwören, Waffe verbessern, Wandkrabbler, Zwiesprache.</em>\n</li>\n<li><strong>Magie:</strong> Dämonologen können Talente wählen, die <em>Arkaner Hintergrund (Magie)</em> voraussetzen.</li>\n<li>\n<strong>Korrumpierung:</strong> Dämonologen verkehren mit Wesenheiten anderer Existenzebenen, von denen die meisten\n      böse oder zumindest boshaft sind. Sie haben das Handicap <em>@UUID[Compendium.swade-horror-companion.hindrances.Item.yYujuyMwqvag7pX3]{Verderbnis}</em>.\n    </li>\n<li>\n<strong>Beschwörung:</strong> Dämonologen können @UUID[Compendium.swade-horror-companion.bestiary.Actor.jnoJmeSTEXVbId5a]{Dämonische Legionäre} mit der\n      <em>Verbündeten beschwören</em>-Macht im Rang <em>Anfänger</em> für 4 Machtpunkte herbeirufen. Im Rang <em>Fortgeschritten</em> können sie @UUID[Compendium.swade-horror-companion.bestiary.Actor.4gNR7PB531ikNX1l]{Höllenhunde} für 5 Punkte beschwören. Im Rang <em>Veteran</em> können sie für 7 Punkte ein @UUID[Compendium.swade-horror-companion.bestiary.Actor.p8jbxTheA0cD7lfH]{dämonisches Ross} beschwören.\n    </li>\n</ul>"
+		},
+		"r1W21BQLsWGs6XsS": {
+			"name": "Übernatürliches Spüren",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon kann übernatürliche Wesen und magische Effekte im Umkreis von 10″ (20 Meter) spüren. Die Fähigkeit\n lokalisiert oder verfolgt solche Wesen nicht, sie verrät nur, dass sie anwesend sind und deren ungefähre Anzahl\n (wenige oder viele).\n </p>\n</section>",
+			"effects": {
+				"N2XoWeGD10kpVLs3": {
+					"name": "Übernatürliches Spüren"
+				}
+			}
+		},
+		"r7uCfNhjZn4CHnuE": {
+			"name": "Chemiker",
+			"description": "<p class=\"requirement\"> Anfänger, Arkaner Hintergrund (Alchemist), Alchemie W8+\n </p>\n<section class=\"description\">\n<p>Die Gebräue des Alchemisten halten eine Woche statt 48 Stunden, wenn sie an andere weitergegeben werden.</p>\n</section>"
+		},
+		"rLSt0Wx4AmRAIDf0": {
+			"name": "Flashbacks",
+			"description": "<section class=\"description\">\n<p>\n Das Monster erhält gelegentlich Erinnerungsblitze und Wissen aus den vielen Körperteilen, aus denen es\n zusammengesetzt wurde. Einmal pro Begegnung kann es eine beliebige Fertigkeit um einen Würfeltyp erhöhen,\n solange sie das verknüpfte Attribut nicht überschreitet. Wenn es nicht über eine Fertigkeit verfügt, erhält\n es sie auf W4 und ignoriert den üblichen Abzug von -2.\n </p>\n</section>"
+		},
+		"rrDXE7wrWPFqaZ1f": {
+			"name": "Dämonischer Biss",
+			"description": "<section class=\"description\">\n<p>\n Der Dämon hat Reißzähne, die Stä+W6 Schaden verursachen und gegen Gegner im Ringkampf eingesetzt werden können\n (siehe <em>Ringen</em> in <em>Savage Worlds</em>). Das Talent kann ein zweites Mal genommen werden, um den Schaden auf\n Stä+W6, PB 2 zu erhöhen.\n </p>\n</section>",
+			"effects": {
+				"qSoXg0hyK4aKRQSi": {
+					"name": "Dämonischer Biss 2"
+				}
+			}
+		},
+		"s7PYtTHUOvxS3dC9": {
+			"name": "Tagschreiter",
+			"description": "<section class=\"description\">\n<p>Der Vampir ist ein „Dhamphyr“ und wird nicht durch Sonnenlicht geschädigt.</p>\n</section>"
+		},
+		"shadeSslM2GAohIW": {
+			"name": "Mystische Kräfte (Phantom—Schatten)",
+			"description": "<section class=\"description\">\n<p>\n Das Phantom kann spirituelle Energie manipulieren, um Zauber zu wirken. Wähle eines der folgenden Pakete und\n sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Poltergeist:</strong> Chaos, Geräusch/Stille, Illusionäre Schrecken, Telekinese.</li>\n<li><strong>Schatten:</strong> Elementarmanipulation, Furcht, Marionette, Verwirrung.</li>\n<li><strong>Todesalb:</strong> Betäuben, Blenden, Licht/Dunkelheit, Trägheit.</li>\n</ul>\n</section>"
+		},
+		"sktKjhaEAl1wJ7or": {
+			"name": "Mystische Kräfte (Mumie—König)",
+			"description": "<section class=\"description\">\n<p>\n Manche Mumien können mystische oder göttliche Quellen anrufen, um magische Kräfte zu erlangen. Wähle eines der\n folgenden Pakete und sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Architekt:</strong> Arkanes entdecken/verbergen, Barriere, Telekinese, Verriegeln/Entriegeln.</li>\n<li><strong>König:</strong> Flächenschlag, Strahl, Tücke.</li>\n</ul>\n</section>"
+		},
+		"tlLMxKEmk1AinxB7": {
+			"name": "Betagt",
+			"description": "<section class=\"description\">\n<p>\n Einige monströse Wesen waren vielleicht zugegen, als Mark Twain sprach, Rom brannte oder Luzifer fiel. Sie\n hatten vielleicht zahlreiche Leben, mehrere Liebhaber oder Familien und lebten in vielen Teilen der Welt.\n </p>\n<p>Durch ihre immense Erfahrung erhalten sie +2 auf alle Verstands- und Allgemeinwissenproben.</p>\n<p>\n Natürlich sind die anderen Fertigkeiten, Talente und Eigenarten, die solch langlebige Wesen haben sollten, mit\n den üblichen Regeln zur Charaktererschaffung nicht möglich, also sollte der Spieler mit der Spielleiterin\n zusammenarbeiten, um herauszufinden, warum diese Eigenarten nicht abgerufen werden können. Vielleicht wurden sie\n ausgelöscht oder sind aus irgendeinem Grund unterdrückt, kehren aber zurück, wenn die Kreatur neue Aufstiege\n erhält und ihr aktuelles Leben neu beginnt.\n </p>\n</section>",
+			"effects": {
+				"55trT7h8B9AZ2Sje": {
+					"name": "Betagt (Talent)"
+				}
+			}
+		},
+		"uJndwdj7CUk0U3iR": {
+			"name": "Bezaubern",
+			"description": "<section class=\"description\">\n<p>\n Ein Vampir kann <em>Marionette</em> wirken, indem er einen Benny ausgibt und <em>Überreden</em> als arkane Fertigkeit\n nutzt. Das Ziel kann nicht feindselig, unfreundlich oder unkooperativ sein, also lohnt es sich, das Vertrauen\n der potenziellen Opfer erst zu verdienen.\n </p>\n<p>\n Der Vampir darf bei dieser natürlichen Version der Macht keine Machtmodifikatoren einsetzen, aber wenn sie\n erfolgreich ist, beträgt die Wirkungsdauer 24 Stunden statt fünf Runden, kann nicht aufrechterhalten werden und\n die Opfer, die ihr erliegen, können sich nicht dagegen wehren, dass ihr Blut ausgesaugt wird.\n </p>\n</section>"
+		},
+		"uPW5uhG5G614y1cJ": {
+			"name": "Verdorbener",
+			"description": "<p>\n    Manchmal begegnet ein Sterblicher einer übernatürlichen Macht, die so mächtig ist, dass sie zwar seine Seele\n    verdirbt, ihm im Gegenzug aber einen Bruchteil dieser Macht überlässt. Oder sie könnten selbst Kinder irgendeines\n    obszönen oder unglaublichen wissenschaftlichen Experiments sein, der blasphemischen Verbindung zwischen sterblichen\n    und übernatürlichen Wesen oder ein Ableger einer bizarren Evolutionslinie.\n  </p>\n<p>\n    Die Quelle bestimmt die Art der Fähigkeiten des Verdorbenen, daher sind alle Mächte verfügbar, solange der Spieler\n    und die Spielleiterin denken, dass sie zum Thema des Ursprungs passen.\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Willenskraft W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Fokus (Willenskraft)</li>\n<li><strong>Startmächte:</strong> Zwei beliebige Mächte, die zur Herkunft passen.</li>\n<li><strong>Machtpunkte:</strong> 15</li>\n<li>\n<strong>Bevorzugte Macht:</strong> Verdorbene wählen eine ihrer Startmächte und können bis zu 2 Punkte beliebiger Abzüge\n      (Mehrfachaktionen, Wunden, <em>Erschöpfung</em> usw.) für diese Macht ignorieren.\n    </li>\n<li>\n<strong>Kraft:</strong> Verdorbene können Talente wählen, die einen beliebigen <em>Arkanen Hintergrund</em> erfordern, wobei\n      sie die Voraussetzung für den <em>Arkanen Hintergrund</em> ignorieren und die Voraussetzungen für die Arkanen\n      Fertigkeiten durch <em>Fokus</em> ersetzen.\n    </li>\n<li>\n<strong>Verderbtheit:</strong> Verdorbene erhielten ihre Mächte aus mächtigen übernatürlichen Quellen. Selbst wenn\n      die Quelle im Allgemeinen gut war, ist diese Art von Macht für einen Sterblichen schwer zu verstehen und zu\n      kontrollieren. Sie haben das Handicap <em>Verderbnis</em>.\n    </li>\n</ul>"
+		},
+		"utXP0yjUwvG91v4M": {
+			"name": "Aura der Tapferkeit",
+			"description": "<p class=\"requirement\"> Anfänger, Arkaner Hintergrund (Priester), Willenskraft W8+\n </p>\n<section class=\"description\">\n<p>\n Ein Feld heiliger Energie umgibt dieses edle Wesen. Verbündete im Umkreis von 10″ (20 Metern) addieren +1 auf\n Furchtproben und ziehen 1 von Würfen auf der <strong>Furchttabelle </strong>ab.\n </p>\n</section>",
+			"effects": {
+				"NC80ufYM4OxsoFVN": {
+					"name": "Aura der Tapferkeit"
+				}
+			}
+		},
+		"viJWggH5rBYpfEfx": {
+			"name": "Versengender Flächenschlag",
+			"description": "<section class=\"description\">\n<p>Der Schaden, den der Engel durch <em>Heiliges Licht</em> verursacht, erhöht sich auf 2W6.</p>\n</section>"
+		},
+		"vimG231LLVL98GBv": {
+			"name": "Wahrsager",
+			"description": "<p>\n    Einige nennen es „die Sicht“. Andere träumen von Szenen oder Bildern, die irgendwann wahr werden. Einige versuchen\n    aktiv, in die Zukunft zu blicken, vielleicht mit Hilfe von Kristallkugeln, Tarotkarten, Teeblättern oder weniger\n    schmackhaften Hilfsmitteln.\n  </p>\n<p>\n    Wahrsager sind auf Erkenntnismagie und Zwiesprache mit Geistern spezialisiert. Sie sind Vermittler zu einer Welt,\n    die die meisten Sterblichen nicht sehen. Im Vergleich zu den meisten, die sich mit den arkanen Künsten\n    beschäftigen, haben sie nur sehr wenige Zauber, aber auch weniger Nachteile.\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Zaubern (Verstand)</li>\n<li><strong>Startmächte:</strong> Zwei beliebige aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 15</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Arkanes entdecken, Aufspüren, Ausspähung, Dunkelsicht, Empathie, Fernsicht, Objekt auslesen, Schutz,\n        Séance, Zwiesprache.</em>\n</li>\n<li><strong>Magie:</strong> Wahrsager können Talente wählen, die <em>Arkaner Hintergrund (Magie)</em> voraussetzen.</li>\n<li>\n<strong>Die Sicht:</strong> Nachdem alle Aktionskarten ausgeteilt und abgehandelt wurden, kann ein Wahrsager\n      einen Benny ausgeben, um die Aktionskarten aller willigen Verbündeten einzusammeln und sie nach Belieben neu zu\n      verteilen.\n    </li>\n</ul>"
+		},
+		"vzIWA4WXuUbs25SW": {
+			"name": "Unerbittlicher Verfolger",
+			"description": "<section class=\"description\">\n<p>\n Wiedergänger sind rachsüchtige Kreaturen, die sich unerbittlich an ihre Beute heranpirschen. Ein Wiedergänger\n mit diesem Talent fügt +2 zu den Überlebensproben (Spuren lesen) hinzu (was sich auf alle anderen Boni für\n Spuren lesen addiert), solange er jemanden verfolgt, der ihm in irgendeiner Weise Unrecht getan hat\n (SL-Entscheidung). Dies ist ein magischer Sinn, der nur durch physische Beweise für das Vorbeiziehen der Beute\n verstärkt wird. Selbst wenn die Spur verloren geht, wird der Wiedergänger sie innerhalb von 2W6 Stunden (oder\n wann immer die SL es für möglich hält) wieder aufnehmen.\n </p>\n<p>\n Der Wiedergänger kann seine Sinne immer nur auf ein einzelnes Individuum richten und kann sie, wenn er einmal\n davon abgelassen hat, nicht wieder auf dieses Ziel richten (obwohl er weiterhin ganz normal Spuren lesen kann).\n </p>\n</section>",
+			"effects": {
+				"55trT7h8B9AZ2Sje": {
+					"name": "Unerbittlicher Verfolger (Wiedergänger)"
+				}
+			}
+		},
+		"wSb4inhn91lRLoaV": {
+			"name": "Unerbittlich",
+			"description": "<section class=\"description\">\n<p>\n Dein Jäger ist wirklich bestrebt, das Böse zu besiegen. Er muss es aufspüren, wo immer er es vermutet, und\n duldet keine Einmischung von Personen, die ihm seiner Meinung nach dabei im Weg stehen.\n </p>\n<p>\n Im Gegenzug für diese verbissene Entschlossenheit und die unnachgiebige Hingabe an die Jagd können unerbittliche\n Charaktere, die <em>Angeschlagen</em> sind, eine einzelne Aktion mit -2 ausführen.\n </p>\n</section>"
+		},
+		"wXlCHcuTRsFDnnPH": {
+			"name": "Alchemist",
+			"description": "<p>\n    Alchemisten kreieren Tränke, Öle, Elixiere und andere Verbrauchsmaterialien mit magischen Fähigkeiten. Erzählerisch\n    werden ihre Gebräue einige Zeit vor ihrer Verwendung erstellt, ohne dass dies angesagt werden musste. Im Spiel\n    werden sie „gewirkt“, wenn der Spieler sie braucht, indem er verschiedene Fläschchen oder Behälter aus der\n    Alchemistentasche oder dem Gürtel zieht und sie bei Bedarf aktiviert.\n  </p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Verstand W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Alchemie (Verstand)</li>\n<li><strong>Startmächte:</strong> Drei aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 15</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Arkanes entdecken/verbergen, Blenden, Dunkelsicht, Eigenschaft erhöhen/senken, Empathie, Fernsicht,\n        Flächenschlag, Fliegen, Furcht, Gestaltwandeln, Heilung, Kriegersegen, Licht/Dunkelheit, Linderung, Marionette,\n        Schlummer, Schutz vor Naturgewalten, Schutz, Sprachen sprechen, Strahl, Tierfreund, Trägheit/Beschleunigung,\n        Unberührbarkeit, Unsichtbarkeit, Verbannen, Verstricken, Verwirrung, Wachstum/Schrumpfen, Waffe verbessern,\n        Wandkrabbler, Wiederauferstehung.</em>\n</li>\n<li>\n<strong>Machttalente:</strong> Alchemisten dürfen keine Machttalente nehmen, mit Ausnahme von <em>Artefakterschaffer</em>,\n      <em>Neue Mächte</em>, <em>Machtpunkte</em> und Talente, die speziell für den <em>Arkanen Hintergrund (Alchemist)</em> sind.\n    </li>\n<li><strong>Machtmodifikatoren:</strong> Alchemisten können den Machtmodifikator <em>Selektiv</em> nicht benutzen.</li>\n<li>\n<strong>Alchemistentasche:</strong> In der Alchemistentasche werden die Zutaten, Glaswaren und andere\n      wissenschaftliche Geräte aufbewahrt, die er für die Herstellung der Tinkturen benötigt. Solange der Alchemist\n      Zugang zu seiner Tasche hat, kann er auch alchemistische Gegenstände herstellen.\n    </li>\n<li>\n<strong>Komponenten:</strong> Tränke, Elixiere, Pillen und Granaten von Alchemisten werden verbraucht, was ihnen\n      das Handicap <em>Materialkomponenten</em> verleiht.\n    </li>\n</ul>\n<h3>Aktivierung</h3>\n<p>Wenn ein Alchemist eine Macht aktiviert, muss der Spieler beschreiben, wie sie übertragen wird.</p>\n<p>\n    Mächte mit einer Reichweite von Selbst oder Berührung sind in der Regel ein konsumierbarer Trank, eine Pille, eine\n    Salbe oder ein Öl. Die <em>Erschöpfung</em> durch <em>Kritische Fehlschläge</em> betrifft den Empfänger, wenn es sich nicht um den\n    Alchemisten handelt.\n  </p>\n<p>\n    Mächte mit größerer Reichweite verwenden Zerstäuber, Blasebälge oder Granaten, mit einer maximalen Reichweite von\n    12″ (24 Meter). Der Alchemist „wirft“ die Granate oder aktiviert den Blasebalg oder Zerstäuber mit seiner\n    <em>Alchemie</em>-Fertigkeit und nicht mit <em>Athletik</em> oder <em>Schießen</em> (behandelt aber andere Geschosse normal). Ein <em>Kritischer\n    Fehlschlag</em> wirkt sich ganz normal auf den Wirker aus: die Granate oder der Blasebalg zerbricht in seiner Hand und\n    hüllt ihn in giftige Dämpfe, die <em>Erschöpfung</em> verursachen.\n  </p>\n<h3>Gebräue weitergeben</h3>\n<p>\n    Ein Alchemist kann seine Gebräue Verbündeten in der Nähe „verabreichen“, wie bei jeder anderen Macht auch. Wenn\n    er jemandem ein Gebräu geben will, um es bei sich zu tragen oder zu benutzen, gibt er die Macht des Gebräus an und\n    investiert eine beliebige Anzahl seiner aktuellen Machtpunkte.\n  </p>\n<p>\n    Weitergegebene Gebräue werden mit einem bestimmten Aspekt erstellt, z.B. <em>Eigenschaft erhöhen</em> (Stärke) oder\n    <em>Trägheit</em> (aber nicht <em>Beschleunigung</em>). Der Alchemist hat dabei keine Wahl — er kann niemandem\n    <em>Eigenschaft erhöhen</em> geben, ohne die betroffene Eigenschaft zu benennen, selbst wenn seine Macht\n    normalerweise nicht die Aspekt-Beschränkung hat.\n  </p>\n<p>\n    Weitergegebene Gebräue sind bis zur Verwendung oder 48 Stunden haltbar, je nachdem, was zuerst eintritt. Sobald\n    seine Machtpunkte verwendet wurden, lädt der Alchemist sie normal wieder auf.\n  </p>\n<p>\n    Der Empfänger würfelt mit der Fertigkeit <em>Alchemie</em> des Herstellers, um das Gebräu zu aktivieren, so als ob der\n    Alchemist es selbst verabreichen oder benutzen würde.\n  </p>"
+		},
+		"wraithslM2GAohIW": {
+			"name": "Mystische Kräfte (Phantom—Todesalb)",
+			"description": "<section class=\"description\">\n<p>\n Das Phantom kann spirituelle Energie manipulieren, um Zauber zu wirken. Wähle eines der folgenden Pakete und\n sieh dir den Kasten <em>@UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc001charac.JournalEntryPage.01monstrousher00#mystische-krafte]{Mystische Kräfte}</em> für weitere Details an.\n </p>\n<ul>\n<li><strong>Poltergeist:</strong> Chaos, Geräusch/Stille, Illusionäre Schrecken, Telekinese.</li>\n<li><strong>Schatten:</strong> Elementarmanipulation, Furcht, Marionette, Verwirrung.</li>\n<li><strong>Todesalb:</strong> Betäuben, Blenden, Licht/Dunkelheit, Trägheit.</li>\n</ul>\n</section>"
+		},
+		"yKYRZ87LbJuAu1Wh": {
+			"name": "Voodoopraktiker",
+			"description": "<p>\n    Diejenigen, die Voodoo praktizieren, werden Houngan (männlich) und Mambo (weiblich) genannt, zusammenfassend\n    „Voodoopraktiker“. Ihre Macht erhalten sie durch Geister, die „Loas“ genannt werden, eine Schar von Geistern mit\n    besonderen Persönlichkeiten und Merkmalen wie Baron Samedi (Loa der Toten, der einen Zylinder, einen schwarzen Frack\n    und eine dunkle Brille trägt), Papa Legba (Vermittler der Geisterwelt, der als alter Mann mit einem Stock und einem\n    Strohhut erscheint) oder die furchterregende Marinette mit den trockenen Armen (ein gewalttätiger Geist, der ihr Volk aus\n    der Knechtschaft befreit).\n  </p>\n<p>\n    Sanfte Geister sind Rada Loa. Jähzornige Geister sind Petro Loa. Manche bezeichnen Rada als „gute“\n    Geister und Petro als „böse“, aber Voodoopraktiker betrachten jeden Geist als Werkzeug. Einige davon, wie\n    beispielsweise Legba, verfolgen relativ friedliche Absichten. Andere sind gewalttätig, aber allzu oft notwendig,\n    wie Marinette.\n  </p>\n<p>\n    Voodoopraktiker kommunizieren und verhandeln mit ihren Geistern durch Rituale und Schreine. Stationäre Houngans und\n    Mambos haben Schreine für zahlreiche Loas in ihrem Haus oder der näheren Umgebung. Reisende Voodoopraktiker begnügen\n    sich mit einem kleinen, von Kerzen beleuchteten Schrein, der jede Nacht vor dem Schlafengehen vor ihnen steht. Beide\n    Gruppen verbringen mindestens eine Stunde am Tag mit Gebeten und gelegentlichen Tieropfern (die meist auch als\n    Mahlzeit verzehrt werden).\n  </p>\n<p>\n    Bei diesen Gebeten und Ritualen werden verschiedene Loas um Macht gebeten, die dann in Amuletten konzentriert wird:\n    Steine, Knochen, Skulpturen, Tierteile oder sogar Erde oder Staub, die an einem besonderen Ort gesammelt wurden.\n    All dies kommt in den „Gris-Gris“-Beutel des Voodoopraktikers, sodass er darauf zurückgreifen kann, wenn der\n    Houngan oder die Mambo die Macht des Loa anruft. Wenn ein Houngan die Macht eines Loa anrufen will, setzt er eine\n    Aktion ein, um ein Amulett zu benutzen, schleudert einen Knochen als Angriff, reibt einen Katzenzahn zum Schutz und\n    so weiter.\n  </p>\n<p>\n    Voodoopraktiker haben im Vergleich zu den meisten <em>Arkanen Hintergründen</em> eine relativ kleine Auswahl an Mächten,\n    machen dies aber mit zwei mächtigen und vielseitigen Zaubern wett, welche die Loa in ihren Körper einladen, genannt\n    <em>Aspekt der Rada Loa</em> und <em>Zorn der Petro Loa.</em>\n</p>\n<ul>\n<li><strong>Voraussetzungen:</strong> Willenskraft W6+</li>\n<li><strong>Arkane Fertigkeit:</strong> Glaube (Willenskraft)</li>\n<li><strong>Startmächte:</strong> Zwei beliebige aus der folgenden Liste.</li>\n<li><strong>Machtpunkte:</strong> 15</li>\n<li>\n<strong>Verfügbare Mächte:</strong>\n<em>Abwehren, Albträume, Arkaner Schutz, Arkanes entdecken/verbergen, Aspekt der Rada Loa, Aufheben, Aufspüren,\n        Barriere, Betäuben, Blenden, Boden weihen, Chaos, Dunkelsicht, Eigenschaft erhöhen/senken, Empathie, Exorzismus,\n        Fluch, Furcht, Heilung, Illusionäre Schrecken, Kadaversinn, Kriegersegen, Linderung, Marionette, Objekt\n        auslesen, Schutz, Séance, Sprachen sprechen, Tierfreund, Trägheit/Beschleunigung, Verbannen, Verwirrung, Waffe\n        verbessern, Zombie, Zorn der Petro Loa, Zuflucht, Zwiesprache.</em>\n</li>\n<li><strong>Wunder:</strong> Voodoopraktiker können Talente wählen, die <em>Arkaner Hintergrund (Wunder)</em> voraussetzen.</li>\n<li>\n<strong>Gris-Gris:</strong> Voodoopraktiker müssen einen „Beschwörungsbeutel“ bei sich tragen, um ihre Mächte zu\n      aktivieren, was ihnen das Handicap <em>@UUID[Compendium.swade-horror-companion.hindrances.Item.4TTjJ2BbG9gWqoxM]{Materialkomponenten}</em> verleiht.\n    </li>\n</ul>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/SWHC_A18_The_Mambo_Bien_Flores_Unique_Soparie.webp\"/>\n</div>\n<div class=\"graphics\">\n<img alt=\"\" src=\"modules/swade-horror-companion/assets/art/6_Voodooist_Male_Don_Tantiado_Unique_Soparie.webp\"/>\n</div>"
+		},
+		"yPzYhg6HqBXZxrsA": {
+			"name": "Stillzauberer",
+			"description": "<p class=\"requirement\"> Anfänger, Arkaner Hintergrund (beliebig), Okkultismus W8+\n </p>\n<section class=\"description\">\n<p>\n Der Charakter hat gelernt, Zauber zu wirken oder Wunder anzurufen, ohne zu sprechen. Er kann unter Wasser, in\n einem Vakuum, geknebelt, innerhalb der Macht <em>Stille</em> usw. zaubern.\n </p>\n</section>"
+		},
+		"z7rkAwqEpMKBBRpQ": {
+			"name": "Graben",
+			"description": "<section class=\"description\">\n<p>Die Mumie kann sich mit halber Bewegungsweite durch alles außer festen Stein graben.</p>\n</section>"
+		},
+		"zkbmyypuvwGBbx8x": {
+			"name": "Phantom-Unsichtbarkeit",
+			"description": "<section class=\"description\">\n<p>\n Die Spukerscheinung kann unsichtbar werden, während sie ätherisch ist. Sie kann nicht gesehen werden, aber\n wenn jemand den allgemeinen Standort des Geistes kennt, kann er Angriffe gegen ihn mit -4 ausführen. Es können\n keine Mächte auf sie gewirkt werden, es sei denn, der Zauberer kann sie mithilfe von <em>Arkanes entdecken</em>\n oder auf andere Weise sehen.\n </p>\n</section>"
+		}
+	}
+}

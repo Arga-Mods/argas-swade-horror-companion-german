@@ -1,0 +1,855 @@
+{
+  "label": "Fähigkeiten",
+  "mapping": {
+    "description": "system.description",
+    "category": {
+      "path": "system.category",
+      "converter": "horrorCategory"
+    },
+    "grants": {
+      "path": "system.grants",
+      "converter": "horrorGrants"
+    },
+    "actions": {
+      "path": "system.actions.additional",
+      "converter": "horrorActionButtons"
+    },
+    "trait": {
+      "path": "system.actions.trait",
+      "converter": "horrorActionTrait"
+    },
+    "Item.action": {
+      "actions": {
+        "path": "system.actions.additional",
+        "converter": "horrorActionButtons"
+      },
+      "trait": {
+        "path": "system.actions.trait",
+        "converter": "horrorActionTrait"
+      }
+    }
+  },
+  "entries": {
+    "0bUssKhwMiCxcbfL": {
+      "name": "Geist-Telekinese",
+      "description": "<p>Der Geist kann die materielle Welt beeinflussen, ohne sich selbst zu manifestieren: Stühle balancieren, Messer schleudern, etc., so als wäre er real. Dabei bleibt er jedoch in der Regel unsichtbar.</p>"
+    },
+    "1qXfYbrxHdRNWqUm": {
+      "name": "Wolf-Heulen",
+      "description": "<p>Als begrenzte Aktion kann ein Alpha-Wolf eine <em>Einschüchtern</em>-Herausforderung in einer Kegelschablone auslösen. Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten.</p>"
+    },
+    "29KGqiZSu2tq7ysI": {
+      "name": "Kolossspinne-Lähmung",
+      "description": "<p>Jeder, der durch den Biss der Spinne <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe bestehen oder wird <em>Betäubt</em>. Zudem sind sie gelähmt, für 2W6 Runden handlungsunfähig und können nicht einmal mehr sprechen. Einige Spinnen können stattdessen tödliches Gift haben.</p>"
+    },
+    "2hxajuw9isW4uo65": {
+      "name": "Fleischfressende Pflanze-Gift spucken",
+      "description": "<p>Die Pflanze kann ihr Gift bis zu 6″ (12 Meter) weit spucken und dabei <em>Athletik</em> einsetzen, um zu treffen. Charaktere in einem versiegelten Umweltanzug sind immun, aber alle anderen müssen eine Konstitutionsprobe bestehen oder Lähmung durch die Kreatur erleiden (siehe oben). Spucker haben in der Regel eine Bewegungsweite von 1, so dass sie sich anschleichen können, um ihre Opfer zu verzehren, während diese an Ort und Stelle gelähmt wurden.</p>"
+    },
+    "2itbsSNWA0NFyEMQ": {
+      "name": "Harken-Imitieren",
+      "description": "<p>Der Harken kann Geräusche und Stimmen imitieren.</p>"
+    },
+    "2jKWWpWRw1w1hZpZ": {
+      "name": "Vampir-Schwäche (Eintauchen)",
+      "description": "<p>Ein Vampir, der vollständig in fließendes Wasser eingetaucht ist, erleidet jede Runde eine automatische <em>Wunde</em>.</p>"
+    },
+    "2kdVGF4JjQALLL4G": {
+      "name": "Vampir-Kinder der Nacht",
+      "description": "<p>Eine Aktion und eine um -2 erschwerte Verstandsprobe lassen 1W6 Wölfe oder 1W6 Rattenschwärme innerhalb von 1W6+2 Runden eintreffen.</p>"
+    },
+    "2sVJMAwmPct6IJMM": {
+      "name": "Vampir-Regeneration (Schnell)",
+      "description": "<p>Der Vampir regeneriert sich, indem er eine Konstitutionsprobe als begrenzte freie Aktion ablegt. Ein Erfolg heilt eine <em>Wunde</em> oder beseitigt <em>Ausgeschaltet</em>, eine Steigerung heilt zwei <em>Wunden</em>. Der Vampir kann keine <em>Wunden</em> regenerieren, die durch Enthauptung, Weihwasser, Sonnenlicht, Waffe seiner entsprechenden Schwäche oder einen Pflock durch das Herz verursacht wurden.</p>"
+    },
+    "2tp8zZcZVDx07pta": {
+      "name": "Vampir-Schwäche (Salz)",
+      "description": "<p>Salz gilt schon lange als eine Substanz, die bösen Kreaturen schaden kann. Ein Vampir mit dieser Schwäche muss eine um -2 erschwerte Willenskraftprobe bestehen, um eine Salzlinie zu überqueren. Ein Beutel Salz, der über einen Vampir ausgeschüttet wird, verursacht 2W10 Schaden und der Vampir hat eine Chance, Feuer zu fangen.</p>"
+    },
+    "3jD2KCNaQhVccZLD": {
+      "name": "Fleischfressende Pflanze-Wasserwesen",
+      "description": "<p>Bewegungsweite 0. Die Pflanze kann mit der Flut oder auf Flüssen treiben und jeden, der darin gefangen wird, in Gefahr bringen, zu ertrinken.</p>"
+    },
+    "41FSNX3TSqiulRYj": {
+      "name": "Fleischfressende Pflanze-Lockvogel",
+      "description": "<p>Die Pflanze hat eine Schale entwickelt, die einem Baby ähnelt und ein Geräusch wie ein kleines Kind in Not erzeugen kann. Neugierige Ermittler haben eine Chance, eine um -2 erschwerte Wahrnehmungsprobe abzulegen, um die Natur der Täuschung zu erkennen. Andernfalls sind sie, bis sie nahe genug herangekommen sind, um die wahre Natur des Köders zu bestimmen, ebenfalls nahe genug für den Angriff der Pflanze.</p>"
+    },
+    "46uChffKc1PfTUG5": {
+      "name": "Geist-Illusionen",
+      "description": "<p>Der Geist kann nach Belieben geringere Illusionen manifestieren. Mit mehr Aufwand (normalerweise nicht mehr als einmal pro Szene) kann der Geist größere Illusionen erzeugen, beispielsweise seine gesamte Umgebung verändern. Illusionen können keinen Schaden anrichten, aber sie könnten einem Opfer Schaden zufügen, wenn es nicht aufpasst!</p>"
+    },
+    "4j18F42Wf5UvRgpj": {
+      "name": "Kolossameise-Graben (8″)",
+      "description": "<p>Kann sich durch alles außer festem Stein graben; kann unter der Erde nur mit besonderen Mitteln angegriffen werden.</p>"
+    },
+    "4kHUZfmTDd04OIHG": {
+      "name": "Vampir-Schwäche (Sonnenlicht)",
+      "description": "<p>Vampire verbrennen im Sonnenlicht, wenn ein Teil ihrer Haut offen liegt. Sie erleiden jede Runde 2W4 Schaden, bis sie Asche sind. Panzerung schützt normal.</p>"
+    },
+    "4x8nwHCpH0q9dZEk": {
+      "name": "Wahrsager - Die Sicht",
+      "description": "<p>Nachdem alle Aktionskarten ausgeteilt und abgehandelt wurden, kann ein Wahrsager einen Benny ausgeben, um die Aktionskarten aller willigen Verbündeten einzusammeln und sie nach Belieben neu zu verteilen.</p>"
+    },
+    "5nHsmV1EuaCbxn6r": {
+      "name": "Vampir-Nachtsicht",
+      "description": "<p>Ignoriert Abzüge für <em>Düstere</em> und <em>Dunkle Beleuchtung</em>.</p>"
+    },
+    "63B1BZtzeIhx3Bbe": {
+      "name": "Übernatürlicher Serienmörder-Teleportation",
+      "description": "<p>Serienmörder haben die unheimliche Fähigkeit, aus dem Blickfeld zu verschwinden und dann wieder aufzutauchen, wenn man es am wenigsten erwartet. Solange niemand den Mörder ansieht (und er nicht <em>Angeschlagen</em>, <em>Betäubt</em>, <em>Festgehalten</em> oder <em>Gebunden</em> ist), kann er verschwinden und wieder auftauchen, wenn es dramatisch angebracht ist. Dies ist eine begrenzte freie Aktion für den Serienmörder.</p>"
+    },
+    "68KtBv6wA7a98EQX": {
+      "name": "Schwäche (Feuer)",
+      "description": "Flickwerke erleiden +4 Schaden durch Feuer und feuerbasierte Angriffe (aber keine Hitze, nur offene Flammen)."
+    },
+    "6xW6PIAxqVcgz6cS": {
+      "name": "Super-Zombie-Infektion",
+      "description": "<p>Jeder, der durch einen Bissangriff <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe ablegen. Bei einem Fehlschlag wird er von einer @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04disease0000000]{tödlichen Krankheit} infiziert, die einmal am Tag Konstitutionsproben erzwingt und ansonsten jeweils zu einer weiteren <em>Wunde</em> führt. Wenn das Opfer <em>Ausgeschaltet</em> wird, kehrt es 1W10 Minuten später als Zombie zurück.</p>"
+    },
+    "8UdWadaWQcibZJ9K": {
+      "name": "Vampir-Schwäche (Korn, Samen oder Netze)",
+      "description": "<p>Bestimmte Vampire leiden an einer Zwangsstörung. Wenn sie in die Nähe von 5″ (10 Meter) auf den Boden gestreutem Getreide oder Saatgut oder eines (ausgelegten oder hängenden) Netzes kommen, müssen sie eine um -2 erschwerte Willenskraftprobe bestehen oder sind gezwungen, die Körner, Saat oder Knoten im Netz zu zählen. Behandle den Vampir als <em>Betäubt</em>; wenn er sich erholt, ist seine Aufgabe erledigt.</p>"
+    },
+    "AOlCI50FzacVuAvw": {
+      "name": "Spukporträt-Skidoo",
+      "description": "<p>Einige Spukgemälde können den Betrachter auch ins Innere ziehen! Wenn der Geist es will, muss jedes Wesen, das sich der Malerei nähert und sie auch nur einen Moment lang anstarrt, eine um -4 erschwerte Willenskraftprobe bestehen oder wird in die Welt hineingezogen, die sie darstellt. Dies dauert so lange, bis die Helden (der Zuschauer kann absichtlich scheitern, wenn er einem Begleiter folgen möchte) das Gemälde in seiner eigenen Albtraumwelt besiegen. Sein Profil hängt dort von der Form ab, die es annimmt, ist aber normalerweise etwas unglaublich Mächtiges, wie ein Drache oder ein Dämon.</p>"
+    },
+    "B36derto4XNk9j4S": {
+      "name": "Spukporträt-Manifestieren",
+      "description": "<p>Einige sehr eindrucksvolle Gemälde können ihre Motive für eine gewisse Zeit in die physische Welt befördern, normalerweise nicht länger als eine Stunde pro Tag. Alle darin enthaltenen Elemente können erscheinen ... und zwar mit den Werten des Motives, das die Malerei darstellt, aber die Kreaturen sind immer Statisten. Wenn sie erscheinen, verschwinden sie aus dem Gemälde, und wenn sie „getötet“ werden, kehrt ihr Bild zurück.</p>"
+    },
+    "BIAjlPQOqey4cTi0": {
+      "name": "Xenoform-Königin-Explodieren",
+      "description": "<p>Diese widerlichen Kreaturen sind in der Regel mit einer Art Sprengstoff gefüllt. Wenn sie <em>Ausgeschaltet</em> werden, explodieren sie für 3W10 Schaden in einer GFS. Das kann eine Kettenreaktion auslösen, wenn andere explosive Xenoformen in die Explosion geraten.</p>"
+    },
+    "BVjSWLru7FxhbbuU": {
+      "name": "Übernatürlicher Serienmörder-Zerfleischen",
+      "description": "<p>Serienmörder mit gezackten Klingen oder anderen seltsamen Waffen können zerfleischenden Schaden verursachen.</p>"
+    },
+    "DWhsPosny20tL5Bp": {
+      "name": "Werwolf-Verschlingen",
+      "description": "<p>Sehr große Werhaie haben die Fähigkeit Verschlingen.</p>"
+    },
+    "DhMrNB1xz7oYlLDt": {
+      "name": "Super-Zombie-Wärmesicht",
+      "description": "<p>Mit Technologie erschaffene Zombies verfügen möglicherweise über Wärmesicht, ebenso wie Untote, die aus den Leichen bestimmter Halbmenschen geformt wurden. Halbiere Beleuchtungsabzüge bei Angriffen auf warme Ziele.</p>"
+    },
+    "EEfKSPzMlHWXx4rt": {
+      "name": "Werwolf-Schwäche (Eisenhut)",
+      "description": "<p>Die als Eisenhut bekannte Blume wirkt wie ein Schutzzauber gegen Werwölfe.</p>"
+    },
+    "EszdVR6yzTtND89d": {
+      "name": "Alterslos",
+      "description": "Flickwerke altern nicht."
+    },
+    "EwzjKYyWzSWAzGfX": {
+      "name": "Xenoform-Königin-Säureblut",
+      "description": "<p>Wenn die Kreatur <em>Wunden</em> erleidet, versprüht sie tödliche Säure. Ziele innerhalb einer KFS sind betroffen, wenn der Schaden eine <em>Wunde</em> verursacht hat, oder eine MFS, wenn sie zwei oder mehr <em>Wunden</em> erlitten hat. Alle Ziele innerhalb der Flächenschablone müssen <em>Wegspringen</em> oder erleiden 3W6 Schaden, PB 4. Betroffene Ziele erleiden anhaltenden Schaden: 3W4 PB 4 zu Beginn ihres nächsten Zuges. Andere Xenoformen sind immun gegen diesen Schaden.</p>"
+    },
+    "G6OuWKWicHC4o8Qz": {
+      "name": "Vampir-Schwäche (Erde)",
+      "description": "<p>Wenn der Vampir tagsüber ruht, muss er auf der Erde seiner Heimat oder seines ursprünglichen Grabes liegen. An jedem Tag ohne diese Erde muss er eine Konstitutionsprobe bestehen oder erleidet eine Stufe <em>Erschöpfung</em>, die nur durch Ausruhen auf dem entsprechenden Boden wieder ausgeglichen werden kann. Ein <em>Ausgeschalteter</em> Vampir wird zu einem unbeweglichen Leichnam, bis er nach Hause zurückkehrt oder ein Lakai die richtige Erde über seinen Körper streut.</p>"
+    },
+    "GbNnNJH2XzizTVfP": {
+      "name": "Vampir-Schwäche (Fließendes Wasser)",
+      "description": "<p>Manche Vampire können fließendes Wasser wie Bäche oder Flüsse nicht ohne Schwierigkeiten überqueren. Stehendes oder unreines Wasser (einschließlich Salzwasser) hat keine Wirkung. Um über das Wasser zu gelangen, muss der Vampir jedes Mal, wenn er einen Bach, Fluss oder Kanal betritt oder überquert, eine um -2 erschwerte Willenskraftprobe bestehen; bei kleinen Wasserflächen wie etwa einem Wasserschlauch gibt es keinen Abzug. Ein Fehlschlag bedeutet, dass er es in dieser Szene nicht überqueren kann, und ein <em>Kritischer Fehlschlag</em> verursacht auch eine <em>Wunde</em>. Bei einem Erfolg kann er den Bereich in seinem nächsten Zug passieren, und bei einer Steigerung kann er ihn ohne Pause überqueren.</p>"
+    },
+    "HBlHKzvYkfiav5Dg": {
+      "name": "Vampir-Schwäche (Glocken)",
+      "description": "<p>Manche Vampire werden beim Läuten von Glocken <em>Abgelenkt</em>, vielleicht weil es sie an Kirchenglocken erinnert. Berühmte oder besonders heilige Glocken können Vampire <em>Ablenken</em> und <em>Verwundbar</em> machen.</p>"
+    },
+    "HTAw0OoEULFHGMu1": {
+      "name": "Goblin-Rudeltaktiken",
+      "description": "<p>Für eine weitaus brutalere, koordinierte Gruppe von Goblins kannst du ihren Überzahlbonus zu ihren <em>Kämpfen</em>-Schadenswürfen hinzufügen.</p>"
+    },
+    "IQ7B1tSsVmzQOGMe": {
+      "name": "Kolossameise-Lähmung",
+      "description": "<p>Wer durch den Biss der Ameise Angeschlagen wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe bestehen oder wird <em>Betäubt</em>. Sie sind außerdem gelähmt und für 2W6 Runden zu keiner Handlung fähig, inklusive Sprechen.</p>"
+    },
+    "ITZ03HWOzGsV5rq2": {
+      "name": "Werwolf-Schwäche (Arkan)",
+      "description": "<p>Lykanthropen können magischen Schaden nicht regenerieren.</p>"
+    },
+    "Ibw1fmZxbuvZtvzG": {
+      "name": "Übernatürlicher Serienmörder-Nachtsicht",
+      "description": "<p>Ignoriert Abzüge für <em>Düstere</em> und <em>Dunkle Beleuchtung</em>.</p>"
+    },
+    "IkcC2gJr2CUSjEYp": {
+      "name": "Vampir-Erschaffer",
+      "description": "<p>Jeder, der von einem Vampir erschlagen wird, erhebt sich mit einer Wahrscheinlichkeit von 50% innerhalb von 1W4 Tagen als Vampir. Beachte, dass dadurch sehr schnell Horden von Vampiren entstehen!</p>"
+    },
+    "J8CTxXsOQQQXxFhD": {
+      "name": "Fledermausschwarm-Echoortung",
+      "description": "<p>Fledermäuse oder Schwärme ähnlicher Kreaturen erleiden keine Abzüge für Beleuchtung, selbst in Vollständiger Finsternis.</p>"
+    },
+    "JEHjAd6xkbjoClu0": {
+      "name": "Kolossameise-Zombies",
+      "description": "<p>Ein spezielles Pheromon kapert das Nervensystem von Zielen, die durch Ameisengift getötet wurden. Der Leichnam führt eine programmierte Aufgabe weiter aus, obwohl er tot ist. Ameisenkrieger erhalten dadurch die Spezialfähigkeit <em>Untot</em>. Bei einem Menschen wird das Ziel zu einem Zombie.</p>"
+    },
+    "JmiwXPhSDeGgZTyT": {
+      "name": "Vampir-Schwäche (Magie)",
+      "description": "<p>Je nach Setting kann Magie +4 Schaden verursachen oder die einzige Möglichkeit sein, dem Vampir Schaden zuzufügen.</p>"
+    },
+    "KHgvaq2MkVJzz9Jj": {
+      "name": "Vampir-Schatten",
+      "description": "<p>Manche Vampire haben die Fähigkeit, ihre Form so zu verändern, dass sie nur zwei Dimensionen hat (wie ein Schatten). Das Verändern der Form erfordert eine Aktion und eine um -2 erschwerte Verstandsprobe. Behandle den Vampir in Schattenform als <em>Ätherisch</em>.</p>"
+    },
+    "Ke46jfRbBt8rbVN8": {
+      "name": "Fleischfressende Pflanze-Klebriger Körper",
+      "description": "<p>Ein Angreifer, der die Pflanze mit einer Nahkampfwaffe trifft, stellt fest, dass seine Waffe an ihr kleben bleibt. Bei seiner nächsten Aktion muss ihm eine um -2 erschwerte Stärkeprobe gelingen, um sie zu befreien. Wenn er Erfolg hat, befreit er die Waffe, aber es dauert die ganze Runde. Bei einer Steigerung befreit er die Waffe und kann in dieser Runde noch andere Aktionen durchführen. Ein Charakter, der die Pflanze berührt, wird stattdessen <em>Gebunden</em>.</p>"
+    },
+    "Kjhpzd5332D0NeK3": {
+      "name": "Teile",
+      "description": "Dein Körper wurde aus den stärksten Teilen zusammengesetzt. Erhöhe sowohl <em>Stärke</em> als auch <em>Konstitution</em> um zwei Würfeltypen. Verlorene Teile können mit Nadel und Faden, 10 Minuten Arbeit und einer um -4 erschwerten Heilenprobe (oder <em>Verrückte Wissenschaft</em> ohne Abzug) wieder angefügt werden.",
+      "effects": {
+        "hRr7L81ZIudmcvZ6": {
+          "name": "Teile"
+        }
+      }
+    },
+    "Ko6DpAj1qVulAw9H": {
+      "name": "Verschlingen",
+      "description": "<h3>Verschlingen</h3>\n<section class=\"description\">\n<p>\n      Bei einem erfolgreichen Bissangriff muss das Opfer erfolgreich <em>Wegspringen</em> oder wird ganz verschlungen. Am Ende der nachfolgenden Züge der Kreatur muss jeder, der verschlungen wurde, eine um -2 erschwerte Konstitutionsprobe ablegen oder erleidet durch die zerquetschende Speiseröhre und die saure Galle eine <em>Wunde</em>. Dies wird so lange fortgesetzt, bis sie befreit sind oder sterben.\n    </p>\n<p>\n      Wenn die Kreatur von innen <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet (wobei ihre Panzerung ignoriert wird!), erhält jeder im Inneren eine sofortige Athletikprobe, um zu entkommen. Wenn das Monster von außen <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, erleidet der Fluchtversuch -2.\n    </p>\n<p>\n      Angemessene Herausforderungen (SL-Entscheidung, wie z.B. Pfeffer in der Nase, extreme Übelkeit durch einen Zaubereffekt oder Gift, etc.) können die Kreatur dazu bringen, zu husten, zu niesen oder sich zu erbrechen. Dadurch erhalten alle im Inneren eine Athletikprobe, um zu entkommen.\n    </p>\n</section>"
+    },
+    "L3tRt2AROFcyfk2P": {
+      "name": "Fledermausschwarm-Infektion",
+      "description": "<p>Wer von einem krankheitsübertragenden Schwarm <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe bestehen oder zieht sich eine @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04disease0000000]{Schwächende Krankheit} zu.</p>"
+    },
+    "LLPoSUYJeqGjIxkF": {
+      "name": "Geist-Vergeltung",
+      "description": "<p>Wenn sich der Geist dem Versuch widersetzt, ihn zu verbannen (einschließlich jeder Runde eines Exorzismus), erleidet der Wirker eine Stufe <em>Erschöpfung</em>, die zum Tod führen kann!</p>"
+    },
+    "MSJSULTWPfbAOqoo": {
+      "name": "Doppelgänger-Schneller Wechsel",
+      "description": "<p>Die Fähigkeit des Doppelgängers, ein Opfer nachzuahmen, ist magisch oder übernatürlich. Es geschieht sofort, nachdem er seine Beute berührt hat, und kopiert auch Ausrüstung und Gegenstände. Wenn das Opfer über magische Gegenstände verfügt, sind die Versionen des Doppelgängers stattdessen gewöhnliche Varianten.</p>"
+    },
+    "NHLeGrPZRwSwFwdI": {
+      "name": "Vampir-Gestaltwandeln",
+      "description": "<p>Als Aktion kann sich ein Vampir in einen Wolf oder eine Fledermaus verwandeln, indem er eine Verstandsprobe mit -2 ablegt. Um wieder seine normale Gestalt anzunehmen, ist ebenfalls eine Verstandsprobe nötig. In manchen Kulturen kann ein Vampir auch die Gestalt einer Katze, eines Hundes, einer Ratte, eines Insekts, eines Flohs, einer Maus oder einer Heuschrecke annehmen.</p>"
+    },
+    "NtaBVj0UIljnpY00": {
+      "name": "Sasquatch-Mystische Kräfte",
+      "description": "<p>Einige Sasquatch haben Mystische Kräfte und die folgenden Mächte: <em>Eigenschaft erhöhen</em> (nur selbst), <em>Empathie</em>, <em>Furcht</em>, <em>Schutz vor Naturgewalten</em>, <em>Tierfreund</em>, <em>Verwirrung</em> sowie 15 Machtpunkte.</p>"
+    },
+    "OMKU71BGaGMmuEDH": {
+      "name": "Vampir-Schwäche (Weihwasser)",
+      "description": "<p>In manchen Settings ist Weihwasser für Vampire viel gefährlicher. Wenn sie erfolgreich damit herausgefordert werden, erleiden sie 2W4 Schaden (2W6 mit Steigerung). Ein Vampir, der in Weihwasser eingetaucht oder gezwungen wird, es zu trinken, erleidet pro Runde (oder pro Becher) 2W4 Schaden.</p>"
+    },
+    "POxpKF5pd1ED54Nc": {
+      "name": "Gebrüll",
+      "description": "<h3>Gebrüll</h3>\n<p>\n Der Geist stößt ein unheimliches Heulen oder den Schrei einer Todesfee aus, der alle, die ihn hören, bis ins Mark erschüttert. Als begrenzte Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen. Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten.\n </p>"
+    },
+    "Q2F1UZ83SEzwf8Vi": {
+      "name": "Super-Zombie-Gas",
+      "description": "<p>„Gaszombies“ sind entweder Opfer von Industrieunfällen, Gasangriffen oder werden absichtlich mit schädlichen Dämpfen gefüllt. Wenn die Kreatur eine <em>Wunde</em> erleidet, setzt sie eine Wolke aus giftigem Gas in einer MFS frei. Jeder in der Wolke muss eine um -2 erschwerte Konstitutionsprobe bestehen oder erleidet eine <em>Wunde</em>.</p>"
+    },
+    "Q4mTO3KMeZe1VIZA": {
+      "name": "Vampir-Schwäche (Der Hunger)",
+      "description": "<p>Dies ist keine Schwäche gegenüber Blut an sich, sondern eine Methode, einen Vampir hinzuhalten. Wenn ein halber Liter Blut über einen Vampir geschüttet wird (eine erfolgreiche Athletikprobe, vor der er <em>Wegspringen</em> kann), muss er eine Willenskraftprobe bestehen oder wird <em>Betäubt</em>, während er stehen bleibt, um das Blut aufzulecken!</p>"
+    },
+    "Qhww68a4fZVdytzP": {
+      "name": "Wahrer Wendigo-Wetterkontrolle",
+      "description": "<p>Ein Wendigo kann sich 10 Minuten lang konzentrieren, um einen Schneesturm in einem Radius von 3 km herbeizurufen. Ein Wendigo aus der Wüste beschwört stattdessen einen Sandsturm, mit demselben Beleuchtungsabzug, aber extremer Hitze.</p>"
+    },
+    "Qs52VA67xWjsf4F9": {
+      "name": "Super-Zombie-Größe -1",
+      "description": "<p>Aus Kindern oder kleineren Kreaturen geformte Zombies sind etwa 1,20 m groß. Reduziere die Robustheit um 1.</p>"
+    },
+    "RC26v8qXjutUKSsf": {
+      "name": "Werwolf-Regeneration (Schnell)",
+      "description": "<p>Der Werwolf kann eine Konstitutionsprobe als begrenzte freie Aktion ablegen, um zu regenerieren. Ein Erfolg heilt eine <em>Wunde</em> oder beseitigt <em>Ausgeschaltet</em>, eine Steigerung heilt zwei <em>Wunden</em>. Lykanthropen können durch Silber verursachte <em>Wunden</em> nicht regenerieren.</p>"
+    },
+    "StR2qLdW47iR3OKs": {
+      "name": "Rokurokubi-Reichweite 4",
+      "description": "<p>Einige Arten von Rokurokubi haben lange, dehnbare Hälse anstelle von abnehmbaren Köpfen. Diese Sorte bleibt furchterregend, wird aber im Allgemeinen als harmloser angesehen.</p>"
+    },
+    "TB87X7UuCdvp01Oa": {
+      "name": "Übernatürlicher Serienmörder-Traummörder",
+      "description": "<p>Wie in den <em>Nightmare on Elm Street</em>-Filmen verfügt der Serienmörder über die einzigartige Fähigkeit, schlafende Opfer in seine Albträume hineinzuziehen, sogar als Gruppe. Behandle die Traumwelt genauso wie die reale Welt, allerdings mit den möglicherweise bizarren Regeln, die gelten (in einer albtraumhaften Raumstation herrscht also möglicherweise keine Schwerkraft). Der Mörder ist im Traumreich wahrscheinlich viel mächtiger als in der realen Welt und verfügt möglicherweise über die Fähigkeit, sich zu teleportieren, Kreaturen und andere Bedrohungen zu erschaffen, usw. Wie die Einzelheiten auch aussehen mögen, der Mörder muss den Willen des Opfers immer noch durch Drohungen „angreifen“ und kann es nie einfach töten.</p>"
+    },
+    "TU9hOM0X1r1ocFN1": {
+      "name": "Vampir-Nebel",
+      "description": "<p>Manche Vampire haben die Fähigkeit, sich in Nebel oder sogar Blutnebel zu verwandeln. Dies erfordert eine Aktion und eine um -2 erschwerte Verstandsprobe.</p>"
+    },
+    "UPLNhUZ3sD96XS0x": {
+      "name": "Super-Zombie-Sporen",
+      "description": "<p>Eine Wolke unsichtbarer Sporen umgibt einen Sporen-Zombie. In jeder Runde, in der jemand angrenzend zu einem Sporen-Zombie steht, muss das Ziel eine Konstitutionsprobe bestehen (+2, wenn es Nase und Mund bedeckt) oder erleidet eine Stufe <em>Erschöpfung</em>. Wenn das Opfer <em>Ausgeschaltet</em> wird, kehrt es 1W4 Stunden später als Sporen-Zombie zurück.</p>"
+    },
+    "UhJtswX83yZznDeE": {
+      "name": "Mutant-Blutsaugen",
+      "description": "<p><em>Festgehaltene</em> Gegner müssen beim Ringen und zu Beginn des Zuges der Kreatur eine Konstitutionsprobe ablegen, solange sie <em>Gebunden</em> oder <em>Festgehalten</em> sind. Ein Fehlschlag führt zu <em>Erschöpfung</em>, die zum Tod führen kann.</p>"
+    },
+    "VukXPdHBKLVLbxUM": {
+      "name": "Geist-Lebenskraftentzug",
+      "description": "<p>Bei einer erfolgreichen Berührung oder einem erfolgreichen Angriff muss das Opfer eine Konstitutionsprobe bestehen oder verliert einen Würfeltyp in <em>Stärke</em> oder <em>Konstitution</em> (je nachdem, welches Attribut höher ist, oder nach Wahl des Geistes bei Gleichstand). Wenn die <em>Konstitution</em> durch den Angriff unter W4 sinkt, muss das Opfer am Ende seines nächsten Zuges eine Konstitutionsprobe bestehen oder stirbt. Wenn das Opfer nicht getötet wird, erhält es alle 24 Stunden einen Würfeltyp zurück.</p>"
+    },
+    "W84Mj4UQhQrT2J70": {
+      "name": "Vampir-Schwäche (Nur auf Einladung)",
+      "description": "<p>Vampire können eine private Behausung nur auf Einladung betreten. Sie können öffentliche Bereiche betreten, wie sie wollen.</p>"
+    },
+    "WaB9mqVWU6Q3Yn9y": {
+      "name": "Fledermausschwarm-Zerfleischen",
+      "description": "<p>Die Bisse des Schwarms sind besonders bösartig oder können sogar blutgerinnungshemmende Stoffe enthalten. Sie verursachen zerfleischenden Schaden.</p>"
+    },
+    "Wb8pPIwUKIWfLaMc": {
+      "name": "Unaufhaltsam",
+      "description": "<h3>Unaufhaltsam</h3>\n<section class=\"description\">\n<p>\n      Die Kreatur verfügt über einen starken Willen, magischen Schutz oder einen massigen Körper. Sie erleidet maximal eine <em>Wunde</em> pro Angriff, unabhängig davon, wie viele <em>Wunden</em> er normalerweise verursachen würde (nachdem auf <em>Schaden wegstecken</em> gewürfelt wurde).\n    </p>\n<p>\n      Ein Angreifer, der einen Joker als Aktionskarte gezogen hat, kann diese Regel ignorieren. Manche magischen Gegenstände oder Schwächen einer Kreatur umgehen auch ihre Fähigkeit <em>Unaufhaltsam</em>, wie in der Beschreibung angegeben.\n    </p>\n</section>"
+    },
+    "XDciKwtEA0g8lTNX": {
+      "name": "Wolf-Bellen",
+      "description": "<p>Wenn das Rudel keine anderen Aktionen ausführt, einschließlich Bewegung, kann es heulen, bellen und kläffen, um seine Feinde zu erschrecken. Alle Feinde im Umkreis von 12″ (24 Meter) müssen eine Furchtprobe ablegen, die bei vier bis neun Wölfen um -2 erschwert ist, bei zehn oder mehr Wölfen um -4.</p>"
+    },
+    "XVwmqIvmnYvelNoN": {
+      "name": "Kolossameise-Untot",
+      "description": "<p>+2 Robustheit, +2 auf Erholungsproben gegen <em>Angeschlagen</em>; kein zusätzlicher Schaden durch Angriffe auf <em>Angesagte Ziele</em>; ignoriert 1 Punkt Wundabzüge; atmet nicht; immun gegen Gifte und Krankheiten.</p>"
+    },
+    "Y7uhwGcADzwBuZZ2": {
+      "name": "Vampir-Wiederauferstehung",
+      "description": "<p>Ein Vampir mit dieser Fähigkeit kann von den Toten zurückgebracht werden. Ein halber Liter Blut, der über die Asche gegossen wird (normalerweise von einem treuen Diener), erweckt den Vampir in 1W6 Runden wieder zum Leben.</p>"
+    },
+    "YPuJCIsfDsptQ0R1": {
+      "name": "Wahrer Wendigo-Infektion",
+      "description": "<p>Jeder, der durch einen Biss- oder Klauenangriff <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe ablegen. Bei einem Fehlschlag wird er von einer @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04disease0000000]{tödlichen Krankheit} infiziert, die einmal am Tag Konstitutionsproben erzwingt und ansonsten jeweils zu einer weiteren <em>Wunde</em> führt. Wenn das Opfer <em>Ausgeschaltet</em> wird, erwacht es 1W6 Stunden später als Niederer Wendigo.</p>"
+    },
+    "YZBSKpNLTOBukX2u": {
+      "name": "Wassermonster-Plesiosaurier/Elasmosaurier",
+      "description": "<p>Langer Hals (Stä+W6, Reichweite 3).</p>"
+    },
+    "ZkjrlMcdtCB5MkM0": {
+      "name": "Kolossspinne-Graben (8″)",
+      "description": "<p>Kann sich durch alles außer festem Stein graben; kann unter der Erde nur mit besonderen Mitteln angegriffen werden.</p>"
+    },
+    "ZqNMo4YWpVCz2no3": {
+      "name": "Geist-Materialisieren",
+      "description": "<p>Der Geist kann als begrenzte freie Aktion sichtbar (oder sogar körperlich) werden. Er kann sich so manifestieren, wie er im Geisterreich erscheint, wie zu seinem Tod oder wie zu einem beliebigen Zeitpunkt seines Lebens.</p>"
+    },
+    "aDyiam2unBCyXovJ": {
+      "name": "Fledermausschwarm-Wasserwesen",
+      "description": "<p>Bewegungsweite 6 für die meisten Fische oder andere schwimmende Kreaturen.</p>"
+    },
+    "altInb5M0mygJ8mn": {
+      "name": "Mutant-Panzerung +4",
+      "description": "<p>Eine harte Schale oder ein Panzer. Ein <em>Angesagtes Ziel</em> mit -2 kann diese Panzerung umgehen.</p>"
+    },
+    "amBjnRcnXOmFX9mQ": {
+      "name": "Rokurokubi-Zaubern",
+      "description": "<p>Die gefährlichsten Rokurokubi kennen sich mit übler Magie aus. Sie erhalten das Talent <em>Arkaner Hintergrund (Magie)</em>, <em>Zaubern</em> W10 sowie die Mächte <em>Gedankenleere</em>, <em>Illusion</em>, <em>Marionette</em>, <em>Schlummer</em>, <em>Verkleiden</em>, <em>Verwirrung</em> und 25 Machtpunkte.</p>"
+    },
+    "angel00001350000": {
+      "name": "Alterslos",
+      "description": "Engel altern nicht nach sterblichen Maßstäben."
+    },
+    "angel00001350001": {
+      "name": "Verschönern",
+      "description": "Engel können als begrenzte freie Aktion etwas Schönes erschaffen. Sie könnten mit einer Geste die Kleidung eines Verbündeten reinigen, ein Kleinkind gurren lassen, ein bei einem Kampf verschobenes Gemälde gerade rücken, kleinere Schnitte und Prellungen heilen, dafür sorgen, dass die Blumen in einem Blumentopf üppig und farbenfroh wachsen, und so weiter."
+    },
+    "angel00001350002": {
+      "name": "Göttliche Macht",
+      "description": "Erhöhe die <em>Stärke</em> und <em>Konstitution</em> des Engels um zwei Würfeltypen.",
+      "effects": {
+        "I6yYdIsyUtLmhaNa": {
+          "name": "Göttliche Macht"
+        }
+      }
+    },
+    "angel00001350003": {
+      "name": "Glaube",
+      "description": "Erhöhe den <em>Glauben</em> des Engels um einen Würfeltyp.",
+      "effects": {
+        "SOLfaxokkv3idYBD": {
+          "name": "Glaube (Engel)"
+        }
+      }
+    },
+    "angel00001350004": {
+      "name": "Fliegen",
+      "description": "Engel können als begrenzte Aktion große, gefiederte Flügel materialisieren oder ausbreiten. Dies verleiht ihnen <em>Fliegen</em> mit Bewegungsweite 12. Das Einziehen der Flügel ist ebenfalls eine begrenzte Aktion.",
+      "effects": {
+        "I6yYdIsyUtLmhaNa": {
+          "name": "Fliegen (Engel)"
+        }
+      }
+    },
+    "angel00001350005": {
+      "name": "Immunität gegen Krankheiten und Gifte",
+      "description": "Engel ignorieren Krankheiten der Sterblichen."
+    },
+    "angel00001350006": {
+      "name": "Diener des Himmels",
+      "description": "Engel müssen ihrer Gottheit gehorchen und haben das Handicap <em>Schwur (schwer)</em>."
+    },
+    "b4W2kdU7PhyXuU4a": {
+      "name": "Vampir-Unverwundbarkeit",
+      "description": "<p>Vampire können immun gegen Schaden sein, außer aus einer einzigen Quelle wie Feuer, Silber oder Holz. Sie können durch andere Angriffe <em>Angeschlagen</em> werden, erleiden aber nie eine <em>Wunde</em>.</p>"
+    },
+    "bNaBPTR7x6yFmugG": {
+      "name": "Kolossameise-Gift sprühen",
+      "description": "<p>Als Aktion kann die Ameise einen Giftstrahl in einer Kegelschablone erbrechen. Sie würfelt auf <em>Athletik</em>, um zu treffen, und das Ziel erleidet die Auswirkungen der Spezialfähigkeit Gift der Kreatur. <em>Wegspringen</em> kann den Angriff vermeiden.</p>"
+    },
+    "cRHEbHZp6BYcl1Gy": {
+      "name": "Vampir-Schwäche (Pflock durchs Herz)",
+      "description": "<p>Ein Vampir, der durch eine hölzerne Waffe einen Angriff mit <em>Angesagtem Ziel</em> ins Herz (-4) erleidet, muss eine Konstitutionsprobe gegen den Schaden ablegen. Bei Erfolg erleidet er den normalen Schaden. Misslingt der Wurf, zerfällt er zu Staub.</p>"
+    },
+    "dbyszDkgS7VapWnE": {
+      "name": "Vampir-Fliegen",
+      "description": "<p>Fliegende Vampire können fledermausartige Flügel ausbilden oder ohne sichtbaren Antrieb mit Bewegungsweite 10 fliegen.</p>"
+    },
+    "demon00000120000": {
+      "name": "Alterslos",
+      "description": "Dämonen altern nicht."
+    },
+    "demon00000120001": {
+      "name": "Entziehen",
+      "description": "Dämonen können kleine, verheerende Auswirkungen hinterlassen, um ihre Anwesenheit zu kennzeichnen. Blumen verwelken, Pflanzen kräuseln sich, Babys weinen, Milch verdirbt, Lebensmittel verrotten, Insekten versammeln sich oder sterben, die Raumbeleuchtung flackert oder wird grell und unvorteilhaft und so weiter. Der Effekt ist auf einige wenige Ziele beschränkt und sollte selten tatsächliche Auswirkungen auf das Spiel haben."
+    },
+    "demon00000120002": {
+      "name": "Dunkelsicht",
+      "description": "Der Dämon kann in der Dunkelheit bis zu 10″ (20 Meter) sehen und ignoriert dabei alle Beleuchtungsabzüge und bis zu 2 Punkte Abzüge durch Unsichtbarkeit oder ähnliche Mächte."
+    },
+    "demon00000120003": {
+      "name": "Pakt-Unterhändler",
+      "description": "<p> Dämonen dieses Machtniveaus können keine Pakte über Ruhm, Reichtum oder ein langes Leben abschließen, wie es höheren Dämonen möglich ist. Aber sie können im Austausch für einen Gefallen oder ein angerichtetes Unheil anderen Vorteile gewähren. </p> <p> Der Dämon erlangt die Fähigkeit, einen (und nur einen) Pakt mit einer sterblichen Seele zu schließen, der mit Blut unterzeichnet wird. Alterslose Charaktere können einem Pakt nicht zustimmen, da ihre Seelen bereits vergeben sind. </p> <p> Ein Pakt kann geringfügig sein (er bringt Mittel in Höhe des anfänglichen Wohlstands, eine permanente Steigerung einer Fertigkeit unterhalb des verknüpften Attributs, einen Punkt Entschlossenheit) oder stark (er verleiht ein Talent, eine permanente Steigerung eines Attributs, eine permanente Steigerung einer Fertigkeit in Höhe des verknüpften Attributs oder darüber). </p> <p> Pakte verursachen ein thematisch angemessenes leichtes Handicap für einen geringeren Pakt und ein schweres Handicap für einen starken Pakt. Aber das ist nicht der einzige Preis. Der wahre Preis ist ein Gefallen, den der Dämon zum Zeitpunkt der Unterzeichnung oder (noch gefährlicher) später festlegen kann, wenn der Klient zustimmt. Wenn der Gefallen verweigert wird, geht der Vorteil des Paktes verloren, aber das Handicap bleibt bestehen. Ein Dämon kann immer nur einen offenen Pakt haben, also muss der Gefallen erledigt oder der Klient gestorben sein, bevor ein neuer Pakt geschlossen werden kann. </p>"
+    },
+    "demon00000120004": {
+      "name": "Atmet nicht",
+      "description": "Dämonen benötigen keinen Sauerstoff."
+    },
+    "demon00000120005": {
+      "name": "Widerstand gegen Naturgewalten (Kälte, Elektrizität, Hitze)",
+      "description": "Dämonen erhalten einen Bonus von +4 beim Widerstand gegen negative Umgebungseffekte durch Kälte, Elektrizität und hitzebasierte Effekte. Schaden aus entsprechenden Quellen wird ebenfalls um 4 verringert.",
+      "effects": {
+        "I6yYdIsyUtLnIaNa": {
+          "name": "Widerstand gegen Naturgewalten"
+        }
+      }
+    },
+    "demon00000120006": {
+      "name": "Immunität gegen Krankheiten und Gifte",
+      "description": "Dämonen ignorieren Krankheiten der Sterblichen."
+    },
+    "demon00000120007": {
+      "name": "Höllische Ausdauer",
+      "description": "<p>Erhöhe die <em>Konstitution</em> des Dämons um einen Würfeltyp.</p>",
+      "effects": {
+        "p432x3j6wqC4jMDC": {
+          "name": "Höllische Ausdauer"
+        }
+      }
+    },
+    "demon00000120008": {
+      "name": "Beherzt",
+      "description": "<p>Erhöhe die <em>Willenskraft</em> des Dämons um einen Würfeltyp.</p><p><em>HINWEIS: In der deutschen Druckversion (2025) des Horror-Kompendiums wurde aus „Spirited“ die Fähigkeit „Mutig“. Im deutschen Grundregelwerk wurde die Fähigkeit „Spirited“ jedoch mit „Beherzt“ übersetzt und „Mutig“ („Brave“) hat eine andere Beschreibung. Um eine Namenskollision in Foundry zu vermeiden, heißt die vorliegende Fähigkeit „Beherzt“ (wie im GRW) und nicht „Mutig“ (wie im Horror-Kompendium).</em></p>",
+      "effects": {
+        "WOebg1GVHnZHyHqu": {
+          "name": "Beherzt"
+        }
+      }
+    },
+    "demon00000120009": {
+      "name": "Schwäche (Kaltes Eisen)",
+      "description": "<p>Dämonen erleiden +4 Schaden durch Waffen aus kaltem Eisen.</p>"
+    },
+    "dnXfQP0nMxfEU2yV": {
+      "name": "Fledermausschwarm-Biss",
+      "description": "<p>Einige Kreaturen, wie z.B. Piranhas, haben bissige Zähne und verursachen 2W6 oder mehr Schaden.</p>"
+    },
+    "eCDlwCnvqMGNOJZy": {
+      "name": "Super-Zombie-Explodieren",
+      "description": "<p>Diese widerlichen Kreaturen sind in der Regel mit einer Art Sprengstoff gefüllt. Wenn sie <em>Ausgeschaltet</em> werden, explodieren sie für 3W10 Schaden in einer GFS. Das kann eine Kettenreaktion auslösen, wenn andere explosive Zombies in die Explosion geraten.</p>"
+    },
+    "edw9YSEAwtV2riEt": {
+      "name": "Wahrer Wendigo-Zerfleischen",
+      "description": "<p>Die zerfetzten Klauen und Zähne einiger Wendigos verursachen zerfleischenden Schaden.</p>"
+    },
+    "fCSlyNAGF007w5v3": {
+      "name": "Vampir-Schwäche (Kräuter)",
+      "description": "<p>Obwohl Knoblauch in westlichen Mythen weit verbreitet ist, können Vampire auch von Stechpalme und Wacholder geschwächt werden. Sie werden <em>Abgelenkt</em>, wenn sie sich innerhalb von 2″ (4 Meter) vom Kraut befinden.</p>"
+    },
+    "fuTHlr4RyHxca4H1": {
+      "name": "Fledermausschwarm-Fliegen",
+      "description": "<p>Das ist sehr unterschiedlich, aber Bewegungsweite 24 ist für die meisten Insektenschwärme oder Schwärme von Vögeln üblich. Schwärme bewegen sich normalerweise langsamer als einzelne Kreaturen.</p>"
+    },
+    "g2u6iz2BPPG4K35K": {
+      "name": "Doppelgänger-Heulen",
+      "description": "<p>Die Kreatur kann als begrenzte Aktion einen unmenschlichen Schrei ausstoßen. Dies ist eine Einschüchtern-Herausforderung in einer Kegelschablone. Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten. Andere Doppelgänger in Hörweite werden oft von dem Heulen angezogen und können zu Hilfe eilen.</p>"
+    },
+    "g7ItKpvaQSf0yday": {
+      "name": "Kolossameise-Intelligenz",
+      "description": "<p>Der Bau als Ganzes wird empfindungsfähig. Einzelne Ameisen verfügen noch immer über die Intelligenz eines Tieres, doch gemeinsam kann die Kolonie Fallen stellen, Pläne schmieden und sich sogar bestimmte Technologien zunutze machen. Neue Erkenntnisse, die eine Ameise erlangt, werden im nächsten Zug von allen anderen übernommen. Das individuelle Leben der Ameisen ist für die Intelligenz unwichtig, nur das Überleben der Kolonie als Ganzes zählt.</p>"
+    },
+    "gGm5MRSmtGUFd0Y3": {
+      "name": "Vampir-Schwäche (Enthauptung)",
+      "description": "<p>Ein Vampir, der von einem Angriff mit Angesagtem Ziel am Kopf getroffen wird (-4), muss eine Konstitutionsprobe gegen den Schaden ablegen oder zerfällt sofort zu Staub.</p>"
+    },
+    "gGrERtFBNz7irFU1": {
+      "name": "Vampir-Wandkrabbler",
+      "description": "<p>Der Vampir kann sich mit seiner vollen Bewegungsweite auf jeder Oberfläche bewegen. Viele können auch ohne Abzug sprinten, selbst wenn sie kopfüber hängen.</p>"
+    },
+    "gVtwuQ1RsNQ1T99i": {
+      "name": "Wassermonster-Aal/Schlange",
+      "description": "<p>Würgen (+2 auf Athletik- und Stärkeproben beim Ringen).</p>"
+    },
+    "gvWKug7RCoF0hbnz": {
+      "name": "Kolossspinne-Anspringen",
+      "description": "<p>Addiert bei einem <em>Rücksichtslosen Angriff</em> +4 auf den Schaden anstelle von +2.</p>"
+    },
+    "h2Un9jdq1rbWJsbM": {
+      "name": "Sumpfvettel-Regeneration (Schnell)",
+      "description": "<p>Jede Runde eine Probe auf <em>Natürliche Heilung</em>, außer für <em>Wunden</em>, die durch Feuer oder Hitze verursacht wurden.</p>"
+    },
+    "h93T5ttuWoy3NOVi": {
+      "name": "Vampir-Schwäche (Kerze)",
+      "description": "<p>Kerzenlicht wirkt als Schutzzauber gegen manche Vampire.</p>"
+    },
+    "hCQeMShC60Pptuc5": {
+      "name": "Vettel-Ogerblut",
+      "description": "<p>Die Vettel hat die Stärke eines Ogers (W12+2), Größe 2 und kann nach Ermessen der SL über die Talente <em>Rohling</em>, <em>Berserker</em> und <em>Rundumschlag</em> verfügen.</p>"
+    },
+    "hMfPt5L6y3SYXwR7": {
+      "name": "Super-Zombie-Weitergabe",
+      "description": "<p>Jeder, der von einem Zombie getötet wird, erhebt sich innerhalb von 1W10 Minuten selbst als Zombie.</p>"
+    },
+    "iM0rdyqc6Z8NRBMO": {
+      "name": "Wolf-Zerfleischen",
+      "description": "<p>Der Biss besonders bösartiger Wölfe kann zerfleischenden Schaden verursachen.</p>"
+    },
+    "iUD8dV4xrrCyF00u": {
+      "name": "Fledermausschwarm-Lähmung",
+      "description": "<p>Jeder, der von den Bissen dieses Schwarms <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe bestehen oder wird <em>Betäubt</em>. Zudem sind sie gelähmt, für 2W6 Runden handlungsunfähig und können nicht einmal mehr sprechen. Als Variante können Spinnenbisse stattdessen tödliches Gift injizieren.</p>"
+    },
+    "iVCSASP8QogqQ71J": {
+      "name": "Geist-Nahezu allwissend",
+      "description": "<p>Der Geist lauert normalerweise im Hintergrund, belauscht die Lebenden und wartet auf eine Gelegenheit, zuzuschlagen. Er weiß fast alles, was die Helden in seinem Bereich sagen oder tun, sofern er nicht irgendwie abgelenkt wird.</p>"
+    },
+    "kQ9LhRQ56osTrUp1": {
+      "name": "Vampir-Magie",
+      "description": "<p>Manche Vampire haben die Kunst der Zauberei erlernt oder verfügen über Kräfte, die von dunklen Göttern verliehen wurden. Welche Mächte, wie viele Machtpunkte und welche arkane Fertigkeit der Vampir hat, hängt von seinem Alter und seiner Macht ab, aber die folgenden Angaben sind ein guter Richtwert. <ul> <li><strong>Jung:</strong> 3 Mächte (Anfänger), 10 Machtpunkte, arkane Fertigkeit W6.</li> <li><strong>Alt:</strong> 3+1W4 Mächte (Anfänger oder Fortgeschritten), 20 Machtpunkte, arkane Fertigkeit W8.</li> <li><strong>Uralt:</strong> 3+2W4 Mächte (Veteran oder niedriger), 30 Machtpunkte, arkane Fertigkeit W10.</li> </ul></p>"
+    },
+    "m3kID2RMXz6De6dn": {
+      "name": "Mutant-Gift (Tödlich)",
+      "description": "<p>Ein Ziel, das den Mutanten berührt oder von ihm berührt wird, muss eine Konstitutionsprobe bestehen oder wird <em>Betäubt</em>, erleidet eine <em>Wunde</em> (bei einem <em>Kritischen Fehlschlag</em> zwei) und stirbt in 2W6 Runden. Ein strahlungssicherer Anzug blockt diesen Effekt.</p>"
+    },
+    "m9cDccuYsdTyRIQf": {
+      "name": "Kolossspinne-Panzerung +4",
+      "description": "<p>Behaarter Panzer.</p>"
+    },
+    "mTrScsMpCasU2Shg": {
+      "name": "Super-Zombie-Parasitenzombie",
+      "description": "<p>Diese Zombies brauchen kein Gehirn, um zu funktionieren, da die Leiche von einem parasitären Außerirdischen belebt wird, das mit der Wirbelsäule verschmolzen ist. Der Zombie kann nur durch ein <em>Angesagtes Ziel</em> auf den Parasiten (-4 für den Angriff, +6 Schaden insgesamt) oder einen Flächeneffektangriff beschädigt werden.</p>"
+    },
+    "mZwDPRCv4fPavJt5": {
+      "name": "Vampir-Leben entziehen",
+      "description": "<p>Wird psychischen Vampiren zugeschrieben. Die Kreatur kann einen Berührungsangriff anstelle eines normalen Angriffs ausführen. Wer berührt wird, muss eine um -2 erschwerte Konstitutionsprobe bestehen oder erleidet eine Stufe <em>Erschöpfung</em>.</p>"
+    },
+    "mummy00001240000": {
+      "name": "Alterslos",
+      "description": "Mumien altern nicht, die meisten sind viele hundert Jahre alt."
+    },
+    "mummy00001240001": {
+      "name": "Langsam",
+      "description": "Altersbedingte Steifheit reduziert die Bewegungsweite einer Mumie um 1 und den Sprintwürfel auf W4.",
+      "effects": {
+        "ZUiIBmT46Qn5KhXr": {
+          "name": "Langsam (Mumie)"
+        }
+      }
+    },
+    "mummy00001240002": {
+      "name": "Stärke der Zeitalter",
+      "description": "Mumien erhöhen ihre <em>Stärke</em> und <em>Konstitution</em> um zwei Würfeltypen.",
+      "effects": {
+        "I6yYdIsyVYLmhaNa": {
+          "name": "Stärke der Zeitalter"
+        }
+      }
+    },
+    "mummy00001240003": {
+      "name": "Untot",
+      "description": "+2 Robustheit, +2 auf Erholungsproben gegen <em>Angeschlagen</em>; kein zusätzlicher Schaden durch Angriffe auf <em>Angesagte Ziele</em>; ignoriert 1 Punkt Wundabzüge; atmet nicht; immun gegen Gifte und Krankheiten.",
+      "effects": {
+        "9cobfRlP6yPzFHcF": {
+          "name": "Untot (Mumie)"
+        }
+      }
+    },
+    "mummy00001240004": {
+      "name": "Schwäche (Feuer)",
+      "description": "Mumien sind trocken und mit verschiedenen brennbaren Ölen und Harzen konserviert. Sie erleiden +4 Schaden durch Feuer und feuerbasierte Angriffe (aber keine Hitze, nur offene Flammen)."
+    },
+    "mummyROT00000000": {
+      "name": "Mumienfäule",
+      "description": "<p>\n Jeder, der von der Mumie berührt wird, egal ob er Schaden nimmt oder nicht, muss eine Konstitutionsprobe ablegen. Bei einem Fehlschlag leidet der Charakter nun an „Mumienfäule“ und erleidet sofort eine <em>Wunde</em>. Opfer, die an der „Mumienfäule“ sterben, können durch die Macht <em>Zombie</em> als Mumien erhoben werden.\n </p>"
+    },
+    "n8SL42EgJphLoHjO": {
+      "name": "Vampir-Zerfleischen",
+      "description": "<p>Die gezackten Klauen einiger Blutsauger können zerfleischenden Schaden verursachen.</p>"
+    },
+    "n8ZtCrnevb2rTT2g": {
+      "name": "Vampir-Verführung",
+      "description": "<p>Wird häufig von Vampiren mit Bezaubern angewendet. Als begrenzte freie Aktion kann der Vampir einen Humanoiden, der ihn direkt ansieht, zwingen, eine Willenskraftprobe zu bestehen oder <em>Betäubt</em> zu werden.</p>"
+    },
+    "nIpHkvadkHLuu9P0": {
+      "name": "Vampir-Schwäche (Reis)",
+      "description": "<p>In China wird häufig Reis auf den Boden gestreut, der das Gift aus dem Vampir zieht und seine Füße verbrennt. Jede Runde, in der er über den Reis läuft, erleidet er 2W10 Schaden und hat eine Chance, Feuer zu fangen.</p>"
+    },
+    "o14OQQg8IzKnwDxi": {
+      "name": "Doppelgänger-Erinnerungen",
+      "description": "<p>Der Doppelgänger hat vollen Zugriff auf die Fertigkeiten und Erinnerungen des Wirts (benutze die höhere der beiden Fertigkeiten).</p>"
+    },
+    "oFiSAzd74qpox0QF": {
+      "name": "Höllenhund-Unsichtbar",
+      "description": "<p>Manche Höllenhunde sind für alle unsichtbar, außer für die, die sie verfolgen! Angriffe gegen sie erfolgen mit -6 und bis ein Verbündeter Beweise für ihre Existenz sieht, glaubt er den verrückten Hilferufen der Beute möglicherweise nicht!</p>"
+    },
+    "oP0Yv6qdIGqlZVnO": {
+      "name": "Schutzzauber und Bindungen",
+      "description": "<p> Bestimmte Arten übernatürlicher Kreaturen sind unter normalen Umständen unverwundbar, das heißt, Helden können ihre Angriffe lediglich abwehren. Vampire machen sich zum Beispiel wenig aus Kreuzen und Knoblauch, Werwölfe verabscheuen Eisenhut, und in manchen Settings ziehen sich Geister und andere Spukerscheinungen in der Gegenwart von Salz zurück. </p> <p> Solche Wesenheiten könnten auch vorübergehend durch Siegel, Pentagramme oder einen einfachen Ring aus verachtetem Material oder Energie gebunden sein. </p> <h2>Schutzzauber</h2> <p> Schutzzauber sind Zeichen, Substanzen oder Energien, die bestimmte Arten übernatürlicher Wesenheiten in Schach halten. Diejenigen mit <em>Okkultismus</em> können würfeln, um sich an die Schutzzauber gegen relativ gewöhnliche Kreaturen im Setting zu erinnern, müssen aber Abenteuer erleben oder <em>Recherche</em> durchführen, um weniger bekannte Informationen zu entdecken. </p> <p>Wenn du den richtigen Schutzzauber gefunden hast, musst du ihn vorzeigen oder er muss sichtbar sein, damit er funktioniert.</p> <p> Ein Schrecken, der einen Charakter angreifen will, der einen entsprechenden Schutzzauber trägt oder hält, muss eine um -4 erschwerte Willenskraftprobe ablegen (-2, wenn der Schutzzauber verrottet, verfallen oder anderweitig unvollkommen ist). Dies ist eine begrenzte freie Aktion. </p> <p> Will die Kreatur eine Barriere überschreiten, die durch einen entsprechenden Schutzzauber geschützt ist, muss sie eine um -4 erschwerte Willenskraftprobe ablegen und kann es in dieser Begegnung nicht noch einmal versuchen, wenn sie scheitert (etwa einen Tag lang oder bis sich ein Aspekt der Situation verändert). Bei einem <em>Kritischen Fehlschlag</em> erleidet sie eine <em>Wunde</em>, die nicht regeneriert werden kann, sollte sie diese Kraft besitzen (sie kann aber normal heilen oder geheilt werden). </p> <h2>Bindungen</h2> <p> Ein Charakter mit <em>Okkultismus</em> kann einen „Bindungskreis“ schaffen, um infernalische und göttliche Wesen (Dämonen, Teufel, Engel usw.) zu fangen und zu halten. </p> <p> Je länger ein Okkultist braucht, um einen Bindungskreis vorzubereiten, desto mächtiger wird er. Hastige Kreise sind möglicherweise nichts weiter als schnell gekritzelte Linien. Aufwändigere Kreise enthalten komplexe Siegel und Runen, deren Vorbereitung einige Zeit in Anspruch nimmt und die möglicherweise sogar mit magischer Energie aufgeladen werden müssen. </p> <p> Hastige und Standardkreise dürfen nicht größer als eine MFS sein. Aufwändige Kreise und Sonderanfertigungen können die Größe einer GFS erreichen. </p> <p> Das Erstellen des Kreises ist relativ einfach. Der schwierige Teil besteht darin, eine feindliche Entität hineinzumanövrieren, da diese durch Tricks, Zwang oder eigenen Antrieb hineingelockt werden muss. Bindungskreise müssen sichtbar sein, damit sie funktionieren, können aber verborgen werden, um das Wesen hineinzulocken und dann aufgedeckt zu werden. Dabei sollte man aber unbedingt darauf achten, den Kreis nicht zu beschädigen! </p> <p> Wenn sich ein beliebiger Teil der Kreatur innerhalb des Bindungskreises befindet, führt der Okkultist eine vergleichende Okkultismusprobe gegen die <em>Willenskraft</em> des Wesens plus die in der folgenden Tabelle aufgeführten Modifikatoren durch. </p> <p> Die Okkultismusprobe ist eine begrenzte Aktion. Bei Erfolg bleibt das Wesen gebunden, bis der Kreis durchbrochen, es freigelassen oder das Wesen vernichtet wird. </p> <aside class=\"boxout\"> <span class=\"toe-tag-number\">Geister &amp; andere Gespenster</span> <p class=\"sidebar\">\n  Das Binden dient in erster Linie dazu, Dämonen zu fangen und sie entweder auszutreiben oder sie zu zwingen, den Willen eines bösen Okkultisten\n  auszuführen.\n</p> <p class=\"sidebar\">\n  Geister, Feen und Gespenster können in der Regel nicht durch Bindungskreise gefangen werden, es sei denn, die SL gestattet dies. Sie können aber\n  durch Kreise aus Salz, Weihwasser, Silber oder anderen Substanzen gefangen oder eingesperrt werden (siehe Schutzzauber).\n</p> </aside> <h3>Ausbrechen</h3> <p> Gebundene Wesen dürfen nichts außerhalb des Bindungskreises angreifen oder die physische Welt mit ihrer eigenen Form, ihren Kräften oder Fähigkeiten beeinflussen. Sie können sprechen, weltliche Aktionen ausführen (einschließlich Herausforderungen) oder weltliche Gegenstände aus ihrem Kreis benutzen. Ein Dämon kann zum Beispiel jemanden außerhalb des Kreises provozieren, aber er kann weder <em>Geschoss</em> noch <em>Marionette</em> zaubern. Er könnte einen Stein, den er innerhalb des Kreises findet, hinauswerfen oder sogar eine Waffe abfeuern, die er bei sich trägt, aber er könnte niemanden auf der anderen Seite mit seinen Klauen oder einem Schwert treffen, einen Zauber wirken oder gar einen magischen Gegenstand verwenden. </p> <p> Was das Wesen genau tun kann, bleibt der Spielleiterin überlassen, doch im Allgemeinen ist die Kreatur gefangen, sofern sie nicht einen besonders cleveren Weg findet, zu entkommen. Ein Dämon, der in einem Kreidekreis gefangen ist, könnte beispielsweise einen Stein werfen, um ein Fenster einzuschlagen, damit Regen hereinkommt und der Bindungskreis weggespült wird. </p> <section class=\"table-wrapper info-table-wrapper\"> <table data-id=\"XJ9S53tnkApgSMv3\">\n  <colgroup>\n    <col />\n    <col />\n    <col />\n  </colgroup>\n  <tbody>\n    <tr class=\"category\">\n      <th class=\"main-heading\">Bindungskreise</th>\n    </tr>\n    <tr class=\"column-headers\" data-mapping=\"\">\n      <th class=\"sub-heading\">Art des Bindungskreises</th>\n      <th class=\"sub-heading\">Erstellungszeit</th>\n      <th class=\"sub-heading\">Okkultismus-Modifikator</th>\n    </tr>\n    <tr>\n      <td>\n        <p><strong>Hastig:</strong> Ein einfacher Kreis, gezeichnet mit Kreide, Farbe, Salz usw.</p>\n      </td>\n      <td class=\"centered\">1 Runde</td>\n      <td class=\"centered\">-2</td>\n    </tr>\n    <tr>\n      <td>\n        <p><strong>Standard:</strong> Ein Kreis mit ein paar Siegeln und Runen, die ihn verstärken.</p>\n      </td>\n      <td class=\"centered\">1 Minute</td>\n      <td class=\"centered\">—</td>\n    </tr>\n    <tr>\n      <td>\n        <p>\n          <strong>Aufwändig:</strong> Ein Kreis mit zahlreichen und komplexen Glyphen, Siegeln und Zeichen, die ihn\n          erheblich verstärken.\n        </p>\n      </td>\n      <td class=\"centered\">10 Minuten</td>\n      <td class=\"centered\">+2</td>\n    </tr>\n    <tr>\n      <td>\n        <p>\n          <strong>Sonderanfertigung:</strong> Ein Bindungskreis, der auf ein bestimmtes Wesen zugeschnitten ist. Dies\n          erfordert Recherche, Rollenspiel oder Ermittlungen, um seinen „wahren Namen“ zu finden oder zu entschlüsseln\n          oder ein magisches Artefakt bzw. ein Relikt aus seiner Vergangenheit einzubinden. Diese Kreaturen hüten diese\n          Informationen streng und üben Vergeltung an denen, die sie suchen, teilen oder benutzen.\n        </p>\n      </td>\n      <td class=\"centered\">1 Stunde<br />oder mehr</td>\n      <td class=\"centered\">+4</td>\n    </tr>\n  </tbody>\n  </table>\n  </section>"
+    },
+    "oP48WvIP7I0Sj1q1": {
+      "name": "Vampir-Schwäche (Metall oder Holz)",
+      "description": "<p>In bestimmten Kulturen können Vampire durch Silber geschädigt werden. In einem Fantasy-Spiel möchtest du vielleicht zulassen, dass nichtmenschliche Vampire durch andere Substanzen geschädigt werden können. Vielleicht werden zwergische Vampire durch kaltes Eisen geschädigt oder elfische Scheusale durch grünes Holz. Waffen aus diesen Substanzen verursachen +4 Schaden und können verwendet werden, um einem Vampir einen Pflock durchs Herz zu treiben.</p>"
+    },
+    "oUahnsH28TA16lSr": {
+      "name": "Höllenhund-Unfehlbare Fährtenleser",
+      "description": "<p>Höllenhunde werden möglicherweise von rachsüchtigen Besitzern ausgesandt, um ihre Beute aufzuspüren und sie dazu zu bringen, eine schändliche Schuld zu begleichen. Höllenhunde sind bereits unerbittliche Fährtenleser, aber wenn es dem Verfolgten gelingt, etwas zu unternehmen, was die meisten Fährtenleser abschrecken würde (seine Spur ändern, ein Flugzeug zu einem neuen Kontinent besteigen usw.), gelingt es dem Höllenhund dennoch zu folgen. SLs können dem natürlich Einschränkungen auferlegen. Vielleicht können die Hunde ihre Beute nicht in andere Existenzebenen verfolgen, scheitern, wenn die Beute irgendwie den Körper wechselt, usw.</p>"
+    },
+    "og6kTZ4ys42DFNzW": {
+      "name": "Alchemie",
+      "description": "<h3>Alchemie (Verstand)</h3>\n<section class=\"description\"><p>\n Dies ist die arkane Fertigkeit für Alchemisten, kann aber auch zum Herstellen alchemistischer Gegenstände verwendet werden. Sie kann auch anstelle von <em>Naturwissenschaften</em> verwendet werden, wenn chemische Reaktionen, Reagenzien und andere verwandte Themen untersucht werden.\n </p></section>"
+    },
+    "ohKicVH7DxsO6fgT": {
+      "name": "Übernatürlicher Serienmörder-Unaufhaltsam",
+      "description": "<p>Kann nicht mehr als eine <em>Wunde</em> durch einen einzigen Angriff erleiden (nachdem er Schaden weggesteckt hat), außer der Angreifer hat einen Joker als Aktionskarte.</p>"
+    },
+    "onWb2A41f7VH2MUh": {
+      "name": "Kolossameise-Gift (Tödlich)",
+      "description": "<p>Jeder, der durch den Biss der Ameise <em>Angeschlagen</em> wird oder eine <em>Wunde</em> erleidet, muss eine Konstitutionsprobe ablegen. Wer scheitert, wird <em>Betäubt</em>, erleidet eine <em>Wunde</em> (bei einem <em>Kritischen Fehlschlag</em> zwei) und stirbt in 2W6 Runden.</p>"
+    },
+    "phantom012340000": {
+      "name": "Alterslos",
+      "description": "Der Zahn der Zeit nagt nicht mehr an den Phantomen."
+    },
+    "phantom012340001": {
+      "name": "Dunkelsicht",
+      "description": "Phantome können in der Dunkelheit bis zu 10″ (20 Meter) sehen und ignorieren dabei alle Beleuchtungsabzüge und bis zu 2 Punkte Abzüge durch <em>Unsichtbarkeit</em> oder ähnliche Mächte."
+    },
+    "phantom012340002": {
+      "name": "Atmet nicht",
+      "description": "Phantome benötigen keinen Sauerstoff."
+    },
+    "phantom012340003": {
+      "name": "Ätherisch",
+      "description": "<p>Geister sind normalerweise <em>ätherisch</em>, aber Phantom-Spielercharaktere können wählen, ob sie sich in einem körperlichen Zustand manifestieren wollen oder nicht. Die Zustandsänderung ist eine begrenzte freie Aktion, d.h., wenn ein Phantom in seinem Zug immateriell wird, kann es erst in seinem nächsten Zug wieder Form annehmen.</p><p> Während es immateriell ist, kann das Phantom durch feste Objekte hindurchgehen. Es kann nicht durch normale Angriffe verletzt werden, erleidet aber normalen Schaden durch magische Waffen, Mächte und Fähigkeiten.</p>"
+    },
+    "phantom012340004": {
+      "name": "Fliegen",
+      "description": "Phantome können mit Bewegungsweite 12 fliegen."
+    },
+    "phantom012340005": {
+      "name": "Immunität gegen Krankheiten und Gifte",
+      "description": "Phantome können nicht vergiftet werden oder erkranken."
+    },
+    "phantom012340006": {
+      "name": "Starker Wille",
+      "description": "Die Verwandlung in ein Wesen aus reiner spiritueller Energie erhöht die <em>Willenskraft</em> des Charakters um einen Würfeltyp.",
+      "effects": {
+        "nwAi9qUT9zjq5YVn": {
+          "name": "Starker Wille"
+        }
+      }
+    },
+    "phantom012340007": {
+      "name": "Schwäche (Salz)",
+      "description": "Phantome können eine Barriere aus Salz nicht überwinden und werden <em>Angeschlagen</em>, wenn sie mit ihr in Berührung kommen. Sie können <em>Wegspringen</em>, wenn Salz auf sie geworfen wird."
+    },
+    "r9z9XFNFn22ejqXD": {
+      "name": "Harken-Blind",
+      "description": "<p>Einige Harken sind blind, können aber per Echoortung „sehen“ und sind immun gegen visuelle Effekte (Dunkelheit, Unsichtbarkeit usw.).</p>"
+    },
+    "rUcGYufpQnHAHAue": {
+      "name": "Wassermonster-Megalodon",
+      "description": "<p>Biss mit Stä+W10, PB 4.</p>"
+    },
+    "revenant12340000": {
+      "name": "Alterslos",
+      "description": "Wiedergänger altern nicht."
+    },
+    "revenant12340001": {
+      "name": "Zäh",
+      "description": "Wenn ein Wiedergänger <em>Angeschlagen</em> ist, verursacht ein zweites <em>Angeschlagen</em>-Ergebnis keine <em>Wunde</em>."
+    },
+    "revenant12340002": {
+      "name": "Regeneration (Langsam)",
+      "description": "Wiedergänger können jeden Tag eine Probe auf <em>Natürliche Heilung</em> durchführen, solange sie mindestens 0,5 kg rohen Fleisches zu sich nehmen konnten."
+    },
+    "revenant12340003": {
+      "name": "Stärke der Toten",
+      "description": "Wiedergänger kehren merklich verbessert aus dem Tod zurück. Erhöhe sowohl <em>Stärke</em> als auch <em>Konstitution</em> um einen Würfeltyp.",
+      "effects": {
+        "LKqm5lKC1Jr6LRPG": {
+          "name": "Stärke der Toten (Wiedergänger)"
+        }
+      }
+    },
+    "revenant12340004": {
+      "name": "Untot",
+      "description": "+2 Robustheit, +2 auf Erholungsproben gegen <em>Angeschlagen</em>; kein zusätzlicher Schaden durch Angriffe auf <em>Angesagte Ziele</em>; ignoriert 1 Punkt Wundabzüge; atmet nicht; immun gegen Gifte und Krankheiten.",
+      "effects": {
+        "b0ElWHMgJZZ2u0nJ": {
+          "name": "Untot (Wiedergänger)"
+        }
+      }
+    },
+    "revenant12340005": {
+      "name": "Vergeltung",
+      "description": "Wiedergänger folgen einem schweren <em>Schwur</em>, Rache oder Gerechtigkeit an einer Art von Feind zu üben: an Bösewichten, Monsterjägern, anderen Arten von Monstern, usw."
+    },
+    "rp7HmK9Br0gQuT4w": {
+      "name": "Vampir-Schwäche (Gebet)",
+      "description": "<p>In der chinesischen Mythologie können auf Reispapier geschriebene Gebete am Vampir befestigt werden, um ihn bewegungsunfähig zu machen. Der Angreifer muss einen Angriff mit Angesagtem Ziel auf den Kopf (-4) ausführen, um das Gebet zu befestigen. Bei Erfolg ist der Vampir <em>gelähmt</em>. Wenn das Papier entfernt wird, erholt er sich in seinem nächsten Zug.</p>"
+    },
+    "sOTUN67vgjFaNxdv": {
+      "name": "Fledermausschwarm-Fressrausch",
+      "description": "<p>Sobald Blut in der Luft oder im Wasser ist, wird der Schwarm verrückt. Erhöhe seinen Schaden um einen Würfeltyp.</p>"
+    },
+    "sT9ARMjBWtAyR5Ro": {
+      "name": "Übernatürlicher Serienmörder-Schwäche (Speziell)",
+      "description": "<p>Gegen den Mörder wirkt ein @UUID[Compendium.swade-horror-companion.book.JournalEntry.swadehc003settin.JournalEntryPage.03wardsandbind00#schutzzauber]{Schutzzauber}: etwas, das ihn entweder zu Lebzeiten getötet hat oder mit seiner einzigartigen Geschichte verbunden ist. In <em>Freitag der 13. – Jason kehrt zurück</em> wurde der Mörder von jemandem gestoppt, der die Kleidung der einzigen Person trug, vor der er wirklich Angst hatte: seiner toten Mutter!</p>"
+    },
+    "sh1o1AK4KYyK1Adl": {
+      "name": "Eimerweise Blut",
+      "description": "<p> In „Splatterfilmen“ explodieren die Opfer oft in Blutschauern, die weit über die Kapazität eines menschlichen Körpers hinausgehen. </p> <p> Immer wenn ein Mensch auf grausame Weise stirbt (sei es ein Statist oder ein Spielercharakter), bricht aus seiner Leiche eine gewaltige Blutfontäne hervor. </p> <p> Platziere die Kegelschablone auf dem Opfer, direkt weg von der Richtung des Angriffs (oder auf eine andere sinnvolle Weise). Jeder unter der Schablone wird mit Blut und Gekröse bedeckt. Die unglückliche Seele muss eine Furchtprobe mit -2 ablegen, oder -4, wenn sie <em>Loyal</em> ist oder der Verstorbene ein enger Freund oder Verbündeter war. </p> <p> Die Fläche unter der Schablone wird zudem für mehrere Stunden rutschig. Jeder, der sich durch sie bewegt oder komplexe körperliche Aktionen (wie <em>Kämpfen</em>) durchführt, muss eine Geschicklichkeitsprobe vor seiner Aktion bestehen oder fällt, wird <em>Abgelenkt</em> und erleidet <em>Erschöpfung</em> durch Beulen &amp; Kratzer. </p> <p> Wenn die Person blutüberströmt ist, können bestimmte Kreaturen sie möglicherweise auch leichter riechen oder in einer Gruppe finden. </p>"
+    },
+    "t7wosiHmYMycUxhA": {
+      "name": "Wahrer Wendigo-Magie",
+      "description": "<p>Einige Wendigos haben übernatürliche Kräfte. Sie erhalten Zaubern W10 und 20 Machtpunkte. Die genauen Kräfte variieren, aber <em>Blenden</em>, <em>Graben</em>, <em>Elementarmanipulation</em>, <em>Illusion</em> und <em>Gedankenlesen</em> sind weit verbreitet.</p>"
+    },
+    "tO5Pf7YLwGQ7lCGB": {
+      "name": "Zerfleischen",
+      "description": "<h3>Zerfleischen</h3>\n<section class=\"description\">\n<p>\n      Opfer, die von einem zerfleischenden Angriff <em>Angeschlagen</em> werden oder eine <em>Wunde</em> erleiden, bluten und müssen zu Beginn ihres nächsten Zuges als freie Aktion eine Konstitutionsprobe ablegen. Ein Fehlschlag verursacht eine <em>Wunde</em>, und das Opfer muss im nächsten Zug eine weitere Konstitutionsprobe ablegen. Ein Erfolg bedeutet, dass das Opfer keine <em>Wunde</em> erleidet, aber dennoch im nächsten Zug eine Konstitutionsprobe ablegen muss. Eine Steigerung beendet die Blutung, und keine weiteren Würfe sind wegen dieses Angriffs nötig. Eine erfolgreiche Probe mit <em>Heilen</em> oder <em>Heilung</em> stillt die Blutung ebenfalls.</p>\n</section>"
+    },
+    "uMjPcZLZUil6taut": {
+      "name": "Todesdunst",
+      "description": "Das Gehirn deines Monsters gehörte einem Sterblichen und alle geistigen Handicaps, unter denen es leidet, gehen auf ihn zurück. Seine Vergangenheit ist trübe und unscharf und erscheint nur blitzhaft, wenn sie durch ein vertrautes Ereignis ausgelöst wird. Er hat das Handicap <em>Verpeilt</em> und <em>Verstand</em> kann insgesamt nur einmal über Aufstiege gesteigert werden."
+    },
+    "uUFbpk10j86PxsNb": {
+      "name": "Vettel-Fluch des Verderbens",
+      "description": "<p>Wenn eine Vettel getötet wird, verflucht sie ihre Jäger mit einem bösartigen Fluch. Solange der Charakter nicht rituell den Fluch aufhebt (oder eine andere von der Spielleiterin festgelegte Aufgabe erfüllt), zählt jede misslungene Konstitutionsprobe als <em>Kritischer Fehlschlag</em>.</p>"
+    },
+    "ufmvOeMrodUXgcL2": {
+      "name": "Übernatürlicher Serienmörder-Unverwundbar",
+      "description": "<p>Serienmörder, die „getötet“ werden, verschwinden einfach für ein paar Nächte und beginnen dann erneut mit dem Töten. Dies sollte immer mit einer Schwäche einhergehen, die seinen Hintergrund widerspiegelt.</p>"
+    },
+    "vMvBdEUDRVhtLNSh": {
+      "name": "Vampir-Bezaubern",
+      "description": "<p>Vampire können die Macht <em>Marionette</em> auf jene verwenden, die sich von ihnen angezogen fühlen (SL-Entscheidung), indem sie <em>Verstand</em> als arkane Fertigkeit verwenden. Sie können die Macht wirken und beliebig lange aufrechterhalten, aber nur auf ein Opfer auf einmal.</p>"
+    },
+    "vampire012340000": {
+      "name": "Alterslos",
+      "description": "Vampire altern nicht."
+    },
+    "vampire012340001": {
+      "name": "Biss",
+      "description": "Der Vampir hat einziehbare Reißzähne, die Stä+W4 Schaden verursachen."
+    },
+    "vampire012340002": {
+      "name": "Dunkelsicht",
+      "description": "Der Vampir kann in der Dunkelheit bis zu 10″ (20 Meter) sehen und ignoriert dabei alle Beleuchtungsabzüge und bis zu 2 Punkte Abzüge durch <em>Unsichtbarkeit</em> oder ähnliche Mächte."
+    },
+    "vampire012340004": {
+      "name": "Hunger",
+      "description": "Der Vampir muss jeden Tag mindestens einen halben Liter frisches Blut trinken. Dies wird wie das Handicap <em>Angewohnheit (schwer)</em> behandelt."
+    },
+    "vampire012340005": {
+      "name": "Regeneration (Langsam)",
+      "description": "Solange sie Blut getrunken haben, können Vampire jeden Tag eine Probe auf <em>Natürliche Heilung</em> durchführen."
+    },
+    "vampire012340006": {
+      "name": "Stärke der Verdammten",
+      "description": "Vampire erhöhen ihre <em>Stärke</em> und <em>Konstitution</em> um zwei Würfeltypen.",
+      "effects": {
+        "mmVy1RbHlHgDl78x": {
+          "name": "Stärke der Verdammten (Vampir)"
+        }
+      }
+    },
+    "vampire012340007": {
+      "name": "Untot",
+      "description": "+2 Robustheit, +2 auf Erholungsproben gegen <em>Angeschlagen</em>; kein zusätzlicher Schaden durch Angriffe auf <em>Angesagte Ziele</em>; ignoriert 1 Punkt Wundabzüge; atmet nicht; immun gegen Gifte und Krankheiten.",
+      "effects": {
+        "SERcdLctZpbq324D": {
+          "name": "Untot (Vampir)"
+        }
+      }
+    },
+    "vampire012340008": {
+      "name": "Schwäche",
+      "description": "Vampire aus verschiedenen Kulturen oder Hintergründen haben unterschiedliche Schwächen, aber die folgenden sind verbreitet. Arbeite mit der SL zusammen, wenn du einen anderen Hintergrund darstellen möchtest.        <ul> <li><strong>Heiliges Symbol: </strong>Heilige Symbole wirken als Schutzzauber vor Vampiren. </li> <li> <strong>Weihwasser:</strong> Zusätzlich zu den üblichen Effekten wird ein mit Weihwasser besprenkelter Vampir <em>Erschöpft</em>.         </li> <li><strong>Nur auf Einladung:</strong> Vampire können eine Privatwohnung nicht betreten, ohne eingeladen zu werden.</li> </ul>"
+    },
+    "vmQjS2SVHjYbHDse": {
+      "name": "Vampir-Gestaltwandeln (Schwarm)",
+      "description": "<p>Als Aktion kann sich ein Vampir in einen Schwarm Ratten, Fledermäuse oder Insekten verwandeln, indem er eine Verstandsprobe mit -2 ablegt. Um wieder seine normale Gestalt anzunehmen, ist ebenfalls eine Verstandsprobe nötig. Der Schwarm verwendet die regulären Werte des Schwarms.</p>"
+    },
+    "w7R9rFbDTvpYfG3G": {
+      "name": "Super-Zombie-Wahrer Zombie",
+      "description": "<p>Dieser Zombie kann nur durch Schaden am Kopf <em>Wunden</em> erleiden (ein <em>Angesagtes Ziel</em> auf den Kopf oder ein Flächeneffektangriff). Jede andere Art von Schaden kann nur dazu führen, dass der Zombie <em>Angeschlagen</em> wird, obwohl <em>Angesagte Ziele</em> immer noch Gliedmaßen amputieren können, wenn sie in der Lage sind, dem Ding mindestens eine <em>Wunde</em> zuzufügen.</p>"
+    },
+    "wKbtXSifR443jKGV": {
+      "name": "Vampir-Wetterkontrolle",
+      "description": "<p>Der Vampir kann sich zehn Minuten lang konzentrieren, um einen dichten Nebel, schweren Schneefall oder einen schrecklichen Sturm zu beschwören. Siehe Wetter.</p>"
+    },
+    "werewolf12340000": {
+      "name": "Biss/Klauen",
+      "description": "Stä+W6, PB 2."
+    },
+    "werewolf12340001": {
+      "name": "Kann nicht sprechen",
+      "description": "Werwölfe können in ihrer verwandelten Form nicht sprechen. Werwölfe mit <em>Arkanem Hintergrund</em> können in Werwolfsgestalt nicht zaubern, es sei denn, sie haben das Talent <em>Stillzauberer</em>."
+    },
+    "werewolf12340002": {
+      "name": "Wildheit",
+      "description": "Werwölfe steigern ihre <em>Geschicklichkeit</em>, <em>Stärke</em> und <em>Konstitution</em> um zwei Würfeltypen.",
+      "effects": {
+        "zTXyGkj3vNO64yvw": {
+          "name": "Wildheit (Werwolf)"
+        }
+      }
+    },
+    "werewolf12340003": {
+      "name": "Wärmesicht",
+      "description": "Werwölfe können Hitze sehen und halbieren Beleuchtungsabzüge, wenn sie lebende Ziele angreifen."
+    },
+    "werewolf12340004": {
+      "name": "Regeneration (Langsam)",
+      "description": "Werwölfe können jeden Tag eine Probe auf <em>Natürliche Heilung</em> ablegen."
+    },
+    "werewolf12340005": {
+      "name": "Schnell",
+      "description": "Erhöhe die Bewegungsweite des Charakters um +2 und seinen Sprintwürfel um einen Würfeltyp.",
+      "effects": {
+        "6qYnCM6pxUtFu1HV": {
+          "name": "Schnell (Werwolf)"
+        }
+      }
+    },
+    "werewolf12340006": {
+      "name": "Verwandlung",
+      "description": "Spielercharakter-Werwölfe können sich mit einer begrenzten Aktion von einem Menschen in einen Werwolf oder wieder zurück verwandeln. In der Nacht des Vollmonds muss sich der Charakter von der Abenddämmerung bis zum Morgengrauen in seine Werwolfsform verwandeln."
+    },
+    "werewolf12340007": {
+      "name": "Schwäche",
+      "description": "Versilberte Waffen fügen dem Charakter +4 Schaden zu, wenn er sich in Werwolfsgestalt befindet."
+    },
+    "werewolfROAR0000": {
+      "name": "Gebrüll",
+      "description": "<h3>Gebrüll</h3>\n<p>\n Der Werwolf heult aus voller Kehle und versetzt jeden, der ihn hört, in Angst und Schrecken. Als begrenzte Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen. Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten.\n </p>"
+    },
+    "xLABkgvDaUVTa8hF": {
+      "name": "Vampir-Schwäche (Heiliges Symbol)",
+      "description": "<p>Heilige Symbole wirken als Schutzzauber vor Vampiren.</p>"
+    },
+    "ysnrGJxIkc0pGYqX": {
+      "name": "Gebrüll",
+      "description": "<h3>Gebrüll</h3>\n<p>\n Das Monster lässt ein unheimliches Stöhnen ertönen, das diejenigen, die es hören, in Angst und Schrecken versetzt. Als begrenzte Aktion kann der Charakter <em>Einschüchtern</em> in einer Kegelschablone einsetzen. Alle Ziele innerhalb sind betroffen und müssen separat Widerstand leisten.\n </p>"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/* Kopf- und Fußgrafiken der Seitenleisten-Kästen „Zehenanhänger“ (toe-tag) und „Rezeptblock“ (rx)
+   tragen im Original englische Beschriftung. Die Regeln hier ersetzen nur das Hintergrundbild;
+   Höhe, Position und Größe kommen weiter aus dist/style.css des Originals, deshalb haben die
+   deutschen Fassungen dieselben Maße (870×368, 870×217, 860×216). Die Mittelstücke *_slice2.png
+   sind unbeschriftet und bleiben Original.
+   Das vorangestellte `html` hebt die Spezifität um einen Typselektor, damit die Regel unabhängig
+   von der Ladereihenfolge der Modul-Stylesheets gewinnt. */
+
+html .swadehc aside.sidebar.toe-tag:before,
+html .swadehc-wrapper .journal-entry-pages aside.sidebar.toe-tag:before,
+html .swadehc-wrapper .editor-content aside.sidebar.toe-tag:before {
+  background-image: url("../assets/toe_slice1_DE.png");
+}
+
+html .swadehc aside.sidebar.toe-tag:after,
+html .swadehc-wrapper .journal-entry-pages aside.sidebar.toe-tag:after,
+html .swadehc-wrapper .editor-content aside.sidebar.toe-tag:after {
+  background-image: url("../assets/toe_slice3_DE.png");
+}
+
+html .swadehc aside.sidebar.rx:before,
+html .swadehc-wrapper .journal-entry-pages aside.sidebar.rx:before,
+html .swadehc-wrapper .editor-content aside.sidebar.rx:before {
+  background-image: url("../assets/rx_slice1_DE.png");
+}
+
+/* Seitenüberschriften auf dem Notizblock-Streifen: Das Original gibt dem h1 keine seitliche
+   Polsterung und lässt ihn über `min-width: fit-content` mit dem Text wachsen. Titel, die breiter
+   sind als die 600 px des Streifens (im Deutschen z. B. „Spukerscheinungen“), reichen dadurch bis
+   an die Papierkante. Die Polsterung zählt zur Breite (border-box) und verlängert den Streifen
+   bei solchen Titeln um je etwa eine halbe Buchstabenbreite; kürzere Titel bleiben unverändert.
+   `:not([class])` nimmt Überschriften mit eigener Gestaltung aus (h1.chapter, h1.ancestry …). */
+
+html .swadehc h1:not([class]),
+html .swadehc-wrapper .journal-entry-pages h1:not([class]),
+html .swadehc-wrapper .editor-content h1:not([class]) {
+  padding-left: 0.35em;
+  padding-right: 0.35em;
+}
+
+/* Fan-Logo im Kopf des Charakterbogens (Bild und Klasse `arga-branding-de` kommen aus
+   argas-swade-translation-german, dort über alle drei Kopfzeilen gelegt). Der Bogen des Horror
+   Companion legt Rang und Aufstiege in die Spalten 8–10, das Logofeld beginnt in Spalte 10; das
+   Logo ragte so in die Zeile der Aufstiege. Hier endet das Feld mit der zweiten Zeile und reicht
+   dafür nach oben in den Innenabstand des Fensters. `!important` wie in der Regel des
+   Grundregelwerk-Moduls, die sonst gewönne. */
+html .swadehc-sheet.arga-branding-de header.header figure.gridcell.branding {
+  grid-row: 1 / 3 !important;
+  margin-top: -0.9rem;
+  background-position: top;
+}
+
+/* Mit dem Entschlossenheits-Zähler steht die flache Fassung des Logos allein in Zeile 1. */
+html .swadehc-sheet.arga-branding-de header.header:has(#conviction) figure.gridcell.branding {
+  grid-row: 1 !important;
+}
+
+/* Vorlese- und Beispielabsätze setzt das Original über die Klasse des Absatzes kursiv. Das deutsche
+   Buch hebt Spielbegriffe darin aufrecht hervor; ein <em> bliebe in kursiver Umgebung unsichtbar. */
+.argas-aufrecht {
+  font-style: normal;
+}
