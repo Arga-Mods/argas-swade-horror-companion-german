@@ -73,10 +73,8 @@ Die Zierschriften des Originals kennen weder Umlaute noch „ß“. Das Modul er
 ## Manifest-URL
 https://github.com/Arga-Mods/argas-swade-horror-companion-german/releases/latest/download/module.json
 
-<!-- Erst einkommentieren, wenn das Paket auf foundryvtt.com angelegt ist.
 ## FoundryVTT.com
 https://foundryvtt.com/packages/argas-swade-horror-companion-german
--->
 
 <br>
 
